@@ -1,11 +1,11 @@
 {
  "stato": {
-  "aggiornato": "2026-11-27T12:28",
-  "letti_oggi": 102,
-  "nuovi_oggi": 3,
-  "aperte_pertinenti": 20,
+  "aggiornato": "2026-11-28T11:51",
+  "letti_oggi": 86,
+  "nuovi_oggi": 0,
+  "aperte_pertinenti": 19,
   "esiti_pertinenti": 145,
-  "scartati_oggi": 25,
+  "scartati_oggi": 24,
   "errori": []
  },
  "gare": [
@@ -152,41 +152,6 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-10-29"
-  },
-  {
-   "id": "anac:acaa22bc-e0c5-422f-8729-aebded02911a",
-   "fonte": "ANAC PVL",
-   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-   "titolo": "Organizzazione di convegni e contest internazionale - Progetto Divulgare e conoscere il mare",
-   "descrizione": "Organizzazione di convegni e contest internazionale - Progetto Divulgare e conoscere il mare",
-   "ente": "FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA",
-   "cf_ente": "05059630870",
-   "luogo_istat": "RIPOSTO",
-   "luogo_nuts": "Catania",
-   "importo": 20000.0,
-   "lotti": 1,
-   "cig": [
-    "BD87CB708D"
-   ],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": null,
-   "pubblicazione": "2026-10-28T07:00",
-   "scadenza": "2026-11-30T23:59",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/acaa22bc-e0c5-422f-8729-aebded02911a",
-   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/adi/02b8e670c8a337d3",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 2,
-   "kw_trovate": [
-    "eventi"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-10-28"
   },
   {
    "id": "anac:7d077db0-e6e3-4f14-b10c-0b34c3c35fc6",

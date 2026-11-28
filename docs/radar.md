@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-11-27T12:28
-Letti oggi 102, nuovi 3, gare aperte pertinenti 20. Errori: 0
+# Radar gare Adduma, aggiornato 2026-11-28T11:51
+Letti oggi 86, nuovi 0, gare aperte pertinenti 19. Errori: 0
 
 ## CAPODANNO IN PIAZZA 2027_COMUNE DI SASSARI
 - ente: COMUNE DI SASSARI | luogo ISTAT SASSARI
@@ -36,15 +36,6 @@ Letti oggi 102, nuovi 3, gare aperte pertinenti 20. Errori: 0
 - esecuzione: da remoto | parole chiave: comunicazione, pubblicit
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/299bb5bc-e38e-4ef5-9d18-bf925dc4f612
 - documenti: https://unibg.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03738
-
-## Organizzazione di convegni e contest internazionale - Progetto Divulgare e conoscere il mare
-- ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
-- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BD87CB708D
-- importo: 20.000 € | lotti: 1
-- pubblicato: 28/10/2026 07:00 | scadenza: 30/11/2026 23:59 | primo avvistamento: 2026-10-28
-- esecuzione: evento in loco | parole chiave: eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/acaa22bc-e0c5-422f-8729-aebded02911a
-- documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/02b8e670c8a337d3
 
 ## SERVIZIO DI SERVICE AUDIO E LUCI PER LE MANIFESTAZIONI ORGANIZZATE DAL COMUNE – TRIENNIO 2027/2029
 - ente: COMUNE DI PONTE SAN PIETRO | luogo ISTAT PONTE SAN PIETRO
