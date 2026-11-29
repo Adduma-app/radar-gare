@@ -1,23 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-11-28T11:51
-Letti oggi 86, nuovi 0, gare aperte pertinenti 19. Errori: 0
-
-## CAPODANNO IN PIAZZA 2027_COMUNE DI SASSARI
-- ente: COMUNE DI SASSARI | luogo ISTAT SASSARI
-- tipologia: BANDI | procedura: Aperta | CIG: BDC8268AF7
-- importo: 684.546 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 17/11/2026 07:00 | scadenza: 28/11/2026 08:00 | primo avvistamento: 2026-11-17
-- esecuzione: evento in loco | parole chiave: evento, eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/8faf37e8-39d1-4e95-8160-b3777a16d0ea
-- documenti: https://sardegnacat.regione.sardegna.it/Application/CustomDoc/DettaglioProcedura.asp?ID=1057095
-
-## servizi di ideazione produzione, realizzazione, adattamento e distribuzione di contenuti audiovisivi destinati alla comunicazione istituzionale della Regione Liguria e del Sistema regionale allargato, mediante conclusione di un Accordo Quadro di cui all’art. 59, co. 3 del D.Lgs. 36/2023, con un unico operatore economico per la durata di tre anni
-- ente: IN LIGURIA AGENZIA REGIONALE PROMOZIONE TURISTICA DELLA LIGURIA | luogo ISTAT GENOVA
-- tipologia: BANDI | procedura: Aperta | CIG: BD8D346EB8
-- importo: 432.000 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 29/10/2026 07:00 | scadenza: 30/11/2026 11:00 | primo avvistamento: 2026-10-29
-- esecuzione: trasferta breve | parole chiave: video, audiovisiv, comunicazione
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/936f9317-f533-4aa8-9251-2162c7469108
-- documenti: https://agenziainliguria.tuttogare.it/gare/dettaglio.php?codice=777
+# Radar gare Adduma, aggiornato 2026-11-29T11:59
+Letti oggi 76, nuovi 0, gare aperte pertinenti 16. Errori: 0
 
 ## 16SER003 SERV.ORGANIZZAZIONE EVENTI FORMATIVI FINO AL 30/09/2027
 - ente: AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE | luogo ISTAT UDINE
@@ -27,15 +9,6 @@ Letti oggi 86, nuovi 0, gare aperte pertinenti 19. Errori: 0
 - esecuzione: evento in loco | parole chiave: eventi
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/72b6f5e9-980c-4e66-8a3f-fcadb9f22ad7
 - documenti: https://eappalti.regione.fvg.it/go/1351626701A1E9489E57
-
-## Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo
-- ente: UNIVERSITA' DEGLI STUDI DI BERGAMO | luogo ISTAT BERGAMO
-- tipologia: BANDI | procedura: Aperta | CIG: BD858EF978
-- importo: 948.341 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 29/10/2026 07:00 | scadenza: 30/11/2026 15:00 | primo avvistamento: 2026-10-29
-- esecuzione: da remoto | parole chiave: comunicazione, pubblicit
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/299bb5bc-e38e-4ef5-9d18-bf925dc4f612
-- documenti: https://unibg.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03738
 
 ## SERVIZIO DI SERVICE AUDIO E LUCI PER LE MANIFESTAZIONI ORGANIZZATE DAL COMUNE – TRIENNIO 2027/2029
 - ente: COMUNE DI PONTE SAN PIETRO | luogo ISTAT PONTE SAN PIETRO

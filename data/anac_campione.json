@@ -73,8 +73,8 @@
    }
   ],
   "idAvviso": "8de0d6f0-36f3-40d5-b2bc-113a935db4d6",
-  "count": 37.0,
-  "paginationToken": "CKWFSRoJKdvIzRuiAQAAGgJgARoGEICAgPgHIg5aDGsHp8pFaUmzWuIlKA==",
+  "count": 31.0,
+  "paginationToken": "CLSROxoJKdvIzRuiAQAAGgJgARoGEICAgPgHIg5aDGsHp8pFaUmzWuIlKA==",
   "score": 1.0,
   "scoreDetails": {
    "value": 1.0,
@@ -91,7 +91,7 @@
       },
       {
        "value": 1.0,
-       "description": "IndexOrDocValuesQuery(indexQuery=$type:dateV2/dataPubblicazione:[1794960000000 TO 1795866685042], dvQuery=$type:dateV2/dataPubblicazione:[1794960000000 TO 1795866685042])",
+       "description": "IndexOrDocValuesQuery(indexQuery=$type:dateV2/dataPubblicazione:[1795046400000 TO 1795953592624], dvQuery=$type:dateV2/dataPubblicazione:[1795046400000 TO 1795953592624])",
        "details": []
       }
      ]
@@ -178,8 +178,8 @@
    }
   ],
   "idAvviso": "4b5c3836-1e71-4e09-8d4c-06e9ecf34b18",
-  "count": 37.0,
-  "paginationToken": "CPbOSBoJKSLHzRuiAQAAGgJgARoGEICAgPgHIg5aDGsICg8Gb7T3EOBj5w==",
+  "count": 31.0,
+  "paginationToken": "CKjMPRoJKSLHzRuiAQAAGgJgARoGEICAgPgHIg5aDGsICg8Gb7T3EOBj5w==",
   "score": 1.0,
   "scoreDetails": {
    "value": 1.0,
@@ -196,7 +196,7 @@
       },
       {
        "value": 1.0,
-       "description": "IndexOrDocValuesQuery(indexQuery=$type:dateV2/dataPubblicazione:[1794960000000 TO 1795866685042], dvQuery=$type:dateV2/dataPubblicazione:[1794960000000 TO 1795866685042])",
+       "description": "IndexOrDocValuesQuery(indexQuery=$type:dateV2/dataPubblicazione:[1795046400000 TO 1795953592624], dvQuery=$type:dateV2/dataPubblicazione:[1795046400000 TO 1795953592624])",
        "details": []
       }
      ]
@@ -321,8 +321,8 @@
    }
   ],
   "idAvviso": "0285bc1a-d594-4fc6-8dec-651425c8b797",
-  "count": 37.0,
-  "paginationToken": "CPeESRoJKbrFzRuiAQAAGgJgARoGEICAgPgHIg5aDGsHp71FaUmzWuIkxA==",
+  "count": 31.0,
+  "paginationToken": "CIPHPRoJKbrFzRuiAQAAGgJgARoGEICAgPgHIg5aDGsHp71FaUmzWuIkxA==",
   "score": 1.0,
   "scoreDetails": {
    "value": 1.0,
@@ -339,7 +339,7 @@
       },
       {
        "value": 1.0,
-       "description": "IndexOrDocValuesQuery(indexQuery=$type:dateV2/dataPubblicazione:[1794960000000 TO 1795866685042], dvQuery=$type:dateV2/dataPubblicazione:[1794960000000 TO 1795866685042])",
+       "description": "IndexOrDocValuesQuery(indexQuery=$type:dateV2/dataPubblicazione:[1795046400000 TO 1795953592624], dvQuery=$type:dateV2/dataPubblicazione:[1795046400000 TO 1795953592624])",
        "details": []
       }
      ]
