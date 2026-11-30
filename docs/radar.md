@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-11-29T11:59
-Letti oggi 76, nuovi 0, gare aperte pertinenti 16. Errori: 0
+# Radar gare Adduma, aggiornato 2026-11-30T13:47
+Letti oggi 73, nuovi 11, gare aperte pertinenti 19. Errori: 0
 
 ## 16SER003 SERV.ORGANIZZAZIONE EVENTI FORMATIVI FINO AL 30/09/2027
 - ente: AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE | luogo ISTAT UDINE
@@ -72,6 +72,24 @@ Letti oggi 76, nuovi 0, gare aperte pertinenti 16. Errori: 0
 - esecuzione: evento in loco | parole chiave: eventi
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/5cd813e3-9468-499c-967b-3eeedfd93c2a
 - documenti: https://www.ariaspa.it
+
+## CONCORSO DI IDEE LOGO CCVP
+- ente: PROMOVARESE S.R.L. | luogo ISTAT VARESE
+- tipologia: BANDI | procedura: Aperta | CIG: BE03887B89
+- importo: 3.000 € | lotti: 1
+- pubblicato: 30/11/2026 07:00 | scadenza: 21/12/2026 12:00 | primo avvistamento: 2026-11-30
+- esecuzione: da remoto | parole chiave: logo
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/958d228e-787b-4340-b8e4-31238e91ef2a
+- documenti: https://promovarese.it/
+
+## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
+- ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
+- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BDFCC3F048
+- importo: 60.000 € | lotti: 1
+- pubblicato: 30/11/2026 07:00 | scadenza: 30/12/2026 23:59 | primo avvistamento: 2026-11-30
+- esecuzione: da remoto | parole chiave: promozion, pubblicit
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/7908a559-ceb0-41e6-8f6b-fce19607e414
+- documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/1f200f21d173bfd3
 
 ## SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.
 - ente: SPORT E SALUTE S.P.A. | luogo ISTAT ROMA
@@ -148,3 +166,12 @@ Servizio di riprese in movimento - per la copertura televisiva degli eventi dell
 - esecuzione: evento in loco | parole chiave: eventi, manifestazion
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/2e0f7883-3a14-4d71-aa6b-5e98c5b0d77f
 - documenti: https://gare.comune.matera.it/PortaleAppalti/it/procedure/codice/G01748
+
+## Avviso pubblico per la costituzione del nuovo elenco dei fornitori e dei prestatori di servizi di Alfa , su piattaforma telematica "Traspare", ai sensi dell’art. 50, comma 2, del d.lgs. 36/2023.
+- ente: AGENZIA REGIONALE PER IL LAVORO, LA FORMAZIONE E L'ACCREDITAMENTO | luogo ISTAT n.d.
+- tipologia: ELENCHI_OPERATORI_ECONOMICI | procedura: n.d. | CIG: n.d.
+- importo: n.d. | lotti: 1
+- pubblicato: 30/11/2026 07:00 | scadenza: n.d. | primo avvistamento: 2026-11-30
+- esecuzione: evento in loco | parole chiave: eventi
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/8dd82edb-29f6-4d1e-910a-a0a3665ff732
+- documenti: https://www.alfaliguria.it/bandi-e-avvisi/bandi,-avvisi-e-concorsi/avvisi-pubblici.html

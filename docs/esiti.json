@@ -1,14 +1,235 @@
 {
  "stato": {
-  "aggiornato": "2026-11-29T11:59",
-  "letti_oggi": 76,
-  "nuovi_oggi": 0,
-  "aperte_pertinenti": 16,
-  "esiti_pertinenti": 145,
-  "scartati_oggi": 20,
+  "aggiornato": "2026-11-30T13:47",
+  "letti_oggi": 73,
+  "nuovi_oggi": 11,
+  "aperte_pertinenti": 19,
+  "esiti_pertinenti": 151,
+  "scartati_oggi": 18,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:63e3b17f-59dd-4e0d-990a-a07a3b471640",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Partecipazione di Regione Lombardia alla manifestazione fieristica \"Artigiano in Fiera\" 2026 (5-13 dicembre 2026)",
+   "descrizione": "Partecipazione di Regione Lombardia alla manifestazione fieristica \"Artigiano in Fiera\" 2026 (5-13 dicembre 2026)",
+   "ente": "REGIONE LOMBARDIA",
+   "cf_ente": "80050050154",
+   "luogo_istat": "MILANO",
+   "luogo_nuts": "ITALIA",
+   "importo": 89600.0,
+   "lotti": 1,
+   "cig": [
+    "BD5AAC5BE6"
+   ],
+   "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-11-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/63e3b17f-59dd-4e0d-990a-a07a3b471640",
+   "link_documenti": null,
+   "link_ted": null,
+   "aggiudicatari": [
+    "GEFI SPA"
+   ],
+   "valore_aggiudicato": 89600.0,
+   "kw_score": 2,
+   "kw_trovate": [
+    "manifestazion",
+    "fiera"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-11-30"
+  },
+  {
+   "id": "anac:84218a16-7aec-404c-9bab-63aa8aee3d21",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Programma eventi  natalizi 2026-2027",
+   "descrizione": "Programma eventi  natalizi 2026-2027",
+   "ente": "COMUNE DI GELA",
+   "cf_ente": "82000890853",
+   "luogo_istat": "GELA",
+   "luogo_nuts": "Caltanissetta",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE06159B26"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-11-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/84218a16-7aec-404c-9bab-63aa8aee3d21",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/8ea5a0ca10f7cc8d",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-11-30"
+  },
+  {
+   "id": "anac:f844752e-be98-4da6-8a58-92b8761094ac",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "accordo quadro ex art. 59 D.Lgs 36/2023 con quattro operatori economici finalizzato all'affitto di spazi esterni per lo svolgimento dei test di accesso ai corsi di studio dell'Università degli Studi di Milano-Bicocca",
+   "descrizione": "accordo quadro ex art. 59 D.Lgs 36/2023 con quattro operatori economici finalizzato all'affitto di spazi esterni per lo svolgimento dei test di accesso ai corsi di studio dell'Università degli Studi di Milano-Bicocca",
+   "ente": "UNIVERSITA' DEGLI STUDI DI MILANO - BICOCCA",
+   "cf_ente": "12621570154",
+   "luogo_istat": "MILANO",
+   "luogo_nuts": "Milano",
+   "importo": 800000.0,
+   "lotti": 1,
+   "cig": [
+    "BC219CC2F3"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-11-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/f844752e-be98-4da6-8a58-92b8761094ac",
+   "link_documenti": "https://unimib.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G02371",
+   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:827904-2026:TEXT:IT:HTML",
+   "aggiudicatari": [
+    "RECRYTERA S.R.L."
+   ],
+   "valore_aggiudicato": 800000.0,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-11-30"
+  },
+  {
+   "id": "anac:bfc160ad-973d-496c-97ac-f8d1e43ab8e4",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Affidamento di servizi funzionali alla partecipazione della Regione Umbria al “Meeting per l’amicizia tra i popoli” edizione 2026.",
+   "descrizione": "Affidamento di servizi funzionali alla partecipazione della Regione Umbria al “Meeting per l’amicizia tra i popoli” edizione 2026.",
+   "ente": "REGIONE UMBRIA",
+   "cf_ente": "80000130544",
+   "luogo_istat": "RIMINI",
+   "luogo_nuts": "Rimini",
+   "importo": 88000.0,
+   "lotti": 1,
+   "cig": [
+    "BCB3B39A90"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-11-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/bfc160ad-973d-496c-97ac-f8d1e43ab8e4",
+   "link_documenti": "https://app.albofornitori.it/alboeproc/albo_regioneumbria",
+   "link_ted": null,
+   "aggiudicatari": [
+    "Fondazione Meeting per l'amicizia fra i popoli ets"
+   ],
+   "valore_aggiudicato": 88000.0,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-11-30"
+  },
+  {
+   "id": "anac:54f0cb7a-e03c-4993-b458-419f58231a67",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Realizzazione opera d'arte per progetto \"Terra di radici ed ali\"",
+   "descrizione": "Realizzazione opera d'arte per progetto \"Terra di radici ed ali\"",
+   "ente": "COMUNE DI CIVIDALE DEL FRIULI",
+   "cf_ente": "00512830308",
+   "luogo_istat": "CIVIDALE DEL FRIULI",
+   "luogo_nuts": "Udine",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE0703B345"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-11-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/54f0cb7a-e03c-4993-b458-419f58231a67",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3efb9b05f2c5b170",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-11-30"
+  },
+  {
+   "id": "anac:deacd33a-a218-430c-9051-ed541f47bf55",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Acquisizione dell’opera audiovisiva  cortometraggio PUCA",
+   "descrizione": "Acquisizione dell’opera audiovisiva  cortometraggio PUCA",
+   "ente": "FONDAZIONE CALABRIA FILM COMMISSION",
+   "cf_ente": "97050380795",
+   "luogo_istat": "CATANZARO",
+   "luogo_nuts": "Calabria",
+   "importo": 20491.8,
+   "lotti": 1,
+   "cig": [
+    "BDAC77D90E"
+   ],
+   "cpv": "Servizi di produzione di film e videocassette e servizi connessi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-11-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/deacd33a-a218-430c-9051-ed541f47bf55",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-semplice/e0484ab10e2cc835",
+   "link_ted": null,
+   "aggiudicatari": [
+    "GRUPPO MATCHES S.R.L."
+   ],
+   "valore_aggiudicato": 20491.8,
+   "kw_score": 8,
+   "kw_trovate": [
+    "video",
+    "audiovisiv",
+    "cortometraggi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "trasferta breve",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-11-30"
+  },
   {
    "id": "anac:288f3dfd-a08e-492e-9daf-7505560f1c2b",
    "fonte": "ANAC PVL",

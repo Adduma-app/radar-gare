@@ -1,11 +1,11 @@
 {
  "stato": {
-  "aggiornato": "2026-11-29T11:59",
-  "letti_oggi": 76,
-  "nuovi_oggi": 0,
-  "aperte_pertinenti": 16,
-  "esiti_pertinenti": 145,
-  "scartati_oggi": 20,
+  "aggiornato": "2026-11-30T13:47",
+  "letti_oggi": 73,
+  "nuovi_oggi": 11,
+  "aperte_pertinenti": 19,
+  "esiti_pertinenti": 151,
+  "scartati_oggi": 18,
   "errori": []
  },
  "gare": [
@@ -300,6 +300,77 @@
    "primo_avvistamento": "2026-11-20"
   },
   {
+   "id": "anac:958d228e-787b-4340-b8e4-31238e91ef2a",
+   "fonte": "ANAC PVL",
+   "tipologia": "BANDI",
+   "titolo": "CONCORSO DI IDEE LOGO CCVP",
+   "descrizione": "CONCORSO DI IDEE LOGO CCVP",
+   "ente": "PROMOVARESE S.R.L.",
+   "cf_ente": "02913900128",
+   "luogo_istat": "VARESE",
+   "luogo_nuts": null,
+   "importo": 3000.0,
+   "lotti": 1,
+   "cig": [
+    "BE03887B89"
+   ],
+   "cpv": "Servizi di composizione",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-11-30T07:00",
+   "scadenza": "2026-12-21T12:00",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/958d228e-787b-4340-b8e4-31238e91ef2a",
+   "link_documenti": "https://promovarese.it/",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "logo"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-11-30"
+  },
+  {
+   "id": "anac:7908a559-ceb0-41e6-8f6b-fce19607e414",
+   "fonte": "ANAC PVL",
+   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+   "titolo": "Servizio di promozione del tonnetto striato: Dal mare alla tavola.",
+   "descrizione": "Servizio di promozione del tonnetto striato: Dal mare alla tavola.",
+   "ente": "FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA",
+   "cf_ente": "05059630870",
+   "luogo_istat": "RIPOSTO",
+   "luogo_nuts": "Catania",
+   "importo": 60000.0,
+   "lotti": 1,
+   "cig": [
+    "BDFCC3F048"
+   ],
+   "cpv": "Servizi di gestione pubblicitaria",
+   "procedura": null,
+   "pubblicazione": "2026-11-30T07:00",
+   "scadenza": "2026-12-30T23:59",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/7908a559-ceb0-41e6-8f6b-fce19607e414",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/adi/1f200f21d173bfd3",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 4,
+   "kw_trovate": [
+    "promozion",
+    "pubblicit"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-11-30"
+  },
+  {
    "id": "anac:6715024b-c36a-48f8-ae22-a2d6c456c65d",
    "fonte": "ANAC PVL",
    "tipologia": "BANDI",
@@ -590,6 +661,39 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-11-23"
+  },
+  {
+   "id": "anac:8dd82edb-29f6-4d1e-910a-a0a3665ff732",
+   "fonte": "ANAC PVL",
+   "tipologia": "ELENCHI_OPERATORI_ECONOMICI",
+   "titolo": "Avviso pubblico per la costituzione del nuovo elenco dei fornitori e dei prestatori di servizi di Alfa , su piattaforma telematica \"Traspare\", ai sensi dell’art. 50, comma 2, del d.lgs. 36/2023.",
+   "descrizione": "Avviso pubblico per la costituzione del nuovo elenco dei fornitori e dei prestatori di servizi di Alfa , su piattaforma telematica \"Traspare\", ai sensi dell’art. 50, comma 2, del d.lgs. 36/2023.",
+   "ente": "AGENZIA REGIONALE PER IL LAVORO, LA FORMAZIONE E L'ACCREDITAMENTO",
+   "cf_ente": "02437860998",
+   "luogo_istat": null,
+   "luogo_nuts": null,
+   "importo": null,
+   "lotti": 1,
+   "cig": [],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": null,
+   "pubblicazione": "2026-11-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/8dd82edb-29f6-4d1e-910a-a0a3665ff732",
+   "link_documenti": "https://www.alfaliguria.it/bandi-e-avvisi/bandi,-avvisi-e-concorsi/avvisi-pubblici.html",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-11-30"
   }
  ]
 }
