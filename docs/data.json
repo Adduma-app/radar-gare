@@ -1,49 +1,14 @@
 {
  "stato": {
-  "aggiornato": "2026-11-30T13:47",
-  "letti_oggi": 73,
-  "nuovi_oggi": 11,
+  "aggiornato": "2026-12-01T21:12",
+  "letti_oggi": 82,
+  "nuovi_oggi": 7,
   "aperte_pertinenti": 19,
-  "esiti_pertinenti": 151,
-  "scartati_oggi": 18,
+  "esiti_pertinenti": 153,
+  "scartati_oggi": 25,
   "errori": []
  },
  "gare": [
-  {
-   "id": "anac:72b6f5e9-980c-4e66-8a3f-fcadb9f22ad7",
-   "fonte": "ANAC PVL",
-   "tipologia": "INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA",
-   "titolo": "16SER003 SERV.ORGANIZZAZIONE EVENTI FORMATIVI FINO AL 30/09/2027",
-   "descrizione": "16SER003 SERV.ORGANIZZAZIONE EVENTI FORMATIVI FINO AL 30/09/2027",
-   "ente": "AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE",
-   "cf_ente": "02948180308",
-   "luogo_istat": "UDINE",
-   "luogo_nuts": "Friuli-Venezia Giulia",
-   "importo": 540000.0,
-   "lotti": 1,
-   "cig": [
-    "BDDAD57B0B"
-   ],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": null,
-   "pubblicazione": "2026-11-19T07:00",
-   "scadenza": "2026-11-30T11:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/72b6f5e9-980c-4e66-8a3f-fcadb9f22ad7",
-   "link_documenti": "https://eappalti.regione.fvg.it/go/1351626701A1E9489E57",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 2,
-   "kw_trovate": [
-    "eventi"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": true,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-19"
-  },
   {
    "id": "anac:7d077db0-e6e3-4f14-b10c-0b34c3c35fc6",
    "fonte": "ANAC PVL",
@@ -407,6 +372,43 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-11-25"
+  },
+  {
+   "id": "anac:4e446dc3-d97d-4cc8-bf1a-e591da161ab9",
+   "fonte": "ANAC PVL",
+   "tipologia": "BANDI",
+   "titolo": "PROCEDURA APERTA PER LA PROGETTAZIONE E LA REALIZZAZIONE DI CAMPAGNA DI COMUNICAZIONE",
+   "descrizione": "PROGETTAZIONE E REALIZZAZIONE DI CAMPAGNA DI COMUNICAZIONE",
+   "ente": "SERVIZI ECOLOGICI INTEGRATI TOSCANA - SOCIETA' A RESPONSABILITA' LIMITATA",
+   "cf_ente": "01349420529",
+   "luogo_istat": "SIENA",
+   "luogo_nuts": null,
+   "importo": 532682.77,
+   "lotti": 1,
+   "cig": [
+    "BE034479B1"
+   ],
+   "cpv": "Servizi di campagne pubblicitarie",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-01T07:00",
+   "scadenza": "2027-01-14T11:00",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/4e446dc3-d97d-4cc8-bf1a-e591da161ab9",
+   "link_documenti": "https://start.toscana.it",
+   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:828817-2026:TEXT:IT:HTML",
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 7,
+   "kw_trovate": [
+    "comunicazione",
+    "campagna",
+    "pubblicit"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-01"
   },
   {
    "id": "anac:0285bc1a-d594-4fc6-8dec-651425c8b797",

@@ -1,14 +1,86 @@
 {
  "stato": {
-  "aggiornato": "2026-11-30T13:47",
-  "letti_oggi": 73,
-  "nuovi_oggi": 11,
+  "aggiornato": "2026-12-01T21:12",
+  "letti_oggi": 82,
+  "nuovi_oggi": 7,
   "aperte_pertinenti": 19,
-  "esiti_pertinenti": 151,
-  "scartati_oggi": 18,
+  "esiti_pertinenti": 153,
+  "scartati_oggi": 25,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:5527e402-6122-4ccf-b41f-4e869305fde1",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Richiesta di offerta per la pianificazione di una campagna pubblicitaria a tema montagna invernale sul network Grandi Stazioni Retail",
+   "descrizione": "Richiesta di offerta per la pianificazione di una campagna pubblicitaria a tema montagna invernale sul network Grandi Stazioni Retail",
+   "ente": "VISIT PIEMONTE SCRL",
+   "cf_ente": "09693360019",
+   "luogo_istat": "TORINO",
+   "luogo_nuts": "Torino",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE0A3332D2"
+   ],
+   "cpv": "Servizi di campagne pubblicitarie",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-01T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/5527e402-6122-4ccf-b41f-4e869305fde1",
+   "link_documenti": "https://trasparenza.visitpiemonte.servizipubblici.cloud/trasparenza/dettaglio_bandidigara_e_contratti.aspx?codiceLotto=635",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 5,
+   "kw_trovate": [
+    "campagna",
+    "pubblicit"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-01"
+  },
+  {
+   "id": "anac:5c744431-c632-4e8f-9881-b9fd1a295e15",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Partnership per organizzazione ritiri invernale del Norway Alpine Ski Team maschile per gli anni 2026-2030 e relativa acquisizione diritti promopubblicitari",
+   "descrizione": "Partnership per organizzazione ritiri invernale del Norway Alpine Ski Team maschile per gli anni 2026-2030 e relativa acquisizione diritti promopubblicitari",
+   "ente": "TRENTINO SVILUPPO S.P.A.",
+   "cf_ente": "00123240228",
+   "luogo_istat": "ANDALO",
+   "luogo_nuts": "Trento",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE0CBAA755"
+   ],
+   "cpv": "Servizi pubblicitari e di marketing",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-01T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/5c744431-c632-4e8f-9881-b9fd1a295e15",
+   "link_documenti": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=8d29bc81-841c-4985-bff1-ab203c46f5a2",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 4,
+   "kw_trovate": [
+    "pubblicit",
+    "marketing"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-01"
+  },
   {
    "id": "anac:63e3b17f-59dd-4e0d-990a-a07a3b471640",
    "fonte": "ANAC PVL",

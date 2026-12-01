@@ -1,224 +1,8 @@
 [
  {
-  "codiceScheda": "P7_1_3",
-  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-  "dataPubblicazione": "2026-11-30T07:00:00.975+00:00",
-  "dataScadenza": "2026-12-30T23:59:00.000+00:00",
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "Servizio di promozione del tonnetto striato: Dal mare alla tavola."
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "05059630870",
-          "denominazione_amministrazione": "FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/adi/1f200f21d173bfd3"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "lotto",
-         "cig": "BDFCC3F048",
-         "natura_principale": "Servizi",
-         "descrizione": "Lotto 1",
-         "cpv": "Servizi di gestione pubblicitaria",
-         "valore_complessivo_stimato": 60000.0,
-         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/adi/1f200f21d173bfd3",
-         "luogo_nuts": "Catania",
-         "luogo_istat": "RIPOSTO",
-         "termine_invito": "2026-12-30T23:59:00Z",
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "7908a559-ceb0-41e6-8f6b-fce19607e414",
-  "count": 27.0,
-  "paginationToken": "CP+eORoJKU/dQCuiAQAAGgJgARoGEICAgPgHIg5aDGsJOd5cs07q9ND+Aw==",
-  "score": 1.0,
-  "scoreDetails": {
-   "value": 1.0,
-   "description": "sum of:",
-   "details": [
-    {
-     "value": 0.0,
-     "description": "match on required clause, product of:",
-     "details": [
-      {
-       "value": 0.0,
-       "description": "# clause",
-       "details": []
-      },
-      {
-       "value": 1.0,
-       "description": "IndexOrDocValuesQuery(indexQuery=$type:dateV2/dataPubblicazione:[1795132800000 TO 1796046443588], dvQuery=$type:dateV2/dataPubblicazione:[1795132800000 TO 1796046443588])",
-       "details": []
-      }
-     ]
-    },
-    {
-     "value": 1.0,
-     "description": "sum of:",
-     "details": [
-      {
-       "value": 1.0,
-       "description": "$type:token/templates.template.sections.items.cpv:[[53 65 72 76 69 7a 69 20 64 69 20 67 65 73 74 69 6f 6e 65 20 70 75 62 62 6c 69 63 69 74 61 72 69 61] TO [53 65 72 76 69 7a 69 20 64 69 20 67 65 73 74 69 6f 6e 65 20 70 75 62 62 6c 69 63 69 74 61 72 69 61]]",
-       "details": []
-      }
-     ]
-    }
-   ]
-  },
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "0dc45f9f-c4dd-48b9-ab97-e1af3a88b00c",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-11-27T09:05:50.000+00:00",
-  "dataCreazione": "2026-11-27T08:05:50.976+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "P2_23",
-  "tipologia": "BANDI",
-  "dataPubblicazione": "2026-11-30T07:00:00.965+00:00",
-  "dataScadenza": "2026-12-21T12:00:00.000+00:00",
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "CONCORSO DI IDEE LOGO CCVP"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "02913900128",
-          "denominazione_amministrazione": "PROMOVARESE S.R.L."
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://promovarese.it/",
-        "tipo_procedura_aggiudicazione": "Aperta"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "lotto",
-         "cig": "BE03887B89",
-         "natura_principale": "Servizi",
-         "descrizione": "CONCORSO DI IDEE LOGO CCVP",
-         "cpv": "Servizi di composizione",
-         "valore_complessivo_stimato": 3000.0,
-         "documenti_di_gara_link": "https://promovarese.it/",
-         "luogo_istat": "VARESE",
-         "termine_ricezione": "2026-12-21T12:00:00Z"
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "958d228e-787b-4340-b8e4-31238e91ef2a",
-  "count": 27.0,
-  "paginationToken": "CID0ORoJKUXdQCuiAQAAGgJgARoGEICAgPgHIg5aDGsJYxEbb/L8cUZeMw==",
-  "score": 1.0,
-  "scoreDetails": {
-   "value": 1.0,
-   "description": "sum of:",
-   "details": [
-    {
-     "value": 0.0,
-     "description": "match on required clause, product of:",
-     "details": [
-      {
-       "value": 0.0,
-       "description": "# clause",
-       "details": []
-      },
-      {
-       "value": 1.0,
-       "description": "IndexOrDocValuesQuery(indexQuery=$type:dateV2/dataPubblicazione:[1795132800000 TO 1796046443588], dvQuery=$type:dateV2/dataPubblicazione:[1795132800000 TO 1796046443588])",
-       "details": []
-      }
-     ]
-    },
-    {
-     "value": 1.0,
-     "description": "sum of:",
-     "details": [
-      {
-       "value": 1.0,
-       "description": "$type:token/templates.template.sections.items.cpv:[[53 65 72 76 69 7a 69 20 64 69 20 63 6f 6d 70 6f 73 69 7a 69 6f 6e 65] TO [53 65 72 76 69 7a 69 20 64 69 20 63 6f 6d 70 6f 73 69 7a 69 6f 6e 65]]",
-       "details": []
-      }
-     ]
-    }
-   ]
-  },
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "e22f09c6-f2a8-48e3-aab0-115f75e9068f",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-11-27T12:01:37.000+00:00",
-  "dataCreazione": "2026-11-27T11:01:37.965+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "A2_29",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-11-30T07:00:00.706+00:00",
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-01T07:00:00.726+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -226,7 +10,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Procedura negoziata ai sensi dell'art. 50, comma 1, lett. e), del d.lgs. n. 36/2023 per l'affidamento per un periodo di 15 (quindici) mesi, prorogabile di ulteriori 2 (due) mesi, della gestione del Castello di San Michele nell'ambito del progetto finanziato dalla Regione Autonoma della Sardegna per la gestione dei beni culturali cittadini e del Castello San Michele."
+      "descrizione": "Trentodoc Festival e Festival dello Sport 2026 - Servizio di stampa, posa, montaggio e smontaggio grafiche "
      },
      "sections": [
       {
@@ -234,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "00147990923",
-          "denominazione_amministrazione": "COMUNE DI CAGLIARI"
+          "codice_fiscale": "00123240228",
+          "denominazione_amministrazione": "TRENTINO SVILUPPO S.P.A."
          }
         ]
        }
@@ -243,10 +27,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://appalti.comune.cagliari.it/PortaleAppalti/it/procedure/codice/G02325",
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Negoziata con previa indizione di gara / competitiva con negoziazione"
+        "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=bd26ddf1-6f2d-47e5-9f08-c5f85b395755"
        }
       },
       {
@@ -254,23 +35,98 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BD43091185",
+         "cig": "BCF6B93949",
          "natura_principale": "Servizi",
-         "descrizione": "Procedura negoziata ai sensi dell'art. 50, comma 1, lett. e), del d.lgs. n. 36/2023 per l'affidamento per un periodo di 15 (quindici) mesi, prorogabile di ulteriori 2 (due) mesi, della gestione del Castello di San Michele nell'ambito del progetto finanziato dalla Regione Autonoma della Sardegna per la gestione dei beni culturali cittadini e del Castello San Michele.",
+         "descrizione": "Trentodoc Festival e Festival dello Sport 2026 - Servizio di stampa, posa, montaggio e smontaggio grafiche ",
+         "cpv": "Servizi di progettazione grafica",
+         "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=bd26ddf1-6f2d-47e5-9f08-c5f85b395755",
+         "luogo_nuts": "Trento",
+         "luogo_istat": "TRENTO",
+         "data_stipula_contratto": "2026-10-24T01:00:00+01:00",
+         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "f4089b66-e0dd-46c0-9f1a-55bd431deff3",
+  "count": 34.0,
+  "paginationToken": "CK7UQhoJKVY4ZzCiAQAAGgJgARoGEICAgPgHIg5aDGsNiS0iRJnUaqErWQ==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "7f816cbb-e9f1-4ec3-b94a-8fb71247ef7a",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-11-30T15:33:17.000+00:00",
+  "dataCreazione": "2026-11-30T14:33:17.727+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "A7_1_2",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-01T07:00:00.721+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "Realizzazione di un progetto espositivo unitario articolato in due mostre temporanee presso i Palazzi dell'Arte di Rimini, nel periodo ottobre 2026 gennaio 2027 e febbraio-maggio 2027. Decisione di contrarre e affidamento mediante procedura negoziata senza pubblicazione di un bando ai sensi dellart. 76, comma 2, lett. b), n. 2, del D.Lgs. 36/2023."
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "00304260409",
+          "denominazione_amministrazione": "COMUNE DI RIMINI"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://appaltiecontratti.comune.rimini.it/PortaleAppalti/it/procedure/codice/G14177",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BD66A1E39C",
+         "natura_principale": "Servizi",
+         "descrizione": "Realizzazione di un progetto espositivo unitario articolato in due mostre temporanee presso i Palazzi dell'Arte di Rimini, nel periodo ottobre 2026 gennaio 2027 e febbraio-maggio 2027. Decisione di contrarre e affidamento mediante procedura negoziata senza pubblicazione di un bando ai sensi dellart. 76, comma 2, lett. b), n. 2, del D.Lgs. 36/2023.",
          "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "valore_complessivo_stimato": 678128.7,
-         "luogo_nuts": "Cagliari",
-         "luogo_istat": "CAGLIARI",
-         "valore_offerta_vincente": 558000.0,
+         "valore_complessivo_stimato": 510000.0,
+         "luogo_nuts": "Rimini",
+         "luogo_istat": "RIMINI",
+         "valore_offerta_vincente": 500000.0,
          "accordo_quadro": "Nulla",
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
          "aggiudicatari": [
           {
-           "importo": 558000.0,
+           "importo": 500000.0,
            "soggetti": [
             {
-             "codice_fiscale": "92066630929",
-             "denominazione": "Orientare s.r.l."
+             "codice_fiscale": "07450841007",
+             "denominazione": "MondoMostre SRL"
             }
            ]
           }
@@ -289,50 +145,110 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "d4d2f74c-7480-4470-8ea2-d06f2528567a",
-  "count": 27.0,
-  "paginationToken": "COvDOxoJKULcQCuiAQAAGgJgARoGEICAgPgHIg5aDGsJoyTXpa4V1wUQEg==",
-  "score": 1.0,
-  "scoreDetails": {
-   "value": 1.0,
-   "description": "sum of:",
-   "details": [
-    {
-     "value": 0.0,
-     "description": "match on required clause, product of:",
-     "details": [
+  "idAvviso": "85cf73b6-ffdc-46df-b26d-dbb1b0ed4c6b",
+  "count": 34.0,
+  "paginationToken": "CJzePhoJKVE4ZzCiAQAAGgJgARoGEICAgPgHIg5aDGsNWKbr1RbXDpzTlw==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "2396fac4-1b8f-42bf-96ef-bd40e7ea2ace",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-11-30T12:06:14.000+00:00",
+  "dataCreazione": "2026-11-30T11:06:14.721+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "AD2_25",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-01T07:00:00.656+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "Richiesta di offerta per la pianificazione di una campagna pubblicitaria a tema montagna invernale sul network Grandi Stazioni Retail"
+     },
+     "sections": [
       {
-       "value": 0.0,
-       "description": "# clause",
-       "details": []
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "09693360019",
+          "denominazione_amministrazione": "VISIT PIEMONTE SCRL"
+         }
+        ]
+       }
       },
       {
-       "value": 1.0,
-       "description": "IndexOrDocValuesQuery(indexQuery=$type:dateV2/dataPubblicazione:[1795132800000 TO 1796046443588], dvQuery=$type:dateV2/dataPubblicazione:[1795132800000 TO 1796046443588])",
-       "details": []
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://trasparenza.visitpiemonte.servizipubblici.cloud/trasparenza/dettaglio_bandidigara_e_contratti.aspx?codiceLotto=635",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BE0A3332D2",
+         "natura_principale": "Servizi",
+         "descrizione": "Richiesta di offerta per la pianificazione di una campagna pubblicitaria a tema montagna invernale sul network Grandi Stazioni Retail",
+         "cpv": "Servizi di campagne pubblicitarie",
+         "documenti_di_gara_link": "https://trasparenza.visitpiemonte.servizipubblici.cloud/trasparenza/dettaglio_bandidigara_e_contratti.aspx?codiceLotto=635",
+         "luogo_nuts": "Torino",
+         "luogo_istat": "TORINO",
+         "valore_affidamento": 210655.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari_ad": [
+          {
+           "importo": 210655.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "13925511001",
+             "denominazione": "GRANDI STAZIONI RETAIL SPA"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
-    {
-     "value": 1.0,
-     "description": "sum of:",
-     "details": [
-      {
-       "value": 1.0,
-       "description": "$type:token/templates.template.sections.items.cpv:[[53 65 72 76 69 7a 69 20 64 69 20 6f 72 67 61 6e 69 7a 7a 61 7a 69 6f 6e 65 20 64 69 20 6d 6f 73 74 72 65 2c 20 66 69 65 72 65 20 65 20 63 6f 6e 67 72 65 73 73 69] TO [53 65 72 76 69 7a 69 20 64 69 20 6f 72 67 61 6e 69 7a 7a 61 7a 69 6f 6e 65 20 64 69 20 6d 6f 73 74 72 65 2c 20 66 69 65 72 65 20 65 20 63 6f 6e 67 72 65 73 73 69]]",
-       "details": []
-      }
-     ]
-    }
-   ]
-  },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "5527e402-6122-4ccf-b41f-4e869305fde1",
+  "count": 34.0,
+  "paginationToken": "CKjdPhoJKRA4ZzCiAQAAGgJgARoGEICAgPgHIg5aDGsNUIDr1RbXDpzRGw==",
+  "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "267217e4-ea15-4340-b525-3c785c50b6cd",
+  "idAppalto": "ea33017f-5c24-4df1-a2d7-2ca817db9b38",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-11-27T16:35:00.000+00:00",
-  "dataCreazione": "2026-11-27T15:35:00.707+00:00",
+  "dataPCP": "2026-11-30T11:31:28.000+00:00",
+  "dataCreazione": "2026-11-30T10:31:28.656+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

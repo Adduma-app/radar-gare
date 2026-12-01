@@ -1,14 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-11-30T13:47
-Letti oggi 73, nuovi 11, gare aperte pertinenti 19. Errori: 0
-
-## 16SER003 SERV.ORGANIZZAZIONE EVENTI FORMATIVI FINO AL 30/09/2027
-- ente: AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE | luogo ISTAT UDINE
-- tipologia: INDAGINI_DI_MERCATO_PARI_O_SOPRA_SOGLIA | procedura: n.d. | CIG: BDDAD57B0B
-- importo: 540.000 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 19/11/2026 07:00 | scadenza: 30/11/2026 11:00 | primo avvistamento: 2026-11-19
-- esecuzione: evento in loco | parole chiave: eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/72b6f5e9-980c-4e66-8a3f-fcadb9f22ad7
-- documenti: https://eappalti.regione.fvg.it/go/1351626701A1E9489E57
+# Radar gare Adduma, aggiornato 2026-12-01T21:12
+Letti oggi 82, nuovi 7, gare aperte pertinenti 19. Errori: 0
 
 ## SERVIZIO DI SERVICE AUDIO E LUCI PER LE MANIFESTAZIONI ORGANIZZATE DAL COMUNE – TRIENNIO 2027/2029
 - ente: COMUNE DI PONTE SAN PIETRO | luogo ISTAT PONTE SAN PIETRO
@@ -99,6 +90,15 @@ Letti oggi 73, nuovi 11, gare aperte pertinenti 19. Errori: 0
 - esecuzione: evento in loco | parole chiave: eventi, allestiment
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/6715024b-c36a-48f8-ae22-a2d6c456c65d
 - documenti: https://procurement.sportesalute.eu/portalegare/index.php/bandi
+
+## PROCEDURA APERTA PER LA PROGETTAZIONE E LA REALIZZAZIONE DI CAMPAGNA DI COMUNICAZIONE
+- ente: SERVIZI ECOLOGICI INTEGRATI TOSCANA - SOCIETA' A RESPONSABILITA' LIMITATA | luogo ISTAT SIENA
+- tipologia: BANDI | procedura: Aperta | CIG: BE034479B1
+- importo: 532.683 € (FUORI TAGLIA) | lotti: 1
+- pubblicato: 01/12/2026 07:00 | scadenza: 14/01/2027 11:00 | primo avvistamento: 2026-12-01
+- esecuzione: da remoto | parole chiave: comunicazione, campagna, pubblicit
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/4e446dc3-d97d-4cc8-bf1a-e591da161ab9
+- documenti: https://start.toscana.it
 
 ## PROCEDURA DI GARA APERTA, SUDDIVISA IN N. 2 LOTTI, AI SENSI DEGLI ARTICOLI 59 E 71 DEL D.LGS. 36/2023, DA REALIZZARSI MEDIANTE PIATTAFORMA TELEMATICA, PER LA CONCLUSIONE DI ACCORDI QUADRO AVENTI AD OGGETTO L’AFFIDAMENTO DEI SERVIZI DI EVENTI E DI COMUNICAZIONE DI INVITALIA
 
