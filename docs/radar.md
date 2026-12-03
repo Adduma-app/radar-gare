@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-01T21:12
-Letti oggi 82, nuovi 7, gare aperte pertinenti 19. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-03T02:24
+Letti oggi 97, nuovi 11, gare aperte pertinenti 21. Errori: 0
 
 ## SERVIZIO DI SERVICE AUDIO E LUCI PER LE MANIFESTAZIONI ORGANIZZATE DAL COMUNE – TRIENNIO 2027/2029
 - ente: COMUNE DI PONTE SAN PIETRO | luogo ISTAT PONTE SAN PIETRO
@@ -120,6 +120,24 @@ LOTTO 2: AQ DEI SERVIZI DI CREATIVITA' E CONTENUTI MULTIMEDIALI DI INVITALIA
 - esecuzione: evento in loco | parole chiave: evento, eventi
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/7a46bcc4-d9cf-4696-8b9d-5e2c5842e7f4
 - documenti: https://eappalti-sat.regione.fvg.it/Application/CustomDoc/DettaglioProcedura.asp?ID=349586
+
+## Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo
+- ente: UNIVERSITA' DEGLI STUDI DI BERGAMO | luogo ISTAT BERGAMO
+- tipologia: BANDI | procedura: Aperta | CIG: BD858EF978
+- importo: 948.341 € (FUORI TAGLIA) | lotti: 1
+- pubblicato: 02/12/2026 07:00 | scadenza: 22/01/2027 11:00 | primo avvistamento: 2026-12-03
+- esecuzione: da remoto | parole chiave: comunicazione, pubblicit
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/42e7ebf7-4e05-4cfa-8e73-190ee83cc49f
+- documenti: https://unibg.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03738
+
+## AP406 Accordo quadro riprese video
+- ente: GALLERIA DI BASE DEL BRENNERO BBT SE | luogo ISTAT BOLZANO/BOZEN
+- tipologia: BANDI | procedura: Aperta | CIG: BE09FD8DF0
+- importo: 400.014 € (FUORI TAGLIA) | lotti: 1
+- pubblicato: 02/12/2026 07:00 | scadenza: 05/02/2027 11:00 | primo avvistamento: 2026-12-03
+- esecuzione: trasferta breve | parole chiave: video, filmat, documentari, riprese
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/73b355fe-fe34-4ebc-960e-8a3b26583523
+- documenti: https://www.bandi-altoadige.it/tendering/tenders/072034-2026/view/detail/1
 
 ## Avviso pubblico finalizzato all' acquisizione di manifestazioni di interesse per l'affidamento del servizio di organizzazione e realizzazione di un evento natalizio presso una sede istituzionale, comprensivo di animazione e intrattenimento, nonché di fornitura a noleggio, allestimento e successivo disallestimento di un albero di Natale con addobbi per il periodo delle Festività Natalizie, per la realizzazione degli eventi connessi all'iniziativa Giocattolo Sospeso anno 2026.
 - ente: COMUNE DI NAPOLI | luogo ISTAT n.d.

@@ -1,14 +1,275 @@
 {
  "stato": {
-  "aggiornato": "2026-12-01T21:12",
-  "letti_oggi": 82,
-  "nuovi_oggi": 7,
-  "aperte_pertinenti": 19,
-  "esiti_pertinenti": 153,
-  "scartati_oggi": 25,
+  "aggiornato": "2026-12-03T02:24",
+  "letti_oggi": 97,
+  "nuovi_oggi": 11,
+  "aperte_pertinenti": 21,
+  "esiti_pertinenti": 160,
+  "scartati_oggi": 29,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:fbca5267-57ba-4369-ad1f-7ccc7dd08b31",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Procedura negoziata senza previa pubblicazione di un bando di gara per acquisto spazio espositivo per la partecipazione alla manifestazione \"Artigiano in Fiera 2026\"",
+   "descrizione": "Procedura negoziata senza previa pubblicazione di un bando di gara per acquisto spazio espositivo per la partecipazione alla manifestazione \"Artigiano in Fiera 2026\"",
+   "ente": "TRENTINO SVILUPPO S.P.A.",
+   "cf_ente": "00123240228",
+   "luogo_istat": "MILANO",
+   "luogo_nuts": "Milano",
+   "importo": 262950.0,
+   "lotti": 1,
+   "cig": [
+    "BDFC443982"
+   ],
+   "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-02T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/fbca5267-57ba-4369-ad1f-7ccc7dd08b31",
+   "link_documenti": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=6c31ad3d-5756-4c6f-92c8-d59184713dc7",
+   "link_ted": null,
+   "aggiudicatari": [
+    "GE.FI - GESTIONE FIERE SPA"
+   ],
+   "valore_aggiudicato": 262950.0,
+   "kw_score": 2,
+   "kw_trovate": [
+    "manifestazion",
+    "fiera"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-03"
+  },
+  {
+   "id": "anac:eb2e4dd9-bcdc-4942-a971-ea2c3978f811",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Copia di Fornitura area espositiva e allestimento personalizzato REGIONE Abruzzo attività produttive Artigiano in Fiera 2026",
+   "descrizione": "Copia di Fornitura area espositiva e allestimento personalizzato REGIONE Abruzzo attività produttive Artigiano in Fiera 2026",
+   "ente": "CAMERA DI COMMERCIO INDUSTRIA ARTIGIANATO AGRICOLTURA CHIETI PESCARA",
+   "cf_ente": "02558590697",
+   "luogo_istat": "MILANO",
+   "luogo_nuts": "Milano",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE0E64C1BB"
+   ],
+   "cpv": "Servizi di organizzazione di fiere ed esposizioni",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-02T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/eb2e4dd9-bcdc-4942-a971-ea2c3978f811",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/72325a8b36c32210",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 3,
+   "kw_trovate": [
+    "allestiment",
+    "fiera"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-03"
+  },
+  {
+   "id": "anac:39e180fb-1ebb-44b0-a3c2-cd4cb99cf2c2",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "AFFIDAMENTO DEL SERVIZIO DI INSTALLAZIONE E GESTIONE DI UNA PISTA DI PATTINAGGIO SU GHIACCIO E REALIZZAZIONE EVENTI CORRELATI DURANTE LE FESTIVITA’ NATALIZIE 2026.",
+   "descrizione": "AFFIDAMENTO DEL SERVIZIO DI INSTALLAZIONE E GESTIONE DI UNA PISTA DI PATTINAGGIO SU GHIACCIO E REALIZZAZIONE EVENTI CORRELATI DURANTE LE FESTIVITA’ NATALIZIE 2026.",
+   "ente": "COMUNE DI BOVISIO MASCIAGO",
+   "cf_ente": "03959350152",
+   "luogo_istat": "BOVISIO-MASCIAGO",
+   "luogo_nuts": "Monza e della Brianza",
+   "importo": 15000.0,
+   "lotti": 1,
+   "cig": [
+    "BD57DA4E0F"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-02T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/39e180fb-1ebb-44b0-a3c2-cd4cb99cf2c2",
+   "link_documenti": "https://bovisiomasciago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/10567412",
+   "link_ted": null,
+   "aggiudicatari": [
+    "MAGIC PARK DI CARONNI NICOLAS"
+   ],
+   "valore_aggiudicato": 15000.0,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-03"
+  },
+  {
+   "id": "anac:c1a744db-02ef-4e05-95a8-a806830c3f06",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Procedura aperta in ambito comunitario per l’affidamento, mediante successivi contratti applicativi, di un Accordo Quadro della durata di 36 mesi, con un unico operatore economico, per l’esecuzione di servizi di allestimento e supporto logistico in occasione di eventi organizzati o sponsorizzati da PromoTurismoFVG nell’ambito del territorio della Regione Friuli Venezia Giulia",
+   "descrizione": "ACCORDO QUADRO SERVIZI ALLESTIMENTO E SUPPORTO LOGISTICO EVENTI",
+   "ente": "PROMOTURISMOFVG",
+   "cf_ente": "01218220323",
+   "luogo_istat": "UDINE",
+   "luogo_nuts": null,
+   "importo": 4600000.0,
+   "lotti": 1,
+   "cig": [
+    "BC89BA5665"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-02T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/c1a744db-02ef-4e05-95a8-a806830c3f06",
+   "link_documenti": "https://eappalti.regione.fvg.it/web/index.html",
+   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:835008-2026:TEXT:IT:HTML",
+   "aggiudicatari": [
+    "GIRBA SRL"
+   ],
+   "valore_aggiudicato": 3000000.0,
+   "kw_score": 4,
+   "kw_trovate": [
+    "eventi",
+    "allestiment"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-03"
+  },
+  {
+   "id": "anac:04dc3db5-d108-4d8f-961d-836537addd5d",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "TUR MC - ORGANIZZAZIONE EVENTO CONNECT 2027",
+   "descrizione": "TUR MC - ORGANIZZAZIONE EVENTO CONNECT 2027",
+   "ente": "PROMOTURISMOFVG",
+   "cf_ente": "01218220323",
+   "luogo_istat": "RONCHI DEI LEGIONARI",
+   "luogo_nuts": "Friuli-Venezia Giulia",
+   "importo": 250000.0,
+   "lotti": 1,
+   "cig": [
+    "BB03740CD1"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-02T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/04dc3db5-d108-4d8f-961d-836537addd5d",
+   "link_documenti": null,
+   "link_ted": null,
+   "aggiudicatari": [
+    "THE AIRPORT AGENCY-FRANCE (CONNECT-EVENTS)"
+   ],
+   "valore_aggiudicato": 250000.0,
+   "kw_score": 4,
+   "kw_trovate": [
+    "evento",
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-03"
+  },
+  {
+   "id": "anac:d5cbd3ba-2911-49ad-9360-1fe1c4eee25e",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "SERVIZIO DI ORGANIZZAZIONE E SUPPORTO ALLA COMUNICAZIONE DEGLI EVENTI NELL’AMBITO DELLA PAVIA INNOVATION WEEK 2027",
+   "descrizione": "SERVIZIO DI ORGANIZZAZIONE E SUPPORTO ALLA COMUNICAZIONE DEGLI EVENTI NELL’AMBITO DELLA PAVIA INNOVATION WEEK 2027",
+   "ente": "CMP SVILUPPOIMPRESA - AZIENDA SPECIALE DELLA CAMERA DI COMMERCIO DI CREMONA-MANTOVA-PAVIA",
+   "cf_ente": "02133390183",
+   "luogo_istat": "PAVIA",
+   "luogo_nuts": null,
+   "importo": 110000.0,
+   "lotti": 1,
+   "cig": [
+    "BDBC2FD46B"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-02T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/d5cbd3ba-2911-49ad-9360-1fe1c4eee25e",
+   "link_documenti": "https://www.cmpsviluppoimpresa.it/amministrazione-trasparente-cmp/",
+   "link_ted": null,
+   "aggiudicatari": [
+    "Pirene srl"
+   ],
+   "valore_aggiudicato": 97777.0,
+   "kw_score": 4,
+   "kw_trovate": [
+    "comunicazione",
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-03"
+  },
+  {
+   "id": "anac:62a48cd6-80f5-4efa-9c6f-bf5adfc4f030",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Fornitura area espositiva e allestimento personalizzato REGIONE Abruzzo attività produttive Artigiano in Fiera 2026",
+   "descrizione": "Fornitura area espositiva e allestimento personalizzato REGIONE Abruzzo attività produttive Artigiano in Fiera 2026",
+   "ente": "CAMERA DI COMMERCIO INDUSTRIA ARTIGIANATO AGRICOLTURA CHIETI PESCARA",
+   "cf_ente": "02558590697",
+   "luogo_istat": "MILANO",
+   "luogo_nuts": "Chieti",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE0F02956C"
+   ],
+   "cpv": "Servizi di organizzazione di fiere ed esposizioni",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-02T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/62a48cd6-80f5-4efa-9c6f-bf5adfc4f030",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/c53b6eea2953e2fd",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 3,
+   "kw_trovate": [
+    "allestiment",
+    "fiera"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-03"
+  },
   {
    "id": "anac:5527e402-6122-4ccf-b41f-4e869305fde1",
    "fonte": "ANAC PVL",

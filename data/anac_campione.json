@@ -1,8 +1,8 @@
 [
  {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-01T07:00:00.726+00:00",
+  "codiceScheda": "A2_29",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-02T07:00:00.375+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -10,7 +10,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Trentodoc Festival e Festival dello Sport 2026 - Servizio di stampa, posa, montaggio e smontaggio grafiche "
+      "descrizione": "Procedura negoziata senza previa pubblicazione di un bando di gara per acquisto spazio espositivo per la partecipazione alla manifestazione \"Artigiano in Fiera 2026\""
      },
      "sections": [
       {
@@ -27,79 +27,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=bd26ddf1-6f2d-47e5-9f08-c5f85b395755"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BCF6B93949",
-         "natura_principale": "Servizi",
-         "descrizione": "Trentodoc Festival e Festival dello Sport 2026 - Servizio di stampa, posa, montaggio e smontaggio grafiche ",
-         "cpv": "Servizi di progettazione grafica",
-         "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=bd26ddf1-6f2d-47e5-9f08-c5f85b395755",
-         "luogo_nuts": "Trento",
-         "luogo_istat": "TRENTO",
-         "data_stipula_contratto": "2026-10-24T01:00:00+01:00",
-         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "f4089b66-e0dd-46c0-9f1a-55bd431deff3",
-  "count": 34.0,
-  "paginationToken": "CK7UQhoJKVY4ZzCiAQAAGgJgARoGEICAgPgHIg5aDGsNiS0iRJnUaqErWQ==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "7f816cbb-e9f1-4ec3-b94a-8fb71247ef7a",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-11-30T15:33:17.000+00:00",
-  "dataCreazione": "2026-11-30T14:33:17.727+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "A7_1_2",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-01T07:00:00.721+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "Realizzazione di un progetto espositivo unitario articolato in due mostre temporanee presso i Palazzi dell'Arte di Rimini, nel periodo ottobre 2026 gennaio 2027 e febbraio-maggio 2027. Decisione di contrarre e affidamento mediante procedura negoziata senza pubblicazione di un bando ai sensi dellart. 76, comma 2, lett. b), n. 2, del D.Lgs. 36/2023."
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "00304260409",
-          "denominazione_amministrazione": "COMUNE DI RIMINI"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://appaltiecontratti.comune.rimini.it/PortaleAppalti/it/procedure/codice/G14177",
+        "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=6c31ad3d-5756-4c6f-92c8-d59184713dc7",
         "accordo_quadro": "Nulla",
         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
         "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
@@ -110,23 +38,23 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BD66A1E39C",
+         "cig": "BDFC443982",
          "natura_principale": "Servizi",
-         "descrizione": "Realizzazione di un progetto espositivo unitario articolato in due mostre temporanee presso i Palazzi dell'Arte di Rimini, nel periodo ottobre 2026 gennaio 2027 e febbraio-maggio 2027. Decisione di contrarre e affidamento mediante procedura negoziata senza pubblicazione di un bando ai sensi dellart. 76, comma 2, lett. b), n. 2, del D.Lgs. 36/2023.",
+         "descrizione": "Acquisto spazio espositivo per la partecipazione alla manifestazione \"Artigiano in Fiera 2026\"",
          "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "valore_complessivo_stimato": 510000.0,
-         "luogo_nuts": "Rimini",
-         "luogo_istat": "RIMINI",
-         "valore_offerta_vincente": 500000.0,
+         "valore_complessivo_stimato": 262950.0,
+         "luogo_nuts": "Milano",
+         "luogo_istat": "MILANO",
+         "valore_offerta_vincente": 262950.0,
          "accordo_quadro": "Nulla",
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
          "aggiudicatari": [
           {
-           "importo": 500000.0,
+           "importo": 262950.0,
            "soggetti": [
             {
-             "codice_fiscale": "07450841007",
-             "denominazione": "MondoMostre SRL"
+             "codice_fiscale": "11402090150",
+             "denominazione": "GE.FI - GESTIONE FIERE SPA"
             }
            ]
           }
@@ -145,17 +73,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "85cf73b6-ffdc-46df-b26d-dbb1b0ed4c6b",
-  "count": 34.0,
-  "paginationToken": "CJzePhoJKVE4ZzCiAQAAGgJgARoGEICAgPgHIg5aDGsNWKbr1RbXDpzTlw==",
+  "idAvviso": "fbca5267-57ba-4369-ad1f-7ccc7dd08b31",
+  "count": 38.0,
+  "paginationToken": "CNe0QxoJKfeSjTWiAQAAGgJgARoGEICAgPgHIg5aDGsO15ppiAwMSklliA==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "2396fac4-1b8f-42bf-96ef-bd40e7ea2ace",
+  "idAppalto": "a8dadb22-7838-45d8-a381-f694081bed4f",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-11-30T12:06:14.000+00:00",
-  "dataCreazione": "2026-11-30T11:06:14.721+00:00",
+  "dataPCP": "2026-12-01T15:20:10.000+00:00",
+  "dataCreazione": "2026-12-01T14:20:10.376+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -165,9 +93,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "AD2_25",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-01T07:00:00.656+00:00",
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-02T07:00:00.322+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -175,7 +103,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Richiesta di offerta per la pianificazione di una campagna pubblicitaria a tema montagna invernale sul network Grandi Stazioni Retail"
+      "descrizione": "Servizio di realizzazione di una campagna visual comprendente la realizzazione di materiali grafici e di un set di immagini e video coordinati tra loro per la documentazione visiva del Trasferimento Tecnologico INFN  Progetto OPEN.INFN 2 Open INnovation from Fundamental Nuclear Research  POC  PON Governance e Capacità Istituzionale 2014 2020  Asse 2 Ob. Spec. 2.1  Azione 2.1.1  CUP I53B25000000001"
      },
      "sections": [
       {
@@ -183,8 +111,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "09693360019",
-          "denominazione_amministrazione": "VISIT PIEMONTE SCRL"
+          "codice_fiscale": "84001850589",
+          "denominazione_amministrazione": "ISTITUTO NAZIONALE DI FISICA NUCLEARE (I.N.F.N.)"
          }
         ]
        }
@@ -192,10 +120,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://trasparenza.visitpiemonte.servizipubblici.cloud/trasparenza/dettaglio_bandidigara_e_contratti.aspx?codiceLotto=635",
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
+        "documenti_di_gara_link": "https://servizi-dac.dsi.infn.it"
        }
       },
       {
@@ -203,27 +128,97 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE0A3332D2",
+         "cig": "BB1B301ED2",
          "natura_principale": "Servizi",
-         "descrizione": "Richiesta di offerta per la pianificazione di una campagna pubblicitaria a tema montagna invernale sul network Grandi Stazioni Retail",
+         "descrizione": "Servizio di realizzazione di una campagna visual comprendente la realizzazione di materiali grafici e di un set di immagini e video coordinati tra loro per la documentazione visiva del Trasferimento Tecnologico INFN  Progetto OPEN.INFN 2 Open INnovation from Fundamental Nuclear Research  POC  PON Governance e Capacità Istituzionale 2014 2020  Asse 2 Ob. Spec. 2.1  Azione 2.1.1  CUP I53B25000000001",
+         "cpv": "Servizi di consulenza in pubbliche relazioni",
+         "documenti_di_gara_link": "https://servizi-dac.dsi.infn.it",
+         "luogo_nuts": "L'Aquila",
+         "luogo_istat": "L'AQUILA",
+         "data_stipula_contratto": "2026-10-05T12:00:00Z",
+         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "42765e31-7b3f-4c16-a399-9964056fcaa1",
+  "count": 38.0,
+  "paginationToken": "CJauQxoJKcKSjTWiAQAAGgJgARoGEICAgPgHIg5aDGsOq0zq7Nfm2HZA0A==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "dc7ecd5f-5f2a-4d06-a1bb-636500e90045",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-01T12:11:08.000+00:00",
+  "dataCreazione": "2026-12-01T11:11:08.322+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "P1_16",
+  "tipologia": "BANDI",
+  "dataPubblicazione": "2026-12-02T07:00:00.176+00:00",
+  "dataScadenza": "2027-01-22T11:00:00.000+00:00",
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:833027-2026:TEXT:IT:HTML",
+      "titolo": "Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo",
+      "descrizione": "Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "80004350163",
+          "denominazione_amministrazione": "UNIVERSITA' DEGLI STUDI DI BERGAMO"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://unibg.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03738",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Aperta",
+        "asta_elettronica": "false"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "lotto",
+         "cig": "BD858EF978",
+         "natura_principale": "Servizi",
+         "descrizione": "Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo",
          "cpv": "Servizi di campagne pubblicitarie",
-         "documenti_di_gara_link": "https://trasparenza.visitpiemonte.servizipubblici.cloud/trasparenza/dettaglio_bandidigara_e_contratti.aspx?codiceLotto=635",
-         "luogo_nuts": "Torino",
-         "luogo_istat": "TORINO",
-         "valore_affidamento": 210655.0,
+         "valore_complessivo_stimato": 948340.69,
+         "documenti_di_gara_link": "https://unibg.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03738",
+         "luogo_nuts": "Bergamo",
+         "luogo_istat": "BERGAMO",
+         "durata_contratto": "24",
+         "asta_elettronica": "false",
+         "criteri_aggiudicazione": "Qualità",
+         "termine_ricezione": "2027-01-22+01:00",
+         "durata": "24",
          "accordo_quadro": "Nulla",
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari_ad": [
-          {
-           "importo": 210655.0,
-           "soggetti": [
-            {
-             "codice_fiscale": "13925511001",
-             "denominazione": "GRANDI STAZIONI RETAIL SPA"
-            }
-           ]
-          }
-         ],
          "categorie": [
           {
            "codice": "FS",
@@ -238,21 +233,21 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "5527e402-6122-4ccf-b41f-4e869305fde1",
-  "count": 34.0,
-  "paginationToken": "CKjdPhoJKRA4ZzCiAQAAGgJgARoGEICAgPgHIg5aDGsNUIDr1RbXDpzRGw==",
+  "idAvviso": "42e7ebf7-4e05-4cfa-8e73-190ee83cc49f",
+  "count": 38.0,
+  "paginationToken": "CI3lQxoJKTCSjTWiAQAAGgJgARoGEICAgPgHIg5aDGsOPz2Hi/UF8jiaIw==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "ea33017f-5c24-4df1-a2d7-2ca817db9b38",
+  "idAppalto": "61828967-c9f1-441a-9c21-f9c0bc46b90b",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-11-30T11:31:28.000+00:00",
-  "dataCreazione": "2026-11-30T10:31:28.656+00:00",
-  "tipo": "avviso",
+  "dataPCP": "2026-11-30T23:00:00.000+00:00",
+  "dataCreazione": "2026-12-01T03:30:05.177+00:00",
+  "tipo": "rettifica",
   "attivo": true,
   "nuovoAvviso": null,
-  "codiceEform": null,
+  "codiceEform": "16",
   "stato": "NON_VERIFICATO",
   "ambiente": null,
   "categorie": null
