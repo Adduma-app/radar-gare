@@ -1,52 +1,14 @@
 {
  "stato": {
-  "aggiornato": "2026-12-03T02:24",
-  "letti_oggi": 97,
-  "nuovi_oggi": 11,
+  "aggiornato": "2026-12-04T04:22",
+  "letti_oggi": 90,
+  "nuovi_oggi": 5,
   "aperte_pertinenti": 21,
-  "esiti_pertinenti": 160,
-  "scartati_oggi": 29,
+  "esiti_pertinenti": 161,
+  "scartati_oggi": 31,
   "errori": []
  },
  "gare": [
-  {
-   "id": "anac:7d077db0-e6e3-4f14-b10c-0b34c3c35fc6",
-   "fonte": "ANAC PVL",
-   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-   "titolo": "SERVIZIO DI SERVICE AUDIO E LUCI PER LE MANIFESTAZIONI ORGANIZZATE DAL COMUNE – TRIENNIO 2027/2029",
-   "descrizione": "SERVIZIO DI SERVICE AUDIO E LUCI PER LE MANIFESTAZIONI ORGANIZZATE DAL COMUNE – TRIENNIO 2027/2029",
-   "ente": "COMUNE DI PONTE SAN PIETRO",
-   "cf_ente": "00250450160",
-   "luogo_istat": "PONTE SAN PIETRO",
-   "luogo_nuts": "ITALIA",
-   "importo": 55500.0,
-   "lotti": 1,
-   "cig": [
-    "BDD0BE5076"
-   ],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": null,
-   "pubblicazione": "2026-11-17T07:00",
-   "scadenza": "2026-12-03T09:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/7d077db0-e6e3-4f14-b10c-0b34c3c35fc6",
-   "link_documenti": "https://pontesanpietro.acquistitelematici.it/tender-esiti/dettaglio/1264",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 2,
-   "kw_trovate": [
-    "eventi",
-    "manifestazion"
-   ],
-   "kw_escluse": [
-    "service audio"
-   ],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-17"
-  },
   {
    "id": "anac:09f5ad46-f7ab-4080-9e4d-2e832d781d97",
    "fonte": "ANAC PVL",
@@ -154,6 +116,42 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-11-13"
+  },
+  {
+   "id": "anac:f69e15e6-2ba1-4d6a-88df-83b8a06080fd",
+   "fonte": "ANAC PVL",
+   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+   "titolo": "Servizio di gestione del Nuovo Cinema Moderno di Manciano",
+   "descrizione": "Servizio di gestione del Nuovo Cinema Moderno di Manciano",
+   "ente": "COMUNE DI MANCIANO",
+   "cf_ente": "00112580535",
+   "luogo_istat": "MANCIANO",
+   "luogo_nuts": "Firenze",
+   "importo": 23000.0,
+   "lotti": 1,
+   "cig": [
+    "BE19920494"
+   ],
+   "cpv": "Servizi cinematografici e videoservizi",
+   "procedura": null,
+   "pubblicazione": "2026-12-03T07:00",
+   "scadenza": "2026-12-15T12:00",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/f69e15e6-2ba1-4d6a-88df-83b8a06080fd",
+   "link_documenti": "https://comune.manciano.gr.it",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 6,
+   "kw_trovate": [
+    "video",
+    "grafic"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "trasferta breve",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-04"
   },
   {
    "id": "anac:b5b70a71-d90e-4c11-9511-71edc31cb2fc",

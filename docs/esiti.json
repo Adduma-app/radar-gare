@@ -1,14 +1,49 @@
 {
  "stato": {
-  "aggiornato": "2026-12-03T02:24",
-  "letti_oggi": 97,
-  "nuovi_oggi": 11,
+  "aggiornato": "2026-12-04T04:22",
+  "letti_oggi": 90,
+  "nuovi_oggi": 5,
   "aperte_pertinenti": 21,
-  "esiti_pertinenti": 160,
-  "scartati_oggi": 29,
+  "esiti_pertinenti": 161,
+  "scartati_oggi": 31,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:aefea9d2-e302-443e-b07b-9321113aba3e",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Allestimento gle - impact 14-15-16 ottobre 2026",
+   "descrizione": "Allestimento gle - impact 14-15-16 ottobre 2026",
+   "ente": "INTERPORTO PADOVA S.P.A.",
+   "cf_ente": "00397270281",
+   "luogo_istat": "PADOVA",
+   "luogo_nuts": "Padova",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE16E1E6D6"
+   ],
+   "cpv": "Servizi di organizzazione di fiere ed esposizioni",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-03T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/aefea9d2-e302-443e-b07b-9321113aba3e",
+   "link_documenti": "https://interportopd.tuttogare.it/gare/dettaglio.php?codice=2951",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "allestiment"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-04"
+  },
   {
    "id": "anac:fbca5267-57ba-4369-ad1f-7ccc7dd08b31",
    "fonte": "ANAC PVL",

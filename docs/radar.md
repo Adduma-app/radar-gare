@@ -1,14 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-03T02:24
-Letti oggi 97, nuovi 11, gare aperte pertinenti 21. Errori: 0
-
-## SERVIZIO DI SERVICE AUDIO E LUCI PER LE MANIFESTAZIONI ORGANIZZATE DAL COMUNE – TRIENNIO 2027/2029
-- ente: COMUNE DI PONTE SAN PIETRO | luogo ISTAT PONTE SAN PIETRO
-- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BDD0BE5076
-- importo: 55.500 € | lotti: 1
-- pubblicato: 17/11/2026 07:00 | scadenza: 03/12/2026 09:00 | primo avvistamento: 2026-11-17
-- esecuzione: evento in loco | parole chiave: eventi, manifestazion
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/7d077db0-e6e3-4f14-b10c-0b34c3c35fc6
-- documenti: https://pontesanpietro.acquistitelematici.it/tender-esiti/dettaglio/1264
+# Radar gare Adduma, aggiornato 2026-12-04T04:22
+Letti oggi 90, nuovi 5, gare aperte pertinenti 21. Errori: 0
 
 ## Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023,  per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita -  CPV 79952000-2
 - ente: UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA' | luogo ISTAT ROMA
@@ -36,6 +27,15 @@ Letti oggi 97, nuovi 11, gare aperte pertinenti 21. Errori: 0
 - esecuzione: da remoto | parole chiave: grafic, comunicazione
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/dc28c02a-53e1-4582-a2c8-ca4f285b542e
 - documenti: https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunityId=5846
+
+## Servizio di gestione del Nuovo Cinema Moderno di Manciano
+- ente: COMUNE DI MANCIANO | luogo ISTAT MANCIANO
+- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE19920494
+- importo: 23.000 € | lotti: 1
+- pubblicato: 03/12/2026 07:00 | scadenza: 15/12/2026 12:00 | primo avvistamento: 2026-12-04
+- esecuzione: trasferta breve | parole chiave: video, grafic
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/f69e15e6-2ba1-4d6a-88df-83b8a06080fd
+- documenti: https://comune.manciano.gr.it
 
 ## SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA
 - ente: TRENTINO SVILUPPO S.P.A. | luogo ISTAT TRENTO

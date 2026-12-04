@@ -1,5 +1,147 @@
 [
  {
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-03T07:00:00.859+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "SERVIZIO DI ORGANIZZAZIONE COORDINAMENTO GESTIONE COMUNICAZIONE ISTITUZIONALE E MARKETING TERRITORIALE TRIENNIO 2026-2027-2028"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "00843000175",
+          "denominazione_amministrazione": "COMUNE DI SAN FELICE DEL BENACO"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://www.comune.sanfelicedelbenaco.bs.it/"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BB482101A2",
+         "natura_principale": "Servizi",
+         "descrizione": "SERVIZIO DI ORGANIZZAZIONE COORDINAMENTO GESTIONE COMUNICAZIONE ISTITUZIONALE E MARKETING TERRITORIALE TRIENNIO 2026-2027-2028",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "documenti_di_gara_link": "https://www.comune.sanfelicedelbenaco.bs.it/",
+         "luogo_nuts": "Brescia",
+         "luogo_istat": "SAN FELICE DEL BENACO",
+         "motivazione_modifica": "Le modifiche non sono sostanziali."
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "0983dc8a-2cd5-4b2b-979e-f36a178d3a58",
+  "count": 36.0,
+  "paginationToken": "CLXUQxoJKdvwszqiAQAAGgJgARoGEICAgPgHIg5aDGsP8n2pbgZ5tGUFAQ==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "4c001153-f383-42cc-88c2-ac3941ea95d8",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-02T11:27:09.000+00:00",
+  "dataCreazione": "2026-12-02T10:27:09.860+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-03T07:00:00.415+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "servizio di concessione spazi pubblicitari outdoor a Roma per la comunicazione delle mostre in programmazione nel 2026"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "10587971002",
+          "denominazione_amministrazione": "FONDAZIONE MAXXI MUSEO NAZIONALE DELLE ARTI DEL XXI SECOLO"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://maxxi.acquistitelematici.it/tender-esiti/dettaglio/2957"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BAD6A65B73",
+         "natura_principale": "Servizi",
+         "descrizione": "servizio di concessione spazi pubblicitari outdoor a Roma per la comunicazione delle mostre in programmazione nel 2026",
+         "cpv": "Servizi pubblicitari",
+         "documenti_di_gara_link": "https://maxxi.acquistitelematici.it/tender-esiti/dettaglio/2957",
+         "luogo_nuts": "ITALIA",
+         "luogo_istat": "ROMA",
+         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "a13e57bc-0994-4a2e-869a-8ae732b02ad4",
+  "count": 36.0,
+  "paginationToken": "COrKQxoJKR/vszqiAQAAGgJgARoGEICAgPgHIg5aDGsP/wapbgZ5tGULBQ==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "f95afba2-0b31-4791-bbab-b856e1a21aa5",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-02T12:20:38.000+00:00",
+  "dataCreazione": "2026-12-02T11:20:38.415+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
   "codiceScheda": "A2_29",
   "tipologia": "RISULTATI",
   "dataPubblicazione": "2026-12-02T07:00:00.375+00:00",
@@ -74,8 +216,8 @@
    }
   ],
   "idAvviso": "fbca5267-57ba-4369-ad1f-7ccc7dd08b31",
-  "count": 38.0,
-  "paginationToken": "CNe0QxoJKfeSjTWiAQAAGgJgARoGEICAgPgHIg5aDGsO15ppiAwMSklliA==",
+  "count": 36.0,
+  "paginationToken": "CJjCQxoJKfeSjTWiAQAAGgJgARoGEICAgPgHIg5aDGsO15ppiAwMSklliA==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
@@ -88,166 +230,6 @@
   "attivo": true,
   "nuovoAvviso": null,
   "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-02T07:00:00.322+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "Servizio di realizzazione di una campagna visual comprendente la realizzazione di materiali grafici e di un set di immagini e video coordinati tra loro per la documentazione visiva del Trasferimento Tecnologico INFN  Progetto OPEN.INFN 2 Open INnovation from Fundamental Nuclear Research  POC  PON Governance e Capacità Istituzionale 2014 2020  Asse 2 Ob. Spec. 2.1  Azione 2.1.1  CUP I53B25000000001"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "84001850589",
-          "denominazione_amministrazione": "ISTITUTO NAZIONALE DI FISICA NUCLEARE (I.N.F.N.)"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://servizi-dac.dsi.infn.it"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BB1B301ED2",
-         "natura_principale": "Servizi",
-         "descrizione": "Servizio di realizzazione di una campagna visual comprendente la realizzazione di materiali grafici e di un set di immagini e video coordinati tra loro per la documentazione visiva del Trasferimento Tecnologico INFN  Progetto OPEN.INFN 2 Open INnovation from Fundamental Nuclear Research  POC  PON Governance e Capacità Istituzionale 2014 2020  Asse 2 Ob. Spec. 2.1  Azione 2.1.1  CUP I53B25000000001",
-         "cpv": "Servizi di consulenza in pubbliche relazioni",
-         "documenti_di_gara_link": "https://servizi-dac.dsi.infn.it",
-         "luogo_nuts": "L'Aquila",
-         "luogo_istat": "L'AQUILA",
-         "data_stipula_contratto": "2026-10-05T12:00:00Z",
-         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "42765e31-7b3f-4c16-a399-9964056fcaa1",
-  "count": 38.0,
-  "paginationToken": "CJauQxoJKcKSjTWiAQAAGgJgARoGEICAgPgHIg5aDGsOq0zq7Nfm2HZA0A==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "dc7ecd5f-5f2a-4d06-a1bb-636500e90045",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-01T12:11:08.000+00:00",
-  "dataCreazione": "2026-12-01T11:11:08.322+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "P1_16",
-  "tipologia": "BANDI",
-  "dataPubblicazione": "2026-12-02T07:00:00.176+00:00",
-  "dataScadenza": "2027-01-22T11:00:00.000+00:00",
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:833027-2026:TEXT:IT:HTML",
-      "titolo": "Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo",
-      "descrizione": "Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "80004350163",
-          "denominazione_amministrazione": "UNIVERSITA' DEGLI STUDI DI BERGAMO"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://unibg.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03738",
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Aperta",
-        "asta_elettronica": "false"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "lotto",
-         "cig": "BD858EF978",
-         "natura_principale": "Servizi",
-         "descrizione": "Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo",
-         "cpv": "Servizi di campagne pubblicitarie",
-         "valore_complessivo_stimato": 948340.69,
-         "documenti_di_gara_link": "https://unibg.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03738",
-         "luogo_nuts": "Bergamo",
-         "luogo_istat": "BERGAMO",
-         "durata_contratto": "24",
-         "asta_elettronica": "false",
-         "criteri_aggiudicazione": "Qualità",
-         "termine_ricezione": "2027-01-22+01:00",
-         "durata": "24",
-         "accordo_quadro": "Nulla",
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "42e7ebf7-4e05-4cfa-8e73-190ee83cc49f",
-  "count": 38.0,
-  "paginationToken": "CI3lQxoJKTCSjTWiAQAAGgJgARoGEICAgPgHIg5aDGsOPz2Hi/UF8jiaIw==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "61828967-c9f1-441a-9c21-f9c0bc46b90b",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-11-30T23:00:00.000+00:00",
-  "dataCreazione": "2026-12-01T03:30:05.177+00:00",
-  "tipo": "rettifica",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": "16",
   "stato": "NON_VERIFICATO",
   "ambiente": null,
   "categorie": null
