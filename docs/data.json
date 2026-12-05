@@ -1,11 +1,11 @@
 {
  "stato": {
-  "aggiornato": "2026-12-04T04:22",
-  "letti_oggi": 90,
-  "nuovi_oggi": 5,
-  "aperte_pertinenti": 21,
-  "esiti_pertinenti": 161,
-  "scartati_oggi": 31,
+  "aggiornato": "2026-12-05T12:01",
+  "letti_oggi": 89,
+  "nuovi_oggi": 3,
+  "aperte_pertinenti": 22,
+  "esiti_pertinenti": 163,
+  "scartati_oggi": 30,
   "errori": []
  },
  "gare": [
@@ -332,6 +332,41 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-11-30"
+  },
+  {
+   "id": "anac:08b29e4d-e59b-4d6b-98c7-59d32bcd2eb6",
+   "fonte": "ANAC PVL",
+   "tipologia": "BANDI",
+   "titolo": "Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027",
+   "descrizione": "Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027",
+   "ente": "ACI SPORT SOCIETA' PER AZIONI",
+   "cf_ente": "06301401003",
+   "luogo_istat": "ROMA",
+   "luogo_nuts": "Roma",
+   "importo": 3500000.0,
+   "lotti": 1,
+   "cig": [
+    "BE19FFAC04"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-04T07:00",
+   "scadenza": "2027-01-05T17:00",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/08b29e4d-e59b-4d6b-98c7-59d32bcd2eb6",
+   "link_documenti": "https://appalti.acisport.it/PortaleAppalti/it/procedure/codice/G01317",
+   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:839865-2026:TEXT:IT:HTML",
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-05"
   },
   {
    "id": "anac:6715024b-c36a-48f8-ae22-a2d6c456c65d",

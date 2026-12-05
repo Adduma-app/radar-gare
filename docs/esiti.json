@@ -1,14 +1,84 @@
 {
  "stato": {
-  "aggiornato": "2026-12-04T04:22",
-  "letti_oggi": 90,
-  "nuovi_oggi": 5,
-  "aperte_pertinenti": 21,
-  "esiti_pertinenti": 161,
-  "scartati_oggi": 31,
+  "aggiornato": "2026-12-05T12:01",
+  "letti_oggi": 89,
+  "nuovi_oggi": 3,
+  "aperte_pertinenti": 22,
+  "esiti_pertinenti": 163,
+  "scartati_oggi": 30,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:bff7fdce-2b93-4bc0-92c8-19b4108212f3",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "fornitura casetet e gazebi per Dolce Natale",
+   "descrizione": "fornitura casetet e gazebi per Dolce Natale",
+   "ente": "COMUNE DI ITALA",
+   "cf_ente": "80007400833",
+   "luogo_istat": "ITALA",
+   "luogo_nuts": "ITALIA",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE20874386"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-04T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/bff7fdce-2b93-4bc0-92c8-19b4108212f3",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/252be8f2ad567634",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-05"
+  },
+  {
+   "id": "anac:8d907b0d-0dda-416e-b4fb-c7ae77a7914c",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Realizzazione pista di pattinaggio sintetica in occasione delle feste natalizie",
+   "descrizione": "Realizzazione pista di pattinaggio sintetica in occasione delle feste natalizie",
+   "ente": "COMUNE VALVERDE",
+   "cf_ente": "81003250875",
+   "luogo_istat": "VALVERDE",
+   "luogo_nuts": "Catania",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE1C2C959D"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-04T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/8d907b0d-0dda-416e-b4fb-c7ae77a7914c",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/85dbe0a87558cfb9",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-05"
+  },
   {
    "id": "anac:aefea9d2-e302-443e-b07b-9321113aba3e",
    "fonte": "ANAC PVL",

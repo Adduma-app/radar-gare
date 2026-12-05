@@ -1,5 +1,102 @@
 [
  {
+  "codiceScheda": "A2_29",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-04T07:00:00.170+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "COMUNE DI BRA. SERVIZI NECESSARI ALLA REALIZZAZIONE E DISTRIBUZIONE DEL PERIODICO COMUNALE “BRA NOTIZIE”"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "CFAVCP-0000DE8",
+          "denominazione_amministrazione": "ACCORDO CONSORTILE EX ART. 30 D.LGS. 267/00 BRA - BALDISSERO D'ALBA - MONTA' - MONTICELLO D'ALBA - SANFRE' - SANTA VITTORIA D'ALBA - SOMMARIVA PERNO"
+         },
+         {
+          "codice_fiscale": "00493130041",
+          "denominazione_amministrazione": "COMUNE DI BRA"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://cucbra.traspare.com/announcements/2037",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BC5D2D6BF4",
+         "natura_principale": "Servizi",
+         "descrizione": "COMUNE DI BRA. SERVIZI NECESSARI ALLA REALIZZAZIONE E DISTRIBUZIONE DEL PERIODICO COMUNALE “BRA NOTIZIE”",
+         "cpv": "Servizi di composizione tipografica",
+         "valore_complessivo_stimato": 157500.0,
+         "luogo_nuts": "Cuneo",
+         "luogo_istat": "BRA",
+         "valore_offerta_vincente": 90000.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
+          {
+           "importo": 90000.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "SBRMTR56E46L219T",
+             "denominazione": "E.M. Studio di Maria Teresa Asberto"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "f760576a-2e6e-4549-8437-0048910482ec",
+  "count": 35.0,
+  "paginationToken": "CM+PRBoJKSpK2j+iAQAAGgJgARoGEICAgPgHIg5aDGsRnUiXUmEDVAM+ag==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "d3fa1063-37c0-4929-bf77-158217ef61e8",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-03T17:48:08.000+00:00",
+  "dataCreazione": "2026-12-03T16:48:08.170+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
   "codiceScheda": "M2",
   "tipologia": "MODIFICHE_CONTRATTUALI",
   "dataPubblicazione": "2026-12-03T07:00:00.859+00:00",
@@ -52,8 +149,8 @@
    }
   ],
   "idAvviso": "0983dc8a-2cd5-4b2b-979e-f36a178d3a58",
-  "count": 36.0,
-  "paginationToken": "CLXUQxoJKdvwszqiAQAAGgJgARoGEICAgPgHIg5aDGsP8n2pbgZ5tGUFAQ==",
+  "count": 35.0,
+  "paginationToken": "COTjQxoJKdvwszqiAQAAGgJgARoGEICAgPgHIg5aDGsP8n2pbgZ5tGUFAQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
@@ -123,8 +220,8 @@
    }
   ],
   "idAvviso": "a13e57bc-0994-4a2e-869a-8ae732b02ad4",
-  "count": 36.0,
-  "paginationToken": "COrKQxoJKR/vszqiAQAAGgJgARoGEICAgPgHIg5aDGsP/wapbgZ5tGULBQ==",
+  "count": 35.0,
+  "paginationToken": "CL/SQxoJKR/vszqiAQAAGgJgARoGEICAgPgHIg5aDGsP/wapbgZ5tGULBQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
@@ -133,99 +230,6 @@
   "tipoNuovoAvviso": null,
   "dataPCP": "2026-12-02T12:20:38.000+00:00",
   "dataCreazione": "2026-12-02T11:20:38.415+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "A2_29",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-02T07:00:00.375+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "Procedura negoziata senza previa pubblicazione di un bando di gara per acquisto spazio espositivo per la partecipazione alla manifestazione \"Artigiano in Fiera 2026\""
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "00123240228",
-          "denominazione_amministrazione": "TRENTINO SVILUPPO S.P.A."
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=6c31ad3d-5756-4c6f-92c8-d59184713dc7",
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BDFC443982",
-         "natura_principale": "Servizi",
-         "descrizione": "Acquisto spazio espositivo per la partecipazione alla manifestazione \"Artigiano in Fiera 2026\"",
-         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "valore_complessivo_stimato": 262950.0,
-         "luogo_nuts": "Milano",
-         "luogo_istat": "MILANO",
-         "valore_offerta_vincente": 262950.0,
-         "accordo_quadro": "Nulla",
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari": [
-          {
-           "importo": 262950.0,
-           "soggetti": [
-            {
-             "codice_fiscale": "11402090150",
-             "denominazione": "GE.FI - GESTIONE FIERE SPA"
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "fbca5267-57ba-4369-ad1f-7ccc7dd08b31",
-  "count": 36.0,
-  "paginationToken": "CJjCQxoJKfeSjTWiAQAAGgJgARoGEICAgPgHIg5aDGsO15ppiAwMSklliA==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "a8dadb22-7838-45d8-a381-f694081bed4f",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-01T15:20:10.000+00:00",
-  "dataCreazione": "2026-12-01T14:20:10.376+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

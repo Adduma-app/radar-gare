@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-04T04:22
-Letti oggi 90, nuovi 5, gare aperte pertinenti 21. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-05T12:01
+Letti oggi 89, nuovi 3, gare aperte pertinenti 22. Errori: 0
 
 ## Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023,  per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita -  CPV 79952000-2
 - ente: UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA' | luogo ISTAT ROMA
@@ -81,6 +81,15 @@ Letti oggi 90, nuovi 5, gare aperte pertinenti 21. Errori: 0
 - esecuzione: da remoto | parole chiave: promozion, pubblicit
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/7908a559-ceb0-41e6-8f6b-fce19607e414
 - documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/1f200f21d173bfd3
+
+## Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027
+- ente: ACI SPORT SOCIETA' PER AZIONI | luogo ISTAT ROMA
+- tipologia: BANDI | procedura: Aperta | CIG: BE19FFAC04
+- importo: 3.500.000 € (FUORI TAGLIA) | lotti: 1
+- pubblicato: 04/12/2026 07:00 | scadenza: 05/01/2027 17:00 | primo avvistamento: 2026-12-05
+- esecuzione: evento in loco | parole chiave: eventi
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/08b29e4d-e59b-4d6b-98c7-59d32bcd2eb6
+- documenti: https://appalti.acisport.it/PortaleAppalti/it/procedure/codice/G01317
 
 ## SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.
 - ente: SPORT E SALUTE S.P.A. | luogo ISTAT ROMA
