@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-06T11:59
-Letti oggi 72, nuovi 0, gare aperte pertinenti 22. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-07T13:34
+Letti oggi 76, nuovi 10, gare aperte pertinenti 22. Errori: 0
 
 ## Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023,  per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita -  CPV 79952000-2
 - ente: UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA' | luogo ISTAT ROMA
@@ -72,6 +72,15 @@ Letti oggi 72, nuovi 0, gare aperte pertinenti 22. Errori: 0
 - esecuzione: da remoto | parole chiave: logo
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/958d228e-787b-4340-b8e4-31238e91ef2a
 - documenti: https://promovarese.it/
+
+## Affidamento dell’accordo quadro per la gestione multiservice della sala polivalente “Cristiano Banti”
+- ente: COMUNE DI MONTEMURLO | luogo ISTAT MONTEMURLO
+- tipologia: BANDI | procedura: Aperta | CIG: BE255D0A4B
+- importo: 140.833 € | lotti: 1
+- pubblicato: 07/12/2026 07:00 | scadenza: 22/12/2026 09:00 | primo avvistamento: 2026-12-07
+- esecuzione: evento in loco | parole chiave: eventi
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/d2964f35-f342-42cb-b9e4-6751846df453
+- documenti: https://start.toscana.it/tendering/tenders/051167-2026/view/detail/1
 
 ## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
 - ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
@@ -147,15 +156,6 @@ LOTTO 2: AQ DEI SERVIZI DI CREATIVITA' E CONTENUTI MULTIMEDIALI DI INVITALIA
 - esecuzione: trasferta breve | parole chiave: video, filmat, documentari, riprese
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/73b355fe-fe34-4ebc-960e-8a3b26583523
 - documenti: https://www.bandi-altoadige.it/tendering/tenders/072034-2026/view/detail/1
-
-## Avviso pubblico finalizzato all' acquisizione di manifestazioni di interesse per l'affidamento del servizio di organizzazione e realizzazione di un evento natalizio presso una sede istituzionale, comprensivo di animazione e intrattenimento, nonché di fornitura a noleggio, allestimento e successivo disallestimento di un albero di Natale con addobbi per il periodo delle Festività Natalizie, per la realizzazione degli eventi connessi all'iniziativa Giocattolo Sospeso anno 2026.
-- ente: COMUNE DI NAPOLI | luogo ISTAT n.d.
-- tipologia: AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI | procedura: n.d. | CIG: n.d.
-- importo: n.d. | lotti: 1
-- pubblicato: 06/11/2026 07:00 | scadenza: n.d. | primo avvistamento: 2026-11-06
-- esecuzione: evento in loco | parole chiave: evento, eventi, manifestazion, allestiment
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/27c9691a-42f1-479b-9bc7-30852e8ad92d
-- documenti: https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06152
 
 ## AVVISO PUBBLICO FINALIZZATO ALL'ACQUISIZIONE DI PREVENTIVI PER L'AFFIDAMENTO DIRETTO DEL SERVIZIO DI SVILUPPO DELLA CAMPAGNA DI COMUNICAZIONE PER LA PROMOZIONE DEGLI SCREENING ONCOLOGICI TRA I MIGRANTI NELLAMBITO DELLAZIONE CONGIUNTA JOINT ACTION ON IMPLEMENTATION OF CANCER SCREENING PROGRAMMES (AZIONE CONGIUNTA SULLIMPLEMENTAZIONE DI PROGRAMMI DI SCREENING ONCOLOGICI)
 - ente: AGENZIA REGIONALE SANITARIA MARCHE | luogo ISTAT n.d.

@@ -1,14 +1,238 @@
 {
  "stato": {
-  "aggiornato": "2026-12-06T11:59",
-  "letti_oggi": 72,
-  "nuovi_oggi": 0,
+  "aggiornato": "2026-12-07T13:34",
+  "letti_oggi": 76,
+  "nuovi_oggi": 10,
   "aperte_pertinenti": 22,
-  "esiti_pertinenti": 163,
+  "esiti_pertinenti": 169,
   "scartati_oggi": 26,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:b4079637-30de-4920-b8c9-41b404e6fa71",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Affidamento del servizio di acquisizione dello spazio espositivo e dei relativi servizi accessori nell'ambito della manifestazione Artigiano in Fiera  edizione 2026, per la Camera di Commercio di Nuoro. ",
+   "descrizione": "Affidamento del servizio di acquisizione dello spazio espositivo e dei relativi servizi accessori nell'ambito della manifestazione Artigiano in Fiera  edizione 2026, per la Camera di Commercio di Nuoro. ",
+   "ente": "TECNOSERVICECAMERE S.C.P.A.",
+   "cf_ente": "04786421000",
+   "luogo_istat": "NUORO",
+   "luogo_nuts": "Nuoro",
+   "importo": 486975.0,
+   "lotti": 1,
+   "cig": [
+    "BE07AA4A7D"
+   ],
+   "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-07T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/b4079637-30de-4920-b8c9-41b404e6fa71",
+   "link_documenti": "https://garetelematiche.tecnoservicecamere.it/PortaleAppalti/it/procedure/codice/G07977",
+   "link_ted": null,
+   "aggiudicatari": [
+    "GE.FI - GESTIONE FIERE SPA"
+   ],
+   "valore_aggiudicato": 486975.0,
+   "kw_score": 2,
+   "kw_trovate": [
+    "manifestazion",
+    "fiera"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-07"
+  },
+  {
+   "id": "anac:5ad2a49a-942b-4326-9b85-3586eb803e34",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Affidamento del servizio di acquisizione dello spazio espositivo e dei relativi servizi accessori nell'ambito della manifestazione Artigiano in Fiera  edizione 2026, per la Camera di Commercio di Salerno. ",
+   "descrizione": "Affidamento del servizio di acquisizione dello spazio espositivo e dei relativi servizi accessori nell'ambito della manifestazione Artigiano in Fiera  edizione 2026, per la Camera di Commercio di Salerno. ",
+   "ente": "TECNOSERVICECAMERE S.C.P.A.",
+   "cf_ente": "04786421000",
+   "luogo_istat": "SALERNO",
+   "luogo_nuts": "Salerno",
+   "importo": 151700.0,
+   "lotti": 1,
+   "cig": [
+    "BE063CE23A"
+   ],
+   "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-07T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/5ad2a49a-942b-4326-9b85-3586eb803e34",
+   "link_documenti": "https://garetelematiche.tecnoservicecamere.it/PortaleAppalti/it/procedure/codice/G07975",
+   "link_ted": null,
+   "aggiudicatari": [
+    "GE.FI - GESTIONE FIERE SPA"
+   ],
+   "valore_aggiudicato": 151700.0,
+   "kw_score": 2,
+   "kw_trovate": [
+    "manifestazion",
+    "fiera"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-07"
+  },
+  {
+   "id": "anac:b4cdd053-f56e-4785-bc56-0dbfe2c1af80",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "SERVIZIO DI ORGANIZZAZIONE E REALIZZAZIONE DELL’EVENTO DI CAPODANNO 2027",
+   "descrizione": "SERVIZIO DI ORGANIZZAZIONE E REALIZZAZIONE DELL’EVENTO DI CAPODANNO 2027",
+   "ente": "COMUNE DI CIVITANOVA MARCHE",
+   "cf_ente": "00262470438",
+   "luogo_istat": "CIVITANOVA MARCHE",
+   "luogo_nuts": "Macerata",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE2440F3A6"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-07T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/b4cdd053-f56e-4785-bc56-0dbfe2c1af80",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/6fed0abff96628da",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 4,
+   "kw_trovate": [
+    "evento",
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-07"
+  },
+  {
+   "id": "anac:954c3edc-dd44-4c79-8c1b-dfdc8e7e5f61",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "ACCORDO QUADRO SERVIZIO DI “SUPPORTO TECNICO PROGETTUALE, REALIZZAZIONE, NOLEGGIO DEGLI ALLESTIMENTI NECESSARI AGLI EVENTI  GESTITI DAL COMUNE DI LUCCA IN UN ARCO TEMPORALE BIENNALE. NEL RISPETTO DEI CAM CUI N. S00378210462202400014 ",
+   "descrizione": "ACCORDO QUADRO SERVIZIO DI “SUPPORTO TECNICO PROGETTUALE, REALIZZAZIONE, NOLEGGIO DEGLI ALLESTIMENTI NECESSARI AGLI EVENTI  GESTITI DAL COMUNE DI LUCCA IN UN ARCO TEMPORALE BIENNALE. NEL RISPETTO DEI CAM CUI N. S00378210462202400014 ",
+   "ente": "COMUNE DI LUCCA",
+   "cf_ente": "00378210462",
+   "luogo_istat": "LUCCA",
+   "luogo_nuts": "Lucca",
+   "importo": 668403.75,
+   "lotti": 1,
+   "cig": [
+    "B688BBB2B1"
+   ],
+   "cpv": "Servizi di organizzazione di eventi culturali",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-07T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/954c3edc-dd44-4c79-8c1b-dfdc8e7e5f61",
+   "link_documenti": "https://lucca-be.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/9359756?p_p_state=pop_up",
+   "link_ted": null,
+   "aggiudicatari": [
+    "ALLESTEND SRL"
+   ],
+   "valore_aggiudicato": 493982.2,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi",
+    "allestiment"
+   ],
+   "kw_escluse": [
+    "noleggio"
+   ],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-07"
+  },
+  {
+   "id": "anac:8ef45c48-ca63-4a38-9cd3-666c6588578c",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Partecipazione del Dipartimento dell'Agricoltura alla manifestazione fieristica Warsaw Garden Expo 2027 di Varsavia.",
+   "descrizione": "Partecipazione del Dipartimento dell'Agricoltura alla manifestazione fieristica Warsaw Garden Expo 2027 di Varsavia.",
+   "ente": "REGIONE SICILIANA",
+   "cf_ente": "80012000826",
+   "luogo_istat": "PALERMO",
+   "luogo_nuts": "Sicilia",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE23275D2B"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-07T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/8ef45c48-ca63-4a38-9cd3-666c6588578c",
+   "link_documenti": "https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive/drs-n-8291-02122026",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 3,
+   "kw_trovate": [
+    "eventi",
+    "manifestazion"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-07"
+  },
+  {
+   "id": "anac:4dc268a4-5065-45a6-b94a-5703305cd6bb",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "SERVIZIO DI ORGANIZZAZIONE E REALIZZAZIONE DELLA MANIFESTAZIONE \"NATALE A SAN ZENO DI MONTAGNA 2026",
+   "descrizione": "SERVIZIO DI ORGANIZZAZIONE E REALIZZAZIONE DELLA MANIFESTAZIONE \"NATALE A SAN ZENO DI MONTAGNA 2026",
+   "ente": "COMUNE DI SAN ZENO DI MONTAGNA",
+   "cf_ente": "00414190231",
+   "luogo_istat": "SAN ZENO DI MONTAGNA",
+   "luogo_nuts": "Verona",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE23224A54"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-07T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/4dc268a4-5065-45a6-b94a-5703305cd6bb",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9b563061121686e5",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 3,
+   "kw_trovate": [
+    "eventi",
+    "manifestazion"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-07"
+  },
   {
    "id": "anac:bff7fdce-2b93-4bc0-92c8-19b4108212f3",
    "fonte": "ANAC PVL",

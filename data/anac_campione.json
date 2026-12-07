@@ -2,7 +2,7 @@
  {
   "codiceScheda": "A2_29",
   "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-04T07:00:00.170+00:00",
+  "dataPubblicazione": "2026-12-07T07:00:00.724+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -10,7 +10,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "COMUNE DI BRA. SERVIZI NECESSARI ALLA REALIZZAZIONE E DISTRIBUZIONE DEL PERIODICO COMUNALE “BRA NOTIZIE”"
+      "descrizione": "Affidamento del servizio di acquisizione dello spazio espositivo e dei relativi servizi accessori nell'ambito della manifestazione Artigiano in Fiera  edizione 2026, per la Camera di Commercio di Nuoro. "
      },
      "sections": [
       {
@@ -18,12 +18,12 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "CFAVCP-0000DE8",
-          "denominazione_amministrazione": "ACCORDO CONSORTILE EX ART. 30 D.LGS. 267/00 BRA - BALDISSERO D'ALBA - MONTA' - MONTICELLO D'ALBA - SANFRE' - SANTA VITTORIA D'ALBA - SOMMARIVA PERNO"
+          "codice_fiscale": "04786421000",
+          "denominazione_amministrazione": "TECNOSERVICECAMERE S.C.P.A."
          },
          {
-          "codice_fiscale": "00493130041",
-          "denominazione_amministrazione": "COMUNE DI BRA"
+          "codice_fiscale": "80000350910",
+          "denominazione_amministrazione": "CAMERA COMMERCIO INDUSTRIA ARTIGIANATO E AGRICOLTURA"
          }
         ]
        }
@@ -31,7 +31,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://cucbra.traspare.com/announcements/2037",
+        "documenti_di_gara_link": "https://garetelematiche.tecnoservicecamere.it/PortaleAppalti/it/procedure/codice/G07977",
         "accordo_quadro": "Nulla",
         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
         "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
@@ -42,23 +42,23 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BC5D2D6BF4",
+         "cig": "BE07AA4A7D",
          "natura_principale": "Servizi",
-         "descrizione": "COMUNE DI BRA. SERVIZI NECESSARI ALLA REALIZZAZIONE E DISTRIBUZIONE DEL PERIODICO COMUNALE “BRA NOTIZIE”",
-         "cpv": "Servizi di composizione tipografica",
-         "valore_complessivo_stimato": 157500.0,
-         "luogo_nuts": "Cuneo",
-         "luogo_istat": "BRA",
-         "valore_offerta_vincente": 90000.0,
+         "descrizione": "Affidamento del servizio di acquisizione dello spazio espositivo e dei relativi servizi accessori nell'ambito della manifestazione Artigiano in Fiera  edizione 2026, per la Camera di Commercio di Nuoro. ",
+         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+         "valore_complessivo_stimato": 486975.0,
+         "luogo_nuts": "Nuoro",
+         "luogo_istat": "NUORO",
+         "valore_offerta_vincente": 486975.0,
          "accordo_quadro": "Nulla",
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
          "aggiudicatari": [
           {
-           "importo": 90000.0,
+           "importo": 486975.0,
            "soggetti": [
             {
-             "codice_fiscale": "SBRMTR56E46L219T",
-             "denominazione": "E.M. Studio di Maria Teresa Asberto"
+             "codice_fiscale": "11402090150",
+             "denominazione": "GE.FI - GESTIONE FIERE SPA"
             }
            ]
           }
@@ -77,17 +77,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "f760576a-2e6e-4549-8437-0048910482ec",
-  "count": 27.0,
-  "paginationToken": "CM+PRBoJKSpK2j+iAQAAGgJgARoGEICAgPgHIg5aDGsRnUiXUmEDVAM+ag==",
+  "idAvviso": "b4079637-30de-4920-b8c9-41b404e6fa71",
+  "count": 31.0,
+  "paginationToken": "CMbtQxoJKVRgTU+iAQAAGgJgARoGEICAgPgHIg5aDGsS8EI1zEkXymtwnQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "d3fa1063-37c0-4929-bf77-158217ef61e8",
+  "idAppalto": "6e40505c-9afa-4ee8-8762-d6e49a00312d",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-03T17:48:08.000+00:00",
-  "dataCreazione": "2026-12-03T16:48:08.170+00:00",
+  "dataPCP": "2026-12-04T17:54:26.000+00:00",
+  "dataCreazione": "2026-12-04T16:54:26.725+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -97,17 +97,17 @@
   "categorie": null
  },
  {
-  "codiceScheda": "M2",
+  "codiceScheda": "M1",
   "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-03T07:00:00.859+00:00",
+  "dataPubblicazione": "2026-12-07T07:00:00.646+00:00",
   "dataScadenza": null,
   "templates": [
    {
     "template": {
      "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "SERVIZIO DI ORGANIZZAZIONE COORDINAMENTO GESTIONE COMUNICAZIONE ISTITUZIONALE E MARKETING TERRITORIALE TRIENNIO 2026-2027-2028"
+      "link_eform_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:844357-2026:TEXT:IT:HTML",
+      "titolo": "SERVIZI DI COMUNICAZIONE ISTITUZIONALE E SVILUPPO TECNOLOGICO DELLA CAMERA DI COMMERCIO E DELLE SUE DIVERSE ATTIVITA'",
+      "descrizione": "APPALTO INTEGRATO DEI SERVIZI DI COMUNICAZIONE ISTITUZIONALE E SVILUPPO TECNOLOGICO DELLA CAMERA DI COMMERCIO E DELLE SUE DIVERSE ATTIVITA'"
      },
      "sections": [
       {
@@ -115,8 +115,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "00843000175",
-          "denominazione_amministrazione": "COMUNE DI SAN FELICE DEL BENACO"
+          "codice_fiscale": "04283130401",
+          "denominazione_amministrazione": "CAMERA DI COMMERCIO DELLA ROMAGNA - FORLI'-CESENA E RIMINI"
          }
         ]
        }
@@ -124,92 +124,23 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.comune.sanfelicedelbenaco.bs.it/"
+        "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@10108477"
        }
       },
       {
        "name": "SEZ. C - Oggetto",
        "items": [
         {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BB482101A2",
+         "tipo_oggetto": "lotto",
+         "cig": "B59BB6CF97",
          "natura_principale": "Servizi",
-         "descrizione": "SERVIZIO DI ORGANIZZAZIONE COORDINAMENTO GESTIONE COMUNICAZIONE ISTITUZIONALE E MARKETING TERRITORIALE TRIENNIO 2026-2027-2028",
-         "cpv": "Servizi pubblicitari e di marketing",
-         "documenti_di_gara_link": "https://www.comune.sanfelicedelbenaco.bs.it/",
-         "luogo_nuts": "Brescia",
-         "luogo_istat": "SAN FELICE DEL BENACO",
-         "motivazione_modifica": "Le modifiche non sono sostanziali."
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "0983dc8a-2cd5-4b2b-979e-f36a178d3a58",
-  "count": 27.0,
-  "paginationToken": "COTjQxoJKdvwszqiAQAAGgJgARoGEICAgPgHIg5aDGsP8n2pbgZ5tGUFAQ==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "4c001153-f383-42cc-88c2-ac3941ea95d8",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-02T11:27:09.000+00:00",
-  "dataCreazione": "2026-12-02T10:27:09.860+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-03T07:00:00.415+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "servizio di concessione spazi pubblicitari outdoor a Roma per la comunicazione delle mostre in programmazione nel 2026"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "10587971002",
-          "denominazione_amministrazione": "FONDAZIONE MAXXI MUSEO NAZIONALE DELLE ARTI DEL XXI SECOLO"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://maxxi.acquistitelematici.it/tender-esiti/dettaglio/2957"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BAD6A65B73",
-         "natura_principale": "Servizi",
-         "descrizione": "servizio di concessione spazi pubblicitari outdoor a Roma per la comunicazione delle mostre in programmazione nel 2026",
+         "descrizione": "SERVIZI PUBBLICITARI",
          "cpv": "Servizi pubblicitari",
-         "documenti_di_gara_link": "https://maxxi.acquistitelematici.it/tender-esiti/dettaglio/2957",
-         "luogo_nuts": "ITALIA",
-         "luogo_istat": "ROMA",
+         "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@10108477",
+         "luogo_nuts": "Forlì-Cesena",
+         "luogo_istat": "FORLI'",
+         "data_stipula_contratto": "2025-07-31+02:00",
+         "valore_modifica": 39000.0,
          "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
         }
        ]
@@ -219,17 +150,89 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "a13e57bc-0994-4a2e-869a-8ae732b02ad4",
-  "count": 27.0,
-  "paginationToken": "CL/SQxoJKR/vszqiAQAAGgJgARoGEICAgPgHIg5aDGsP/wapbgZ5tGULBQ==",
+  "idAvviso": "313455a6-36dc-4c35-ae88-5cdc747dade2",
+  "count": 31.0,
+  "paginationToken": "CIScRBoJKQZgTU+iAQAAGgJgARoGEICAgPgHIg5aDGsSMEweDVq694QUaQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "f95afba2-0b31-4791-bbab-b856e1a21aa5",
+  "idAppalto": "89a8f2c5-476d-4507-94e9-503937ee2140",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-02T12:20:38.000+00:00",
-  "dataCreazione": "2026-12-02T11:20:38.415+00:00",
+  "dataPCP": "2026-12-03T23:00:00.000+00:00",
+  "dataCreazione": "2026-12-04T03:15:24.648+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": "38",
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-07T07:00:00.501+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "Realizzazione della mostra: DEPERO. Arte grafica tra Italia e Stati Uniti, in programma dal 15/04/2026 al 30/06/2026."
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "80213330584",
+          "denominazione_amministrazione": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://maeci.traspare.com/announcements/71351"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BAF7520A62",
+         "natura_principale": "Servizi",
+         "descrizione": "Realizzazione della mostra: DEPERO. Arte grafica tra Italia e Stati Uniti, in programma dal 15/04/2026 al 30/06/2026.",
+         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+         "documenti_di_gara_link": "https://maeci.traspare.com/announcements/71351",
+         "luogo_nuts": "Roma",
+         "luogo_istat": "999994536",
+         "data_stipula_contratto": "2026-06-18T10:47:00+02:00",
+         "motivazione_modifica": "Modifiche inferiori a una soglia minima ('de minimis')."
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "041200f3-94d0-4c3d-8321-e9b8e2b45b48",
+  "count": 31.0,
+  "paginationToken": "CK6bRBoJKXVfTU+iAQAAGgJgARoGEICAgPgHIg5aDGsSDRuXUmEDVANA7A==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "97aac686-f006-49c5-bd2d-5534a1f76261",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-04T01:45:15.000+00:00",
+  "dataCreazione": "2026-12-04T00:45:15.502+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

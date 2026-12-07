@@ -1,10 +1,10 @@
 {
  "stato": {
-  "aggiornato": "2026-12-06T11:59",
-  "letti_oggi": 72,
-  "nuovi_oggi": 0,
+  "aggiornato": "2026-12-07T13:34",
+  "letti_oggi": 76,
+  "nuovi_oggi": 10,
   "aperte_pertinenti": 22,
-  "esiti_pertinenti": 163,
+  "esiti_pertinenti": 169,
   "scartati_oggi": 26,
   "errori": []
  },
@@ -296,6 +296,41 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-11-30"
+  },
+  {
+   "id": "anac:d2964f35-f342-42cb-b9e4-6751846df453",
+   "fonte": "ANAC PVL",
+   "tipologia": "BANDI",
+   "titolo": "Affidamento dell’accordo quadro per la gestione multiservice della sala polivalente “Cristiano Banti”",
+   "descrizione": "Affidamento dell’accordo quadro per la gestione multiservice della sala polivalente “Cristiano Banti”",
+   "ente": "COMUNE DI MONTEMURLO",
+   "cf_ente": "00584640486",
+   "luogo_istat": "MONTEMURLO",
+   "luogo_nuts": "Prato",
+   "importo": 140833.0,
+   "lotti": 1,
+   "cig": [
+    "BE255D0A4B"
+   ],
+   "cpv": "Servizi di organizzazione di eventi culturali",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-07T07:00",
+   "scadenza": "2026-12-22T09:00",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/d2964f35-f342-42cb-b9e4-6751846df453",
+   "link_documenti": "https://start.toscana.it/tendering/tenders/051167-2026/view/detail/1",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-07"
   },
   {
    "id": "anac:7908a559-ceb0-41e6-8f6b-fce19607e414",
@@ -591,44 +626,6 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-12-03"
-  },
-  {
-   "id": "anac:27c9691a-42f1-479b-9bc7-30852e8ad92d",
-   "fonte": "ANAC PVL",
-   "tipologia": "AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI",
-   "titolo": "Avviso pubblico finalizzato all' acquisizione di manifestazioni di interesse per l'affidamento del servizio di organizzazione e realizzazione di un evento natalizio presso una sede istituzionale, comprensivo di animazione e intrattenimento, nonché di fornitura a noleggio, allestimento e successivo disallestimento di un albero di Natale con addobbi per il periodo delle Festività Natalizie, per la realizzazione degli eventi connessi all'iniziativa Giocattolo Sospeso anno 2026.",
-   "descrizione": "Avviso pubblico finalizzato all' acquisizione di manifestazioni di interesse per l'affidamento del servizio di organizzazione e realizzazione di un evento natalizio presso una sede istituzionale, comprensivo di animazione e intrattenimento, nonché di fornitura a noleggio, allestimento e successivo disallestimento di un albero di Natale con addobbi per il periodo delle Festività Natalizie, per la realizzazione degli eventi connessi all'iniziativa Giocattolo Sospeso anno 2026.",
-   "ente": "COMUNE DI NAPOLI",
-   "cf_ente": "80014890638",
-   "luogo_istat": null,
-   "luogo_nuts": null,
-   "importo": null,
-   "lotti": 1,
-   "cig": [],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": null,
-   "pubblicazione": "2026-11-06T07:00",
-   "scadenza": null,
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/27c9691a-42f1-479b-9bc7-30852e8ad92d",
-   "link_documenti": "https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06152",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 5,
-   "kw_trovate": [
-    "evento",
-    "eventi",
-    "manifestazion",
-    "allestiment"
-   ],
-   "kw_escluse": [
-    "noleggio"
-   ],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-06"
   },
   {
    "id": "anac:70191dfb-edc0-4865-b7e4-2ffebbb4ada1",
