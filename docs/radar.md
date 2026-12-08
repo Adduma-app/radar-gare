@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-07T13:34
-Letti oggi 76, nuovi 10, gare aperte pertinenti 22. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-08T14:31
+Letti oggi 70, nuovi 0, gare aperte pertinenti 22. Errori: 0
 
 ## Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023,  per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita -  CPV 79952000-2
 - ente: UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA' | luogo ISTAT ROMA
