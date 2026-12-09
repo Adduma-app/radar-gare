@@ -1,14 +1,121 @@
 {
  "stato": {
-  "aggiornato": "2026-12-08T14:31",
-  "letti_oggi": 70,
-  "nuovi_oggi": 0,
+  "aggiornato": "2026-12-09T16:51",
+  "letti_oggi": 75,
+  "nuovi_oggi": 4,
   "aperte_pertinenti": 22,
-  "esiti_pertinenti": 169,
-  "scartati_oggi": 23,
+  "esiti_pertinenti": 172,
+  "scartati_oggi": 24,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:8da400bc-52e3-4010-b36c-abd96d84a69e",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Natale Amerino 2026. Concerto “Deborah Moncrief & New Millenium Gospel Singers”",
+   "descrizione": "Natale Amerino 2026. Concerto “Deborah Moncrief & New Millenium Gospel Singers”",
+   "ente": "COMUNE DI AMELIA",
+   "cf_ente": "00179120555",
+   "luogo_istat": "AMELIA",
+   "luogo_nuts": "Terni",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE2A36936B"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-09T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/8da400bc-52e3-4010-b36c-abd96d84a69e",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/9587ea5a1ef8dc7d",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-09"
+  },
+  {
+   "id": "anac:7c3c474b-c493-469d-a516-cd135943da08",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Eventi di Natale 2026 Cartellone Città Metropolitana 26-27",
+   "descrizione": "Eventi di Natale 2026 Cartellone Città Metropolitana 26-27",
+   "ente": "COMUNE DI SANT'ANTIMO",
+   "cf_ente": "01554810638",
+   "luogo_istat": "SANT'ANTIMO",
+   "luogo_nuts": "Napoli",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE2B6CA15E"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-09T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/7c3c474b-c493-469d-a516-cd135943da08",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/45ee1cc1d594c8bb",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-09"
+  },
+  {
+   "id": "anac:98fe88ef-e582-4e75-aef4-b3ea0268e8c9",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Servizi di ideazione e realizzazione di eventi musicali e di spettacolo denominati “Concerti di Natale 2026\"",
+   "descrizione": "Servizi di ideazione e realizzazione di eventi musicali e di spettacolo denominati “Concerti di Natale 2026\"",
+   "ente": "ROMA CAPITALE",
+   "cf_ente": "02438750586",
+   "luogo_istat": "ROMA",
+   "luogo_nuts": "Roma",
+   "importo": 375000.0,
+   "lotti": 1,
+   "cig": [
+    "BCF937C89F"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-09T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/98fe88ef-e582-4e75-aef4-b3ea0268e8c9",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-evoluta/4491a6f674b14125",
+   "link_ted": null,
+   "aggiudicatari": [
+    "OXYGEN LIVE SOCIETA' A RESPONSABILITA' LIMITATA"
+   ],
+   "valore_aggiudicato": 375000.0,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-09"
+  },
   {
    "id": "anac:b4079637-30de-4920-b8c9-41b404e6fa71",
    "fonte": "ANAC PVL",
