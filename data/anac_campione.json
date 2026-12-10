@@ -1,8 +1,8 @@
 [
  {
-  "codiceScheda": "A2_29",
+  "codiceScheda": "AD2_25",
   "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-07T07:00:00.724+00:00",
+  "dataPubblicazione": "2026-12-10T07:00:00.884+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -10,7 +10,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Affidamento del servizio di acquisizione dello spazio espositivo e dei relativi servizi accessori nell'ambito della manifestazione Artigiano in Fiera  edizione 2026, per la Camera di Commercio di Nuoro. "
+      "descrizione": "Affidamento del programma di educazione ambientale e sostenibilità dell'Eda Napoli 2"
      },
      "sections": [
       {
@@ -18,12 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "04786421000",
-          "denominazione_amministrazione": "TECNOSERVICECAMERE S.C.P.A."
-         },
-         {
-          "codice_fiscale": "80000350910",
-          "denominazione_amministrazione": "CAMERA COMMERCIO INDUSTRIA ARTIGIANATO E AGRICOLTURA"
+          "codice_fiscale": "95280820630",
+          "denominazione_amministrazione": "ENTE D'AMBITO DI NA 2"
          }
         ]
        }
@@ -31,10 +27,9 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://garetelematiche.tecnoservicecamere.it/PortaleAppalti/it/procedure/codice/G07977",
-        "accordo_quadro": "Nulla",
+        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/363546b78382cab0",
         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
+        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
        }
       },
       {
@@ -42,23 +37,22 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE07AA4A7D",
+         "cig": "BE30B436E0",
          "natura_principale": "Servizi",
-         "descrizione": "Affidamento del servizio di acquisizione dello spazio espositivo e dei relativi servizi accessori nell'ambito della manifestazione Artigiano in Fiera  edizione 2026, per la Camera di Commercio di Nuoro. ",
-         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "valore_complessivo_stimato": 486975.0,
-         "luogo_nuts": "Nuoro",
-         "luogo_istat": "NUORO",
-         "valore_offerta_vincente": 486975.0,
-         "accordo_quadro": "Nulla",
+         "descrizione": "Affidamento del programma di educazione ambientale e sostenibilità dell'Eda Napoli 2",
+         "cpv": "Servizi di marketing",
+         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/363546b78382cab0",
+         "luogo_nuts": "ITALIA",
+         "luogo_istat": "FRATTAMAGGIORE",
+         "valore_affidamento": 97900.0,
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari": [
+         "aggiudicatari_ad": [
           {
-           "importo": 486975.0,
+           "importo": 97900.0,
            "soggetti": [
             {
-             "codice_fiscale": "11402090150",
-             "denominazione": "GE.FI - GESTIONE FIERE SPA"
+             "codice_fiscale": "08945551219",
+             "denominazione": "M2V INNOVATION SRL"
             }
            ]
           }
@@ -77,17 +71,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "b4079637-30de-4920-b8c9-41b404e6fa71",
-  "count": 28.0,
-  "paginationToken": "CICpRBoJKVRgTU+iAQAAGgJgARoGEICAgPgHIg5aDGsS8EI1zEkXymtwnQ==",
+  "idAvviso": "a10ee05f-1021-4a36-a6b7-a6197d64947d",
+  "count": 32.0,
+  "paginationToken": "CPCjQhoJKfR0wF6iAQAAGgJgARoGEICAgPgHIg5aDGsZQgV4RifLNNhNCw==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "6e40505c-9afa-4ee8-8762-d6e49a00312d",
+  "idAppalto": "08605ec3-5fcb-4e2d-bc33-bb827f7688b1",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-04T17:54:26.000+00:00",
-  "dataCreazione": "2026-12-04T16:54:26.725+00:00",
+  "dataPCP": "2026-12-09T12:56:53.000+00:00",
+  "dataCreazione": "2026-12-09T11:56:53.884+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -97,82 +91,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "M1",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-07T07:00:00.646+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:844357-2026:TEXT:IT:HTML",
-      "titolo": "SERVIZI DI COMUNICAZIONE ISTITUZIONALE E SVILUPPO TECNOLOGICO DELLA CAMERA DI COMMERCIO E DELLE SUE DIVERSE ATTIVITA'",
-      "descrizione": "APPALTO INTEGRATO DEI SERVIZI DI COMUNICAZIONE ISTITUZIONALE E SVILUPPO TECNOLOGICO DELLA CAMERA DI COMMERCIO E DELLE SUE DIVERSE ATTIVITA'"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "04283130401",
-          "denominazione_amministrazione": "CAMERA DI COMMERCIO DELLA ROMAGNA - FORLI'-CESENA E RIMINI"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@10108477"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "lotto",
-         "cig": "B59BB6CF97",
-         "natura_principale": "Servizi",
-         "descrizione": "SERVIZI PUBBLICITARI",
-         "cpv": "Servizi pubblicitari",
-         "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@10108477",
-         "luogo_nuts": "Forlì-Cesena",
-         "luogo_istat": "FORLI'",
-         "data_stipula_contratto": "2025-07-31+02:00",
-         "valore_modifica": 39000.0,
-         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "313455a6-36dc-4c35-ae88-5cdc747dade2",
-  "count": 28.0,
-  "paginationToken": "CJjvRBoJKQZgTU+iAQAAGgJgARoGEICAgPgHIg5aDGsSMEweDVq694QUaQ==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "89a8f2c5-476d-4507-94e9-503937ee2140",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-03T23:00:00.000+00:00",
-  "dataCreazione": "2026-12-04T03:15:24.648+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": "38",
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
   "codiceScheda": "M2",
   "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-07T07:00:00.501+00:00",
+  "dataPubblicazione": "2026-12-10T07:00:00.751+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -180,7 +101,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Realizzazione della mostra: DEPERO. Arte grafica tra Italia e Stati Uniti, in programma dal 15/04/2026 al 30/06/2026."
+      "descrizione": "Affidamento diretto dei servizi logistici in occasione del Forum della Cucina italiana"
      },
      "sections": [
       {
@@ -188,8 +109,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "80213330584",
-          "denominazione_amministrazione": "MINISTERO DEGLI AFFARI ESTERI E COOPERAZIONE INTERNAZIONALE"
+          "codice_fiscale": "12020391004",
+          "denominazione_amministrazione": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE"
          }
         ]
        }
@@ -197,7 +118,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://maeci.traspare.com/announcements/71351"
+        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/364a194f4d7c3d8e"
        }
       },
       {
@@ -205,15 +126,15 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BAF7520A62",
+         "cig": "BE138E397A",
          "natura_principale": "Servizi",
-         "descrizione": "Realizzazione della mostra: DEPERO. Arte grafica tra Italia e Stati Uniti, in programma dal 15/04/2026 al 30/06/2026.",
+         "descrizione": "Affidamento diretto dei servizi logistici in occasione del Forum della Cucina italiana",
          "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "documenti_di_gara_link": "https://maeci.traspare.com/announcements/71351",
-         "luogo_nuts": "Roma",
-         "luogo_istat": "999994536",
-         "data_stipula_contratto": "2026-06-18T10:47:00+02:00",
-         "motivazione_modifica": "Modifiche inferiori a una soglia minima ('de minimis')."
+         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/364a194f4d7c3d8e",
+         "luogo_nuts": "Siracusa",
+         "luogo_istat": "SIRACUSA",
+         "data_stipula_contratto": "2026-12-03T15:00:00Z",
+         "motivazione_modifica": "Le modifiche non sono sostanziali."
         }
        ]
       }
@@ -222,17 +143,110 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "041200f3-94d0-4c3d-8321-e9b8e2b45b48",
-  "count": 28.0,
-  "paginationToken": "CMLuRBoJKXVfTU+iAQAAGgJgARoGEICAgPgHIg5aDGsSDRuXUmEDVANA7A==",
+  "idAvviso": "2948d661-3d3e-4bdb-b0d0-6b5c4f2e69f6",
+  "count": 32.0,
+  "paginationToken": "CJmwQhoJKW90wF6iAQAAGgJgARoGEICAgPgHIg5aDGsZY8Z4RifLNNhZYw==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "97aac686-f006-49c5-bd2d-5534a1f76261",
+  "idAppalto": "bdc55035-0464-4f3b-9173-4477289a4e19",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-04T01:45:15.000+00:00",
-  "dataCreazione": "2026-12-04T00:45:15.502+00:00",
+  "dataPCP": "2026-12-09T15:20:54.000+00:00",
+  "dataCreazione": "2026-12-09T14:20:54.751+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "A7_1_2",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-10T07:00:00.657+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "PROCEDURA NEGOZIATA, AI SENSI DELLART. 76, COMMA 2 LETT. C) DEL D.LGS. 36/2023, PER L'AFFIDAMENTO DEL  SERVIZIO INTEGRATO DI PROGETTAZIONE ESECUTIVA, PRODUZIONE ARTISTICA E MULTIMEDIALE, ALLESTIMENTO, MANUTENZIONE E DISALLESTIMENTO DELLA MOSTRA TEMPORANEA DALLA SELVA ALLA LUCE: IL CODICE LANDIANO, DANTE E I LINGUAGGI DEL VISIBILE DA SVOLGERSI  PRESSO PALAZZO XNL PIACENZA (17 DICEMBRE 2026  18 APRILE 2027), A PARTIRE DAL 9 NOVEMBRE O DAL VERBALE DI CONSEGNA ANTICIPATA."
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "00229080338",
+          "denominazione_amministrazione": "COMUNE DI PIACENZA"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://appalti.comune.piacenza.it/PortaleAppalti/it/procedure/codice/G00986",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BD51E94B5C",
+         "natura_principale": "Servizi",
+         "descrizione": "PROCEDURA NEGOZIATA, AI SENSI DELLART. 76, COMMA 2 LETT. C) DEL D.LGS. 36/2023, PER L'AFFIDAMENTO DEL  SERVIZIO INTEGRATO DI PROGETTAZIONE ESECUTIVA, PRODUZIONE ARTISTICA E MULTIMEDIALE, ALLESTIMENTO, MANUTENZIONE E DISALLESTIMENTO DELLA MOSTRA TEMPORANEA DALLA SELVA ALLA LUCE: IL CODICE LANDIANO, DANTE E I LINGUAGGI DEL VISIBILE DA SVOLGERSI  PRESSO PALAZZO XNL PIACENZA (17 DICEMBRE 2026  18 APRILE 2027), A PARTIRE DAL 9 NOVEMBRE O DAL VERBALE DI CONSEGNA ANTICIPATA.",
+         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+         "valore_complessivo_stimato": 350000.0,
+         "luogo_nuts": "Piacenza",
+         "luogo_istat": "PIACENZA",
+         "valore_offerta_vincente": 346552.5,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
+          {
+           "importo": 346552.5,
+           "soggetti": [
+            {
+             "codice_fiscale": "04088680964",
+             "denominazione": "NEO srl"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "7787fa85-988b-4026-843c-9b22930c1f4a",
+  "count": 32.0,
+  "paginationToken": "COynRBoJKRF0wF6iAQAAGgJgARoGEICAgPgHIg5aDGsZHyV4RifLNNg5ew==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "b5efe66c-8d28-4f3d-b6de-8b47092baacd",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-09T10:28:05.000+00:00",
+  "dataCreazione": "2026-12-09T09:28:05.657+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
