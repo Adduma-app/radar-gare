@@ -1,16 +1,16 @@
 [
  {
-  "codiceScheda": "AD2_25",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-10T07:00:00.884+00:00",
-  "dataScadenza": null,
+  "codiceScheda": "P7_1_3",
+  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+  "dataPubblicazione": "2026-12-11T07:00:00.535+00:00",
+  "dataScadenza": "2026-12-15T12:30:00.000+00:00",
   "templates": [
    {
     "template": {
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Affidamento del programma di educazione ambientale e sostenibilità dell'Eda Napoli 2"
+      "descrizione": "Affidamento diretto per uso oneroso in concessione dei pali di illuminazione pubblica"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "95280820630",
-          "denominazione_amministrazione": "ENTE D'AMBITO DI NA 2"
+          "codice_fiscale": "04669050967",
+          "denominazione_amministrazione": "COMUNE DI BARANZATE"
          }
         ]
        }
@@ -27,7 +27,85 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/363546b78382cab0",
+        "documenti_di_gara_link": "https://comune-baranzate.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "lotto",
+         "cig": "BE35C55D9C",
+         "natura_principale": "Servizi",
+         "descrizione": "Affidamento diretto per uso oneroso in concessione dei pali di illuminazione pubblica",
+         "cpv": "Servizi di gestione pubblicitaria",
+         "valore_complessivo_stimato": 53400.0,
+         "documenti_di_gara_link": "https://comune-baranzate.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza",
+         "luogo_nuts": "ITALIA",
+         "luogo_istat": "BARANZATE",
+         "termine_invito": "2026-12-15T12:30:00Z",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "26b6d032-443e-47dc-9fd9-22907b9d51f7",
+  "count": 34.0,
+  "paginationToken": "CPX9QxoJKZfP5mOiAQAAGgJgARoGEICAgPgHIg5aDGsadXFD+Zk6i5Y00w==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "2df97285-6dfd-4736-b62e-c5947a0b0898",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-10T10:48:33.000+00:00",
+  "dataCreazione": "2026-12-10T09:48:33.536+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "AD2_25",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-11T07:00:00.502+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "Avviso pubblico per l’utilizzo di risorse con forme di Democrazia Partecipata L.R. n°5/2014 e ss. mm. anno 2025"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "80016350821",
+          "denominazione_amministrazione": "COMUNE DI PALERMO"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3a66c6e6d291c015",
         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
         "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
        }
@@ -37,22 +115,22 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE30B436E0",
+         "cig": "BE392BD35F",
          "natura_principale": "Servizi",
-         "descrizione": "Affidamento del programma di educazione ambientale e sostenibilità dell'Eda Napoli 2",
-         "cpv": "Servizi di marketing",
-         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/363546b78382cab0",
-         "luogo_nuts": "ITALIA",
-         "luogo_istat": "FRATTAMAGGIORE",
-         "valore_affidamento": 97900.0,
+         "descrizione": "Avviso pubblico per l’utilizzo di risorse con forme di Democrazia Partecipata L.R. n°5/2014 e ss. mm. anno 2025",
+         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3a66c6e6d291c015",
+         "luogo_nuts": "Palermo",
+         "luogo_istat": "PALERMO",
+         "valore_affidamento": 42279.01,
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
          "aggiudicatari_ad": [
           {
-           "importo": 97900.0,
+           "importo": 42279.01,
            "soggetti": [
             {
-             "codice_fiscale": "08945551219",
-             "denominazione": "M2V INNOVATION SRL"
+             "codice_fiscale": "06990000827",
+             "denominazione": "PROFESSIONE ARTE SOCIETA' COOPERATIVA A R.L."
             }
            ]
           }
@@ -71,17 +149,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "a10ee05f-1021-4a36-a6b7-a6197d64947d",
-  "count": 32.0,
-  "paginationToken": "CPCjQhoJKfR0wF6iAQAAGgJgARoGEICAgPgHIg5aDGsZQgV4RifLNNhNCw==",
+  "idAvviso": "15ef3f73-304a-4b33-a9c1-26db34a16dc6",
+  "count": 34.0,
+  "paginationToken": "CPLRRRoJKXbP5mOiAQAAGgJgARoGEICAgPgHIg5aDGsaqOND+Zk6i5ZLZQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "08605ec3-5fcb-4e2d-bc33-bb827f7688b1",
+  "idAppalto": "ab09f657-2379-4d71-a2b2-5a3a996c7d8c",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-09T12:56:53.000+00:00",
-  "dataCreazione": "2026-12-09T11:56:53.884+00:00",
+  "dataPCP": "2026-12-10T14:28:03.000+00:00",
+  "dataCreazione": "2026-12-10T13:28:03.502+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -93,7 +171,7 @@
  {
   "codiceScheda": "M2",
   "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-10T07:00:00.751+00:00",
+  "dataPubblicazione": "2026-12-11T07:00:00.438+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -101,7 +179,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Affidamento diretto dei servizi logistici in occasione del Forum della Cucina italiana"
+      "descrizione": "RICHIESTA DI OFFERTA PER L’ACQUISTO DI SERVIZIO DI REALIZZAZIONE DELLA GUIDA IN COMUNICAZIONE AUMENTATIVA E ALTERNATIVA E EASY TO READ DEL CASTELLO DI ISSOGNE AI SENSI DELL’ART. 50, COMMA 1, LETT. B, DEL DLGS 36/2023, NELL’AMBITO DEL PROGETTO “IN3ViE: Viaggiare inclusivo, vivere emozioni tra Vallese, Valle d’Aosta e Piemonte” - Programma di cooperazione INTERREG VI A Italia Svizzera 2021/2027 "
      },
      "sections": [
       {
@@ -109,8 +187,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "12020391004",
-          "denominazione_amministrazione": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE"
+          "codice_fiscale": "80002270074",
+          "denominazione_amministrazione": "REGIONE AUTONOMA VALLE D'AOSTA"
          }
         ]
        }
@@ -118,7 +196,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/364a194f4d7c3d8e"
+        "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1144938"
        }
       },
       {
@@ -126,15 +204,15 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE138E397A",
+         "cig": "BB2D878B96",
          "natura_principale": "Servizi",
-         "descrizione": "Affidamento diretto dei servizi logistici in occasione del Forum della Cucina italiana",
-         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/364a194f4d7c3d8e",
-         "luogo_nuts": "Siracusa",
-         "luogo_istat": "SIRACUSA",
-         "data_stipula_contratto": "2026-12-03T15:00:00Z",
-         "motivazione_modifica": "Le modifiche non sono sostanziali."
+         "descrizione": "RICHIESTA DI OFFERTA PER L’ACQUISTO DI SERVIZIO DI REALIZZAZIONE DELLA GUIDA IN COMUNICAZIONE AUMENTATIVA E ALTERNATIVA E EASY TO READ DEL CASTELLO DI ISSOGNE AI SENSI DELL’ART. 50, COMMA 1, LETT. B, DEL DLGS 36/2023, NELL’AMBITO DEL PROGETTO “IN3ViE: Viaggiare inclusivo, vivere emozioni tra Vallese, Valle d’Aosta e Piemonte” - Programma di cooperazione INTERREG VI A Italia Svizzera 2021/2027 ",
+         "cpv": "Servizi di progettazione grafica",
+         "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1144938",
+         "luogo_nuts": "Valle d'Aosta/Vallée d'Aoste",
+         "luogo_istat": "AOSTA",
+         "data_stipula_contratto": "2026-04-24T00:00:00Z",
+         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
         }
        ]
       }
@@ -143,110 +221,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "2948d661-3d3e-4bdb-b0d0-6b5c4f2e69f6",
-  "count": 32.0,
-  "paginationToken": "CJmwQhoJKW90wF6iAQAAGgJgARoGEICAgPgHIg5aDGsZY8Z4RifLNNhZYw==",
+  "idAvviso": "6fd18bb0-9537-4bc4-8f26-2d654c8fb9b2",
+  "count": 34.0,
+  "paginationToken": "CMr1QxoJKTbP5mOiAQAAGgJgARoGEICAgPgHIg5aDGsaYoHBoWByjRsWKQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "bdc55035-0464-4f3b-9173-4477289a4e19",
+  "idAppalto": "a25820c0-4a45-487d-9649-ecfa681c2001",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-09T15:20:54.000+00:00",
-  "dataCreazione": "2026-12-09T14:20:54.751+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "A7_1_2",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-10T07:00:00.657+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "PROCEDURA NEGOZIATA, AI SENSI DELLART. 76, COMMA 2 LETT. C) DEL D.LGS. 36/2023, PER L'AFFIDAMENTO DEL  SERVIZIO INTEGRATO DI PROGETTAZIONE ESECUTIVA, PRODUZIONE ARTISTICA E MULTIMEDIALE, ALLESTIMENTO, MANUTENZIONE E DISALLESTIMENTO DELLA MOSTRA TEMPORANEA DALLA SELVA ALLA LUCE: IL CODICE LANDIANO, DANTE E I LINGUAGGI DEL VISIBILE DA SVOLGERSI  PRESSO PALAZZO XNL PIACENZA (17 DICEMBRE 2026  18 APRILE 2027), A PARTIRE DAL 9 NOVEMBRE O DAL VERBALE DI CONSEGNA ANTICIPATA."
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "00229080338",
-          "denominazione_amministrazione": "COMUNE DI PIACENZA"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://appalti.comune.piacenza.it/PortaleAppalti/it/procedure/codice/G00986",
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BD51E94B5C",
-         "natura_principale": "Servizi",
-         "descrizione": "PROCEDURA NEGOZIATA, AI SENSI DELLART. 76, COMMA 2 LETT. C) DEL D.LGS. 36/2023, PER L'AFFIDAMENTO DEL  SERVIZIO INTEGRATO DI PROGETTAZIONE ESECUTIVA, PRODUZIONE ARTISTICA E MULTIMEDIALE, ALLESTIMENTO, MANUTENZIONE E DISALLESTIMENTO DELLA MOSTRA TEMPORANEA DALLA SELVA ALLA LUCE: IL CODICE LANDIANO, DANTE E I LINGUAGGI DEL VISIBILE DA SVOLGERSI  PRESSO PALAZZO XNL PIACENZA (17 DICEMBRE 2026  18 APRILE 2027), A PARTIRE DAL 9 NOVEMBRE O DAL VERBALE DI CONSEGNA ANTICIPATA.",
-         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "valore_complessivo_stimato": 350000.0,
-         "luogo_nuts": "Piacenza",
-         "luogo_istat": "PIACENZA",
-         "valore_offerta_vincente": 346552.5,
-         "accordo_quadro": "Nulla",
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari": [
-          {
-           "importo": 346552.5,
-           "soggetti": [
-            {
-             "codice_fiscale": "04088680964",
-             "denominazione": "NEO srl"
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "7787fa85-988b-4026-843c-9b22930c1f4a",
-  "count": 32.0,
-  "paginationToken": "COynRBoJKRF0wF6iAQAAGgJgARoGEICAgPgHIg5aDGsZHyV4RifLNNg5ew==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "b5efe66c-8d28-4f3d-b6de-8b47092baacd",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-09T10:28:05.000+00:00",
-  "dataCreazione": "2026-12-09T09:28:05.657+00:00",
+  "dataPCP": "2026-12-10T09:27:45.000+00:00",
+  "dataCreazione": "2026-12-10T08:27:45.439+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

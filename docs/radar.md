@@ -1,14 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-10T18:20
-Letti oggi 86, nuovi 5, gare aperte pertinenti 22. Errori: 0
-
-## Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023,  per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita -  CPV 79952000-2
-- ente: UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA' | luogo ISTAT ROMA
-- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BDE87E7819
-- importo: 220.000 € | lotti: 1
-- pubblicato: 23/11/2026 07:00 | scadenza: 10/12/2026 23:59 | primo avvistamento: 2026-11-23
-- esecuzione: evento in loco | parole chiave: eventi, allestiment
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/09f5ad46-f7ab-4080-9e4d-2e832d781d97
-- documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/4f809e7c133be1fe
+# Radar gare Adduma, aggiornato 2026-12-11T19:40
+Letti oggi 84, nuovi 5, gare aperte pertinenti 19. Errori: 0
 
 ## PROCEDURA APERTA PRODUZIONE TV, REGIA e DIRETTE VIDEOSTREAMING EVENTI FIS 2027
 - ente: FEDERAZIONE ITALIANA SCHERMA | luogo ISTAT ROMA
@@ -156,24 +147,6 @@ LOTTO 2: AQ DEI SERVIZI DI CREATIVITA' E CONTENUTI MULTIMEDIALI DI INVITALIA
 - esecuzione: trasferta breve | parole chiave: video, filmat, documentari, riprese
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/73b355fe-fe34-4ebc-960e-8a3b26583523
 - documenti: https://www.bandi-altoadige.it/tendering/tenders/072034-2026/view/detail/1
-
-## AVVISO PUBBLICO FINALIZZATO ALL'ACQUISIZIONE DI PREVENTIVI PER L'AFFIDAMENTO DIRETTO DEL SERVIZIO DI SVILUPPO DELLA CAMPAGNA DI COMUNICAZIONE PER LA PROMOZIONE DEGLI SCREENING ONCOLOGICI TRA I MIGRANTI NELLAMBITO DELLAZIONE CONGIUNTA JOINT ACTION ON IMPLEMENTATION OF CANCER SCREENING PROGRAMMES (AZIONE CONGIUNTA SULLIMPLEMENTAZIONE DI PROGRAMMI DI SCREENING ONCOLOGICI)
-- ente: AGENZIA REGIONALE SANITARIA MARCHE | luogo ISTAT n.d.
-- tipologia: AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI | procedura: n.d. | CIG: n.d.
-- importo: n.d. | lotti: 1
-- pubblicato: 10/11/2026 07:00 | scadenza: n.d. | primo avvistamento: 2026-11-10
-- esecuzione: evento in loco | parole chiave: comunicazione, campagna, promozion, pubblicit, eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/70191dfb-edc0-4865-b7e4-2ffebbb4ada1
-- documenti: https://gtmultie.regione.marche.it/PortaleAppalti/it/procedure/codice/A00312
-
-## INDAGINE DI MERCATO PER LAFFIDAMENTO DEL SERVIZIO DI ORGANIZZAZIONE E COMUNICAZIONE DELLEVENTO PATRIMONIO CHE CURA  ITINERARI DI BENESSERE TRA CULTURA, CIBO, NATURA E COMUNIT (MACERATA, 14-16 MAGGIO 2027) AI SENSI DELLART. 50, COMMA 1, LETTERA B) DEL D.LGS. 36/2023 E S.M.I. RICHIESTA DI MANIFESTAZIONE DI INTERESSE E DI OFFERTA.
-- ente: COMUNE DI MACERATA | luogo ISTAT n.d.
-- tipologia: AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI | procedura: n.d. | CIG: n.d.
-- importo: n.d. | lotti: 1
-- pubblicato: 10/11/2026 07:00 | scadenza: n.d. | primo avvistamento: 2026-11-10
-- esecuzione: evento in loco | parole chiave: comunicazione, evento, eventi, manifestazion
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/f6ed2f6c-80e9-471f-8443-5f92a767afa1
-- documenti: https://appaltigtcomac.regione.marche.it/PortaleAppalti/it/procedure/codice/A00029
 
 ## CONSULTAZIONE DI MERCATO
 Servizio di riprese in movimento - per la copertura televisiva degli eventi della Lega del ciclismo professionistico 2027/2028 - presso varie località Italia - dal 01/01/2027 al 31/12/2027 (con opzione di rinnovo al 31/12/2028).
