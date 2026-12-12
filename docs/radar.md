@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-11T19:40
-Letti oggi 84, nuovi 5, gare aperte pertinenti 19. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-12T18:20
+Letti oggi 70, nuovi 0, gare aperte pertinenti 19. Errori: 0
 
 ## PROCEDURA APERTA PRODUZIONE TV, REGIA e DIRETTE VIDEOSTREAMING EVENTI FIS 2027
 - ente: FEDERAZIONE ITALIANA SCHERMA | luogo ISTAT ROMA
