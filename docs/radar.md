@@ -1,14 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-12T18:20
-Letti oggi 70, nuovi 0, gare aperte pertinenti 19. Errori: 0
-
-## PROCEDURA APERTA PRODUZIONE TV, REGIA e DIRETTE VIDEOSTREAMING EVENTI FIS 2027
-- ente: FEDERAZIONE ITALIANA SCHERMA | luogo ISTAT ROMA
-- tipologia: BANDI | procedura: Aperta | CIG: BDC2E45C6B
-- importo: 120.000 € | lotti: 1
-- pubblicato: 12/11/2026 07:00 | scadenza: 13/12/2026 15:00 | primo avvistamento: 2026-11-12
-- esecuzione: evento in loco | parole chiave: video, eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/f62a81f5-844d-4092-a0ff-0aa3288d679d
-- documenti: https://federscherma.acquistitelematici.it/tender/1476
+# Radar gare Adduma, aggiornato 2026-12-13T17:50
+Letti oggi 55, nuovi 0, gare aperte pertinenti 18. Errori: 0
 
 ## SEFAP26069 - Procedura aperta per l’affidamento di servizi di comunicazione nell’ambito delle attività di Giubileo 2025 S.p.A.
 - ente: GIUBILEO 2025 SPA | luogo ISTAT ROMA

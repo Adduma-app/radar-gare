@@ -1,50 +1,14 @@
 {
  "stato": {
-  "aggiornato": "2026-12-12T18:20",
-  "letti_oggi": 70,
+  "aggiornato": "2026-12-13T17:50",
+  "letti_oggi": 55,
   "nuovi_oggi": 0,
-  "aperte_pertinenti": 19,
+  "aperte_pertinenti": 18,
   "esiti_pertinenti": 177,
-  "scartati_oggi": 27,
+  "scartati_oggi": 23,
   "errori": []
  },
  "gare": [
-  {
-   "id": "anac:f62a81f5-844d-4092-a0ff-0aa3288d679d",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "PROCEDURA APERTA PRODUZIONE TV, REGIA e DIRETTE VIDEOSTREAMING EVENTI FIS 2027",
-   "descrizione": "PROCEDURA APERTA PRODUZIONE TV, REGIA e DIRETTE VIDEOSTREAMING EVENTI FIS 2027",
-   "ente": "FEDERAZIONE ITALIANA SCHERMA",
-   "cf_ente": "05271310582",
-   "luogo_istat": "ROMA",
-   "luogo_nuts": "ITALIA",
-   "importo": 120000.0,
-   "lotti": 1,
-   "cig": [
-    "BDC2E45C6B"
-   ],
-   "cpv": "Servizi di produzione televisiva",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-11-12T07:00",
-   "scadenza": "2026-12-13T15:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/f62a81f5-844d-4092-a0ff-0aa3288d679d",
-   "link_documenti": "https://federscherma.acquistitelematici.it/tender/1476",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 5,
-   "kw_trovate": [
-    "video",
-    "eventi"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-12"
-  },
   {
    "id": "anac:dc28c02a-53e1-4582-a2c8-ca4f285b542e",
    "fonte": "ANAC PVL",
