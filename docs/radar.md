@@ -1,14 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-13T17:50
-Letti oggi 55, nuovi 0, gare aperte pertinenti 18. Errori: 0
-
-## SEFAP26069 - Procedura aperta per l’affidamento di servizi di comunicazione nell’ambito delle attività di Giubileo 2025 S.p.A.
-- ente: GIUBILEO 2025 SPA | luogo ISTAT ROMA
-- tipologia: BANDI | procedura: Aperta | CIG: BDBAE8B52F
-- importo: 498.376 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 13/11/2026 07:00 | scadenza: 14/12/2026 11:00 | primo avvistamento: 2026-11-13
-- esecuzione: da remoto | parole chiave: grafic, comunicazione
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/dc28c02a-53e1-4582-a2c8-ca4f285b542e
-- documenti: https://www.portalegare.societagiubileo2025.it/esop/guest/go/opportunity/detail?opportunityId=5846
+# Radar gare Adduma, aggiornato 2026-12-14T19:24
+Letti oggi 58, nuovi 8, gare aperte pertinenti 19. Errori: 0
 
 ## Servizio di gestione del Nuovo Cinema Moderno di Manciano
 - ente: COMUNE DI MANCIANO | luogo ISTAT MANCIANO
@@ -55,6 +46,15 @@ Letti oggi 55, nuovi 0, gare aperte pertinenti 18. Errori: 0
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/958d228e-787b-4340-b8e4-31238e91ef2a
 - documenti: https://promovarese.it/
 
+## avviso pubblico per l'acquisizione di manifestazione di interesse propedeutiche all'espletamento di procedura negoziata senza previa pubblicazione di abando, ex art. 50, c1 1 lett e) del D.Lgs 36/2026, per l 'affidamento del servizio di supporto comunicativo agli organi di direzione politica per il supporto comunicativo agli organi di direzione politica per il periodo che intercorre dalla data do sottoscrzione del contratto fino al 30 maggio 2027
+- ente: COMUNE DI SAN MICHELE SALENTINO | luogo ISTAT SAN MICHELE SALENTINO
+- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE3FC87026
+- importo: 7.200 € | lotti: 1
+- pubblicato: 14/12/2026 07:00 | scadenza: 21/12/2026 23:59 | primo avvistamento: 2026-12-14
+- esecuzione: evento in loco | parole chiave: pubblicit, marketing, manifestazion
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/bf67d7b2-6ac4-4eaf-a683-5457db567fed
+- documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/260795212b33d311
+
 ## Affidamento dell’accordo quadro per la gestione multiservice della sala polivalente “Cristiano Banti”
 - ente: COMUNE DI MONTEMURLO | luogo ISTAT MONTEMURLO
 - tipologia: BANDI | procedura: Aperta | CIG: BE255D0A4B
@@ -63,6 +63,15 @@ Letti oggi 55, nuovi 0, gare aperte pertinenti 18. Errori: 0
 - esecuzione: evento in loco | parole chiave: eventi
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/d2964f35-f342-42cb-b9e4-6751846df453
 - documenti: https://start.toscana.it/tendering/tenders/051167-2026/view/detail/1
+
+## Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023,  per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita -  CPV 79952000-2
+- ente: UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA' | luogo ISTAT ROMA
+- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE40B11F9F
+- importo: 220.000 € | lotti: 1
+- pubblicato: 14/12/2026 07:00 | scadenza: 22/12/2026 10:30 | primo avvistamento: 2026-12-14
+- esecuzione: evento in loco | parole chiave: eventi, allestiment
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/e92cd02f-3524-45ad-be08-535378a81080
+- documenti: https://uniroma1.ubuy.cineca.it/PortaleAppalti/it/homepage.wp
 
 ## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
 - ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO

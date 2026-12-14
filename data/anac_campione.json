@@ -1,16 +1,16 @@
 [
  {
-  "codiceScheda": "P7_1_3",
-  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-  "dataPubblicazione": "2026-12-11T07:00:00.535+00:00",
-  "dataScadenza": "2026-12-15T12:30:00.000+00:00",
+  "codiceScheda": "A2_29",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-14T07:00:00.761+00:00",
+  "dataScadenza": null,
   "templates": [
    {
     "template": {
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Affidamento diretto per uso oneroso in concessione dei pali di illuminazione pubblica"
+      "descrizione": "Affidamento 2 incarichi di consulenza specialistica LOTTO 1: \"Architetto museografo ed exhibition designer\" LOTTO 2: \"Graphic designer e segnaletica museale/espositiva"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "04669050967",
-          "denominazione_amministrazione": "COMUNE DI BARANZATE"
+          "codice_fiscale": "04953071216",
+          "denominazione_amministrazione": "FONDAZIONE DONNAREGINA PER LE ARTI CONTEMPORANEE"
          }
         ]
        }
@@ -27,23 +27,57 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://comune-baranzate.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza"
+        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/aperta/rdo-evoluta/2fe1171c60782ce6",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Sistema dinamico di acquisizione utilizzabile anche da committenti non elencati nel presente avviso o bando",
+        "tipo_procedura_aggiudicazione": "Aperta"
        }
       },
       {
        "name": "SEZ. C - Oggetto",
        "items": [
         {
-         "tipo_oggetto": "lotto",
-         "cig": "BE35C55D9C",
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BD1BAD11DE",
          "natura_principale": "Servizi",
-         "descrizione": "Affidamento diretto per uso oneroso in concessione dei pali di illuminazione pubblica",
-         "cpv": "Servizi di gestione pubblicitaria",
-         "valore_complessivo_stimato": 53400.0,
-         "documenti_di_gara_link": "https://comune-baranzate.trasparenza-valutazione-merito.it/web/trasparenza/menu-trasparenza",
-         "luogo_nuts": "ITALIA",
-         "luogo_istat": "BARANZATE",
-         "termine_invito": "2026-12-15T12:30:00Z",
+         "descrizione": "6601985 - lotto 1 Architetto museografo ed exhibition designer",
+         "cpv": "Servizi architettonici e servizi affini",
+         "valore_complessivo_stimato": 32000.0,
+         "luogo_nuts": "Napoli",
+         "luogo_istat": "NAPOLI",
+         "valore_offerta_vincente": 32000.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Sistema dinamico di acquisizione utilizzabile anche da committenti non elencati nel presente avviso o bando",
+         "aggiudicatari": [
+          {
+           "importo": 32000.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "DMNFBA58S21F839X",
+             "denominazione": "arch. Fabio Dumontet"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BD1BAD22B1",
+         "natura_principale": "Servizi",
+         "descrizione": "6601985 - lotto 2 Graphic designer e segnaletica museale/espositiva",
+         "cpv": "Servizi di progettazione grafica",
+         "valore_complessivo_stimato": 26000.0,
+         "luogo_nuts": "Napoli",
+         "luogo_istat": "NAPOLI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Sistema dinamico di acquisizione utilizzabile anche da committenti non elencati nel presente avviso o bando",
          "categorie": [
           {
            "codice": "FS",
@@ -58,17 +92,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "26b6d032-443e-47dc-9fd9-22907b9d51f7",
-  "count": 20.0,
-  "paginationToken": "CPX9QxoJKZfP5mOiAQAAGgJgARoGEICAgPgHIg5aDGsadXFD+Zk6i5Y00w==",
+  "idAvviso": "5f5ebce5-97ae-4509-b455-ed77e75d482d",
+  "count": 27.0,
+  "paginationToken": "CKHRQhoJKXnkWXOiAQAAGgJgARoGEICAgPgHIg5aDGsa6GND+Zk6i5ZasQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "2df97285-6dfd-4736-b62e-c5947a0b0898",
+  "idAppalto": "627eb0e8-fc4d-4c93-9da5-38931dc82548",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-10T10:48:33.000+00:00",
-  "dataCreazione": "2026-12-10T09:48:33.536+00:00",
+  "dataPCP": "2026-12-10T18:58:59.000+00:00",
+  "dataCreazione": "2026-12-10T17:58:59.761+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -80,7 +114,7 @@
  {
   "codiceScheda": "AD2_25",
   "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-11T07:00:00.502+00:00",
+  "dataPubblicazione": "2026-12-14T07:00:00.760+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -88,7 +122,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Avviso pubblico per l’utilizzo di risorse con forme di Democrazia Partecipata L.R. n°5/2014 e ss. mm. anno 2025"
+      "descrizione": "PARTNERSHIP BIENNALE PER RITIRI SQUADRE NAZIONALI"
      },
      "sections": [
       {
@@ -96,8 +130,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "80016350821",
-          "denominazione_amministrazione": "COMUNE DI PALERMO"
+          "codice_fiscale": "00123240228",
+          "denominazione_amministrazione": "TRENTINO SVILUPPO S.P.A."
          }
         ]
        }
@@ -105,7 +139,8 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3a66c6e6d291c015",
+        "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=9d959132-9d09-4c3c-bc1a-9adb605a3a42",
+        "accordo_quadro": "Nulla",
         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
         "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
        }
@@ -115,22 +150,23 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE392BD35F",
+         "cig": "BE40543559",
          "natura_principale": "Servizi",
-         "descrizione": "Avviso pubblico per l’utilizzo di risorse con forme di Democrazia Partecipata L.R. n°5/2014 e ss. mm. anno 2025",
-         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3a66c6e6d291c015",
-         "luogo_nuts": "Palermo",
-         "luogo_istat": "PALERMO",
-         "valore_affidamento": 42279.01,
+         "descrizione": "PARTNERSHIP BIENNALE PER RITIRI SQUADRE NAZIONALI",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=9d959132-9d09-4c3c-bc1a-9adb605a3a42",
+         "luogo_nuts": "Trento",
+         "luogo_istat": "CAVALESE",
+         "valore_affidamento": 180000.0,
+         "accordo_quadro": "Nulla",
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
          "aggiudicatari_ad": [
           {
-           "importo": 42279.01,
+           "importo": 180000.0,
            "soggetti": [
             {
-             "codice_fiscale": "06990000827",
-             "denominazione": "PROFESSIONE ARTE SOCIETA' COOPERATIVA A R.L."
+             "codice_fiscale": "05268880589",
+             "denominazione": "FEDERAZIONE ITALIANA PALLAVOLO"
             }
            ]
           }
@@ -149,17 +185,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "15ef3f73-304a-4b33-a9c1-26db34a16dc6",
-  "count": 20.0,
-  "paginationToken": "CLTvRRoJKXbP5mOiAQAAGgJgARoGEICAgPgHIg5aDGsaqOND+Zk6i5ZLZQ==",
+  "idAvviso": "259c571a-1d66-4ab9-9e34-db5aaeb8bd57",
+  "count": 27.0,
+  "paginationToken": "CNCoQhoJKXjkWXOiAQAAGgJgARoGEICAgPgHIg5aDGsb86Q8TtzSoBR2RQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "ab09f657-2379-4d71-a2b2-5a3a996c7d8c",
+  "idAppalto": "71fa694e-61f8-4c8f-9285-ccc8eefc4c4e",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-10T14:28:03.000+00:00",
-  "dataCreazione": "2026-12-10T13:28:03.502+00:00",
+  "dataPCP": "2026-12-11T13:59:16.000+00:00",
+  "dataCreazione": "2026-12-11T12:59:16.760+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -171,7 +207,7 @@
  {
   "codiceScheda": "M2",
   "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-11T07:00:00.438+00:00",
+  "dataPubblicazione": "2026-12-14T07:00:00.708+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -179,7 +215,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "RICHIESTA DI OFFERTA PER L’ACQUISTO DI SERVIZIO DI REALIZZAZIONE DELLA GUIDA IN COMUNICAZIONE AUMENTATIVA E ALTERNATIVA E EASY TO READ DEL CASTELLO DI ISSOGNE AI SENSI DELL’ART. 50, COMMA 1, LETT. B, DEL DLGS 36/2023, NELL’AMBITO DEL PROGETTO “IN3ViE: Viaggiare inclusivo, vivere emozioni tra Vallese, Valle d’Aosta e Piemonte” - Programma di cooperazione INTERREG VI A Italia Svizzera 2021/2027 "
+      "descrizione": "Contenuti e tecnologie per la Stanza Immersiva della mostra ''Caravaggio. Narciso, il mito di un capolavoro''"
      },
      "sections": [
       {
@@ -187,8 +223,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "80002270074",
-          "denominazione_amministrazione": "REGIONE AUTONOMA VALLE D'AOSTA"
+          "codice_fiscale": "80005050762",
+          "denominazione_amministrazione": "AGENZIA DI PROMOZIONE TERRITORIALE DI BASILICATA"
          }
         ]
        }
@@ -196,7 +232,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1144938"
+        "documenti_di_gara_link": "https://aptbasilicata.acquistitelematici.it/tender-esiti/dettaglio/1207"
        }
       },
       {
@@ -204,15 +240,15 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BB2D878B96",
+         "cig": "BC74763C3E",
          "natura_principale": "Servizi",
-         "descrizione": "RICHIESTA DI OFFERTA PER L’ACQUISTO DI SERVIZIO DI REALIZZAZIONE DELLA GUIDA IN COMUNICAZIONE AUMENTATIVA E ALTERNATIVA E EASY TO READ DEL CASTELLO DI ISSOGNE AI SENSI DELL’ART. 50, COMMA 1, LETT. B, DEL DLGS 36/2023, NELL’AMBITO DEL PROGETTO “IN3ViE: Viaggiare inclusivo, vivere emozioni tra Vallese, Valle d’Aosta e Piemonte” - Programma di cooperazione INTERREG VI A Italia Svizzera 2021/2027 ",
-         "cpv": "Servizi di progettazione grafica",
-         "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1144938",
-         "luogo_nuts": "Valle d'Aosta/Vallée d'Aoste",
-         "luogo_istat": "AOSTA",
-         "data_stipula_contratto": "2026-04-24T00:00:00Z",
-         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
+         "descrizione": "Contenuti e tecnologie per la Stanza Immersiva della mostra ''Caravaggio. Narciso, il mito di un capolavoro''",
+         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+         "documenti_di_gara_link": "https://aptbasilicata.acquistitelematici.it/tender-esiti/dettaglio/1207",
+         "luogo_nuts": "Potenza",
+         "luogo_istat": "POTENZA",
+         "data_stipula_contratto": "2026-10-22T22:00:00Z",
+         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
         }
        ]
       }
@@ -221,17 +257,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "6fd18bb0-9537-4bc4-8f26-2d654c8fb9b2",
-  "count": 20.0,
-  "paginationToken": "CMr1QxoJKTbP5mOiAQAAGgJgARoGEICAgPgHIg5aDGsaYoHBoWByjRsWKQ==",
+  "idAvviso": "da70a93e-44bb-4c83-b79d-cc0da1933ee6",
+  "count": 27.0,
+  "paginationToken": "CJmcQhoJKUTkWXOiAQAAGgJgARoGEICAgPgHIg5aDGsb1nSPWFa1LyksYg==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "a25820c0-4a45-487d-9649-ecfa681c2001",
+  "idAppalto": "4777417a-6c22-4c8b-a77c-d02cae26a33e",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-10T09:27:45.000+00:00",
-  "dataCreazione": "2026-12-10T08:27:45.439+00:00",
+  "dataPCP": "2026-12-11T11:54:44.000+00:00",
+  "dataCreazione": "2026-12-11T10:54:44.709+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

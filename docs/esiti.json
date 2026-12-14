@@ -1,14 +1,123 @@
 {
  "stato": {
-  "aggiornato": "2026-12-13T17:50",
-  "letti_oggi": 55,
-  "nuovi_oggi": 0,
-  "aperte_pertinenti": 18,
-  "esiti_pertinenti": 177,
+  "aggiornato": "2026-12-14T19:24",
+  "letti_oggi": 58,
+  "nuovi_oggi": 8,
+  "aperte_pertinenti": 19,
+  "esiti_pertinenti": 180,
   "scartati_oggi": 23,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:259c571a-1d66-4ab9-9e34-db5aaeb8bd57",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "PARTNERSHIP BIENNALE PER RITIRI SQUADRE NAZIONALI",
+   "descrizione": "PARTNERSHIP BIENNALE PER RITIRI SQUADRE NAZIONALI",
+   "ente": "TRENTINO SVILUPPO S.P.A.",
+   "cf_ente": "00123240228",
+   "luogo_istat": "CAVALESE",
+   "luogo_nuts": "Trento",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE40543559"
+   ],
+   "cpv": "Servizi pubblicitari e di marketing",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-14T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/259c571a-1d66-4ab9-9e34-db5aaeb8bd57",
+   "link_documenti": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=9d959132-9d09-4c3c-bc1a-9adb605a3a42",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 4,
+   "kw_trovate": [
+    "pubblicit",
+    "marketing"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-14"
+  },
+  {
+   "id": "anac:4d949819-8af5-46b3-b911-4aafc58284bb",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "SERVIZIO DI AUDIT TECNICO, ADEGUAMENTO, SVILUPPO EVOLUTIVO E COLLAUDO DEL SITO WEB TURISTICO DEL COMUNE DI SAN ZENO DI MONTAGNA",
+   "descrizione": "SERVIZIO DI AUDIT TECNICO, ADEGUAMENTO, SVILUPPO EVOLUTIVO E COLLAUDO DEL SITO WEB TURISTICO DEL COMUNE DI SAN ZENO DI MONTAGNA",
+   "ente": "COMUNE DI SAN ZENO DI MONTAGNA",
+   "cf_ente": "00414190231",
+   "luogo_istat": "SAN ZENO DI MONTAGNA",
+   "luogo_nuts": "Verona",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE3E0167AB"
+   ],
+   "cpv": "Servizi pubblicitari",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-14T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/4d949819-8af5-46b3-b911-4aafc58284bb",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/cffaf8d5f7d07d7e",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 5,
+   "kw_trovate": [
+    "pubblicit",
+    "sito web"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-14"
+  },
+  {
+   "id": "anac:2c1569bb-c9f3-4a20-86f5-af001647a36f",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI PROGETTAZIONE, ORGANIZZAZIONE E REALIZZAZIONE DI SPETTACOLO MUSICALE DAL VIVO",
+   "descrizione": "PROCEDURA APERTA PER L'AFFIDAMENTO DI SERVIZI DI PROGETTAZIONE, ORGANIZZAZIONE E REALIZZAZIONE DI SPETTACOLO MUSICALE DAL VIVO",
+   "ente": "COMUNE DI GENOVA",
+   "cf_ente": "00856930102",
+   "luogo_istat": "GENOVA",
+   "luogo_nuts": "Genova",
+   "importo": 888000.0,
+   "lotti": 1,
+   "cig": [
+    "BD51193032"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-14T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/2c1569bb-c9f3-4a20-86f5-af001647a36f",
+   "link_documenti": "https://appalti.comune.genova.it/PortaleAppalti/it/procedure/codice/G11558",
+   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:862551-2026:TEXT:IT:HTML",
+   "aggiudicatari": [
+    "Rst events srls"
+   ],
+   "valore_aggiudicato": 736343.45,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-14"
+  },
   {
    "id": "anac:1c879db8-f927-42d4-845b-7c0dd54d12ab",
    "fonte": "ANAC PVL",
