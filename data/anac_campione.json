@@ -2,7 +2,7 @@
  {
   "codiceScheda": "A2_29",
   "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-14T07:00:00.761+00:00",
+  "dataPubblicazione": "2026-12-15T07:00:00.736+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -10,7 +10,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Affidamento 2 incarichi di consulenza specialistica LOTTO 1: \"Architetto museografo ed exhibition designer\" LOTTO 2: \"Graphic designer e segnaletica museale/espositiva"
+      "descrizione": "AFFIDAMENTO DEL SERVIZIO DI REALIZZAZIONE GRAFICA E STAMPA DEL PERIODICO COMUNALE “CASALGRANDE IN COMUNE” RELATIVO ALL’ANNO 2026 (CON POSSIBILITA’ DI RINNOVO PER L’ANNO 2027)"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "04953071216",
-          "denominazione_amministrazione": "FONDAZIONE DONNAREGINA PER LE ARTI CONTEMPORANEE"
+          "codice_fiscale": "00284720356",
+          "denominazione_amministrazione": "COMUNE DI CASALGRANDE"
          }
         ]
        }
@@ -27,122 +27,10 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/aperta/rdo-evoluta/2fe1171c60782ce6",
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Sistema dinamico di acquisizione utilizzabile anche da committenti non elencati nel presente avviso o bando",
-        "tipo_procedura_aggiudicazione": "Aperta"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BD1BAD11DE",
-         "natura_principale": "Servizi",
-         "descrizione": "6601985 - lotto 1 Architetto museografo ed exhibition designer",
-         "cpv": "Servizi architettonici e servizi affini",
-         "valore_complessivo_stimato": 32000.0,
-         "luogo_nuts": "Napoli",
-         "luogo_istat": "NAPOLI",
-         "valore_offerta_vincente": 32000.0,
-         "accordo_quadro": "Nulla",
-         "sistema_dinamico_acquisizione": "Sistema dinamico di acquisizione utilizzabile anche da committenti non elencati nel presente avviso o bando",
-         "aggiudicatari": [
-          {
-           "importo": 32000.0,
-           "soggetti": [
-            {
-             "codice_fiscale": "DMNFBA58S21F839X",
-             "denominazione": "arch. Fabio Dumontet"
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
-        },
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BD1BAD22B1",
-         "natura_principale": "Servizi",
-         "descrizione": "6601985 - lotto 2 Graphic designer e segnaletica museale/espositiva",
-         "cpv": "Servizi di progettazione grafica",
-         "valore_complessivo_stimato": 26000.0,
-         "luogo_nuts": "Napoli",
-         "luogo_istat": "NAPOLI",
-         "valore_offerta_vincente": 0.0,
-         "accordo_quadro": "Nulla",
-         "sistema_dinamico_acquisizione": "Sistema dinamico di acquisizione utilizzabile anche da committenti non elencati nel presente avviso o bando",
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "5f5ebce5-97ae-4509-b455-ed77e75d482d",
-  "count": 27.0,
-  "paginationToken": "CKHRQhoJKXnkWXOiAQAAGgJgARoGEICAgPgHIg5aDGsa6GND+Zk6i5ZasQ==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "627eb0e8-fc4d-4c93-9da5-38931dc82548",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-10T18:58:59.000+00:00",
-  "dataCreazione": "2026-12-10T17:58:59.761+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "AD2_25",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-14T07:00:00.760+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "PARTNERSHIP BIENNALE PER RITIRI SQUADRE NAZIONALI"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "00123240228",
-          "denominazione_amministrazione": "TRENTINO SVILUPPO S.P.A."
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=9d959132-9d09-4c3c-bc1a-9adb605a3a42",
+        "documenti_di_gara_link": "https://www.comune.casalgrande.re.it/",
         "accordo_quadro": "Nulla",
         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
+        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
        }
       },
       {
@@ -150,23 +38,23 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE40543559",
+         "cig": "BA89EFA5BC",
          "natura_principale": "Servizi",
-         "descrizione": "PARTNERSHIP BIENNALE PER RITIRI SQUADRE NAZIONALI",
-         "cpv": "Servizi pubblicitari e di marketing",
-         "documenti_di_gara_link": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=9d959132-9d09-4c3c-bc1a-9adb605a3a42",
-         "luogo_nuts": "Trento",
-         "luogo_istat": "CAVALESE",
-         "valore_affidamento": 180000.0,
+         "descrizione": "AFFIDAMENTO DEL SERVIZIO DI REALIZZAZIONE GRAFICA E STAMPA DEL PERIODICO COMUNALE “CASALGRANDE IN COMUNE” RELATIVO ALL’ANNO 2026 (CON POSSIBILITA’ DI RINNOVO PER L’ANNO 2027)",
+         "cpv": "Servizi di stampa e di consegna",
+         "valore_complessivo_stimato": 5800.0,
+         "luogo_nuts": "Reggio nell'Emilia",
+         "luogo_istat": "CASALGRANDE",
+         "valore_offerta_vincente": 5800.0,
          "accordo_quadro": "Nulla",
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari_ad": [
+         "aggiudicatari": [
           {
-           "importo": 180000.0,
+           "importo": 5800.0,
            "soggetti": [
             {
-             "codice_fiscale": "05268880589",
-             "denominazione": "FEDERAZIONE ITALIANA PALLAVOLO"
+             "codice_fiscale": "01614100350",
+             "denominazione": "STAMPATRE S.R.L."
             }
            ]
           }
@@ -185,17 +73,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "259c571a-1d66-4ab9-9e34-db5aaeb8bd57",
-  "count": 27.0,
-  "paginationToken": "CNCoQhoJKXjkWXOiAQAAGgJgARoGEICAgPgHIg5aDGsb86Q8TtzSoBR2RQ==",
+  "idAvviso": "7585dd30-3659-4ed1-80b2-a042f8ea010f",
+  "count": 32.0,
+  "paginationToken": "CPmvRBoJKWBAgHiiAQAAGgJgARoGEICAgPgHIg5aDGsftoWhNkhhaF8a2g==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "71fa694e-61f8-4c8f-9285-ccc8eefc4c4e",
+  "idAppalto": "0411385e-ba0e-4d27-8d88-2c9ee7310127",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-11T13:59:16.000+00:00",
-  "dataCreazione": "2026-12-11T12:59:16.760+00:00",
+  "dataPCP": "2026-12-14T10:27:33.000+00:00",
+  "dataCreazione": "2026-12-14T09:27:33.737+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -207,7 +95,7 @@
  {
   "codiceScheda": "M2",
   "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-14T07:00:00.708+00:00",
+  "dataPubblicazione": "2026-12-15T07:00:00.687+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -215,7 +103,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Contenuti e tecnologie per la Stanza Immersiva della mostra ''Caravaggio. Narciso, il mito di un capolavoro''"
+      "descrizione": "Acquisizione di uno spazio espositivo di mq 100,00, compresi i servizi accessori per la partecipazione dell'Assessorato del Turismo della Regione Sardegna alla rassegna fieristica internazionale FESPO 2025 di Zurigo"
      },
      "sections": [
       {
@@ -223,8 +111,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "80005050762",
-          "denominazione_amministrazione": "AGENZIA DI PROMOZIONE TERRITORIALE DI BASILICATA"
+          "codice_fiscale": "03011440926",
+          "denominazione_amministrazione": "AZIENDA SPECIALE CENTRO SERVIZI PROMOZIONALI PER LE IMPRESE"
          }
         ]
        }
@@ -232,7 +120,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://aptbasilicata.acquistitelematici.it/tender-esiti/dettaglio/1207"
+        "documenti_di_gara_link": "https://csimprese.tuttogare.it/gare/dettaglio.php?codice=73"
        }
       },
       {
@@ -240,15 +128,14 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BC74763C3E",
+         "cig": "B54259C471",
          "natura_principale": "Servizi",
-         "descrizione": "Contenuti e tecnologie per la Stanza Immersiva della mostra ''Caravaggio. Narciso, il mito di un capolavoro''",
+         "descrizione": "Acquisizione di uno spazio espositivo di mq 100,00, compresi i servizi accessori per la partecipazione dell'Assessorato del Turismo della Regione Sardegna alla rassegna fieristica internazionale FESPO 2025 di Zurigo",
          "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "documenti_di_gara_link": "https://aptbasilicata.acquistitelematici.it/tender-esiti/dettaglio/1207",
-         "luogo_nuts": "Potenza",
-         "luogo_istat": "POTENZA",
-         "data_stipula_contratto": "2026-10-22T22:00:00Z",
-         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
+         "documenti_di_gara_link": "https://csimprese.tuttogare.it/gare/dettaglio.php?codice=73",
+         "luogo_nuts": "Extra-Regio NUTS 3",
+         "luogo_istat": "CAGLIARI",
+         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
         }
        ]
       }
@@ -257,17 +144,106 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "da70a93e-44bb-4c83-b79d-cc0da1933ee6",
-  "count": 27.0,
-  "paginationToken": "CJmcQhoJKUTkWXOiAQAAGgJgARoGEICAgPgHIg5aDGsb1nSPWFa1LyksYg==",
+  "idAvviso": "5784bbc0-1548-4812-9c69-1523590df6e9",
+  "count": 32.0,
+  "paginationToken": "CJGfRhoJKS9AgHiiAQAAGgJgARoGEICAgPgHIg5aDGsfq3+hNkhhaF8Zxg==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "4777417a-6c22-4c8b-a77c-d02cae26a33e",
+  "idAppalto": "5d4b39cc-007e-4228-bf7a-8d1988753ae7",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-11T11:54:44.000+00:00",
-  "dataCreazione": "2026-12-11T10:54:44.709+00:00",
+  "dataPCP": "2026-12-14T09:40:31.000+00:00",
+  "dataCreazione": "2026-12-14T08:40:31.687+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "AD2_28",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-15T07:00:00.636+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "Servizio di supporto a tutte le attività riguardanti i rapporti internazionali dell’Accademia e alla Commissione per i rapporti internazionali  2027"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "80146810587",
+          "denominazione_amministrazione": "ACCADEMIA NAZIONALE DEI LINCEI"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/14d1e55860a753f1",
+        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BE44FDE657",
+         "natura_principale": "Servizi",
+         "descrizione": "Servizio di supporto a tutte le attività riguardanti i rapporti internazionali dell’Accademia e alla Commissione per i rapporti internazionali  2027",
+         "cpv": "Servizi di marketing",
+         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/14d1e55860a753f1",
+         "luogo_nuts": "Roma",
+         "luogo_istat": "ROMA",
+         "valore_affidamento": 40300.0,
+         "aggiudicatari_ad": [
+          {
+           "importo": 40300.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "MLTGPP65T56F376Z",
+             "denominazione": "Giuseppina Moliterno"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "a4df7ab4-9f2a-4514-aefb-f48a94fd326a",
+  "count": 32.0,
+  "paginationToken": "CIquRBoJKfw/gHiiAQAAGgJgARoGEICAgPgHIg5aDGsfzfrbckVM6iPtyg==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "5396f0c5-09f0-4ce5-9ade-c8f52184f7f9",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-14T12:07:38.000+00:00",
+  "dataCreazione": "2026-12-14T11:07:38.641+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

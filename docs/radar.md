@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-14T19:24
-Letti oggi 58, nuovi 8, gare aperte pertinenti 19. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-15T23:13
+Letti oggi 66, nuovi 9, gare aperte pertinenti 19. Errori: 0
 
 ## Servizio di gestione del Nuovo Cinema Moderno di Manciano
 - ente: COMUNE DI MANCIANO | luogo ISTAT MANCIANO
