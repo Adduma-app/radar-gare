@@ -1,14 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-15T23:13
-Letti oggi 66, nuovi 9, gare aperte pertinenti 19. Errori: 0
-
-## Servizio di gestione del Nuovo Cinema Moderno di Manciano
-- ente: COMUNE DI MANCIANO | luogo ISTAT MANCIANO
-- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE19920494
-- importo: 23.000 € | lotti: 1
-- pubblicato: 03/12/2026 07:00 | scadenza: 15/12/2026 12:00 | primo avvistamento: 2026-12-04
-- esecuzione: trasferta breve | parole chiave: video, grafic
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/f69e15e6-2ba1-4d6a-88df-83b8a06080fd
-- documenti: https://comune.manciano.gr.it
+# Radar gare Adduma, aggiornato 2026-12-16T14:28
+Letti oggi 75, nuovi 9, gare aperte pertinenti 18. Errori: 0
 
 ## SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA
 - ente: TRENTINO SVILUPPO S.P.A. | luogo ISTAT TRENTO

@@ -1,14 +1,280 @@
 {
  "stato": {
-  "aggiornato": "2026-12-15T23:13",
-  "letti_oggi": 66,
+  "aggiornato": "2026-12-16T14:28",
+  "letti_oggi": 75,
   "nuovi_oggi": 9,
-  "aperte_pertinenti": 19,
-  "esiti_pertinenti": 187,
+  "aperte_pertinenti": 18,
+  "esiti_pertinenti": 194,
   "scartati_oggi": 25,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:a8ec4591-3c70-4415-a66b-2d4a4ce74395",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Procedura negoziata, ai sensi dell’art. 50 comma 1 lettera e) del D.Lgs 36/2023, per l’appalto del servizio di  realizzazione della piattaforma digitale “Lametino Digital Land”, un ecosistema integrato web e mobile per la valorizzazione turistica, culturale e identitaria dei 21 Comuni del Patto Territoriale Lametino.",
+   "descrizione": "Procedura negoziata, ai sensi dell’art. 50 comma 1 lettera e) del D.Lgs 36/2023, per l’appalto del servizio di  realizzazione della piattaforma digitale “Lametino Digital Land”, un ecosistema integrato web e mobile per la valorizzazione turistica, culturale e identitaria dei 21 Comuni del Patto Territoriale Lametino.",
+   "ente": "COMUNE DI LAMEZIA TERME",
+   "cf_ente": "00301390795",
+   "luogo_istat": "LAMEZIA TERME",
+   "luogo_nuts": "Catanzaro",
+   "importo": 180000.0,
+   "lotti": 1,
+   "cig": [
+    "BD0E68E7E6"
+   ],
+   "cpv": "Servizi pubblicitari e di marketing",
+   "procedura": "Negoziata con previa indizione di gara / competitiva con negoziazione",
+   "pubblicazione": "2026-12-16T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/a8ec4591-3c70-4415-a66b-2d4a4ce74395",
+   "link_documenti": "https://saq-lameziamultiservizi.tuttogare.it/gare/dettaglio.php?codice=76",
+   "link_ted": null,
+   "aggiudicatari": [
+    "Viatoribus di Stefano Raso & C. S.a.s."
+   ],
+   "valore_aggiudicato": 176400.0,
+   "kw_score": 6,
+   "kw_trovate": [
+    "pubblicit",
+    "marketing",
+    "valorizzazione turistica"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-16"
+  },
+  {
+   "id": "anac:9b0d9957-59e7-498c-9835-a5679b3623b1",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "affidamento in esclusiva a Italian Exhibition Group S.p.A., ai sensi dell'art. 76, comma 2, lett. b), n. 3), del D.Lgs. n. 36/2023, del servizio relativo alla messa a disposizione di un'area espositiva esterna nell'ambito della manifestazione Ecomondo 2026, destinata all'esposizione dell'installazione artistica Ferrari 312 T Niki Lauda di Fabio Comelli",
+   "descrizione": "affidamento in esclusiva a Italian Exhibition Group S.p.A., ai sensi dell'art. 76, comma 2, lett. b), n. 3), del D.Lgs. n. 36/2023, del servizio relativo alla messa a disposizione di un'area espositiva esterna nell'ambito della manifestazione Ecomondo 2026, destinata all'esposizione dell'installazione artistica Ferrari 312 T Niki Lauda di Fabio Comelli",
+   "ente": "AZIENDA MUNICIPALE AMBIENTE SPA ROMA",
+   "cf_ente": "05445891004",
+   "luogo_istat": "ROMA",
+   "luogo_nuts": "Roma",
+   "importo": 4876.0,
+   "lotti": 1,
+   "cig": [
+    "BE4DEC5397"
+   ],
+   "cpv": "Servizi pubblicitari e di marketing",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-16T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/9b0d9957-59e7-498c-9835-a5679b3623b1",
+   "link_documenti": "https://albofornitori.amaroma.it/PortaleAppalti/it/procedure/codice/26/000464",
+   "link_ted": null,
+   "aggiudicatari": [
+    "ITALIAN EXHIBITION GROUP SPA"
+   ],
+   "valore_aggiudicato": 4876.0,
+   "kw_score": 5,
+   "kw_trovate": [
+    "pubblicit",
+    "marketing",
+    "manifestazion"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-16"
+  },
+  {
+   "id": "anac:071559d9-0a21-47b6-b004-84913b50a881",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Avviso pubblico per la manifestazione di interesse alla procedura negoziata ai sensi dell’art. 50 comma 1 lett. e del D.Lgs 36 2023 per l'affidamento dell'organizzazione e della gestione dell'evento “SPORTIVA” per gli anni 2026 2027 2028.",
+   "descrizione": "Avviso pubblico per la manifestazione di interesse alla procedura negoziata ai sensi dell’art. 50 comma 1 lett. e del D.Lgs 36 2023 per l'affidamento dell'organizzazione e della gestione dell'evento “SPORTIVA” per gli anni 2026 2027 2028.",
+   "ente": "COMUNE DI MONSUMMANO TERME",
+   "cf_ente": "81004760476",
+   "luogo_istat": "MONSUMMANO TERME",
+   "luogo_nuts": "Pistoia",
+   "importo": 66000.0,
+   "lotti": 1,
+   "cig": [
+    "BAB57CDF55"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-16T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/071559d9-0a21-47b6-b004-84913b50a881",
+   "link_documenti": "https://amministrazionetrasparente.comune.monsummano-terme.pt.it/amministrazionetrasparente.php",
+   "link_ted": null,
+   "aggiudicatari": [
+    "ASSOCIAZIONE CULTURALE SENZA TEMPO"
+   ],
+   "valore_aggiudicato": 65500.0,
+   "kw_score": 5,
+   "kw_trovate": [
+    "evento",
+    "eventi",
+    "manifestazion"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-16"
+  },
+  {
+   "id": "anac:6592fb83-6572-4020-9eff-ca11dcfdfaa7",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Concerto Pop in Piazza Tasso 22 dicembre 2026",
+   "descrizione": "Concerto Pop in Piazza Tasso 22 dicembre 2026",
+   "ente": "COMUNE DI SORRENTO",
+   "cf_ente": "82001030632",
+   "luogo_istat": "SORRENTO",
+   "luogo_nuts": "Napoli",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE4DDBA740"
+   ],
+   "cpv": "Servizi di organizzazione di eventi culturali",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-16T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/6592fb83-6572-4020-9eff-ca11dcfdfaa7",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/f084d792e7af0235",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-16"
+  },
+  {
+   "id": "anac:e1c5f641-b13b-4d43-95e5-b2b0c06d96d1",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "CONCERTO DI RICCARDO COCCIANTE IN DATA 02 GENNAIO 2027 PRESSO AREA DI RISULTA EX STAZIONE",
+   "descrizione": "CONCERTO DI RICCARDO COCCIANTE IN DATA 02 GENNAIO 2027 PRESSO AREA DI RISULTA EX STAZIONE",
+   "ente": "COMUNE DI PESCARA",
+   "cf_ente": "00124600685",
+   "luogo_istat": "PESCARA",
+   "luogo_nuts": "Pescara",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE506DB80E"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-16T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/e1c5f641-b13b-4d43-95e5-b2b0c06d96d1",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/13185acbd2499920",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-16"
+  },
+  {
+   "id": "anac:b549de8f-5e61-43c8-b1f2-f2995af34522",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Procedura negoziata senza previa pubblicazione di un bando, ai sensi dell'art. 76, comma 2, lett. b), n. 1, del D.Lgs. 36/2023, per l'affidamento del servizio di organizzazione, produzione, allestimento, gestione tecnico-organizzativa, sicurezza, comunicazione e promozione del Concerto di Capodanno 2026, con esibizione dell'artista Alfa",
+   "descrizione": "Procedura negoziata senza previa pubblicazione di un bando, ai sensi dell'art. 76, comma 2, lett. b), n. 1, del D.Lgs. 36/2023, per l'affidamento del servizio di organizzazione, produzione, allestimento, gestione tecnico-organizzativa, sicurezza, comunicazione e promozione del Concerto di Capodanno 2026, con esibizione dell'artista Alfa",
+   "ente": "COMUNE DI SANT ANTIOCO",
+   "cf_ente": "81002570927",
+   "luogo_istat": "SANT'ANTIOCO",
+   "luogo_nuts": "Sud Sardegna",
+   "importo": 198032.79,
+   "lotti": 1,
+   "cig": [
+    "BDC6263E95"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-16T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/b549de8f-5e61-43c8-b1f2-f2995af34522",
+   "link_documenti": "https://sardegnacat.regione.sardegna.it/Application/CustomDoc/DettaglioProcedura.asp?ID=1059393",
+   "link_ted": null,
+   "aggiudicatari": [
+    "Associazione culturale Capricorn Concerti"
+   ],
+   "valore_aggiudicato": 198032.79,
+   "kw_score": 8,
+   "kw_trovate": [
+    "comunicazione",
+    "promozion",
+    "eventi",
+    "allestiment"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-16"
+  },
+  {
+   "id": "anac:d86634c0-0627-4fb7-b238-8a455f4de774",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "AVVISO PUBBLICO PER LA MANIFESTAZIONE DI INTERESSE ALLA PROCEDURA NEGOZIATA PER L'AFFIDAMENTO DELL'ORGANIZZAZIONE E DELLA GESTIONE DELL'EVENTO “NOTTE SOTTO LE STELLE” PER GLI ANNI 2026 2027 2028",
+   "descrizione": "AVVISO PUBBLICO PER LA MANIFESTAZIONE DI INTERESSE ALLA PROCEDURA NEGOZIATA PER L'AFFIDAMENTO DELL'ORGANIZZAZIONE E DELLA GESTIONE DELL'EVENTO “NOTTE SOTTO LE STELLE” PER GLI ANNI 2026 2027 2028",
+   "ente": "COMUNE DI MONSUMMANO TERME",
+   "cf_ente": "81004760476",
+   "luogo_istat": "MONSUMMANO TERME",
+   "luogo_nuts": "Pistoia",
+   "importo": 90000.0,
+   "lotti": 1,
+   "cig": [
+    "BB64BD00EE"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-16T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/d86634c0-0627-4fb7-b238-8a455f4de774",
+   "link_documenti": "https://amministrazionetrasparente.comune.monsummano-terme.pt.it/amministrazionetrasparente_tabella.php?id=1133&anno=",
+   "link_ted": null,
+   "aggiudicatari": [
+    "ASSOCIAZIONE CULTURALE SENZA TEMPO"
+   ],
+   "valore_aggiudicato": 87000.0,
+   "kw_score": 5,
+   "kw_trovate": [
+    "evento",
+    "eventi",
+    "manifestazion"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-16"
+  },
   {
    "id": "anac:7585dd30-3659-4ed1-80b2-a042f8ea010f",
    "fonte": "ANAC PVL",

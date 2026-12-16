@@ -2,7 +2,104 @@
  {
   "codiceScheda": "A2_29",
   "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-15T07:00:00.736+00:00",
+  "dataPubblicazione": "2026-12-16T07:00:00.317+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "Procedura negoziata, ai sensi dell’art. 50 comma 1 lettera e) del D.Lgs 36/2023, per l’appalto del servizio di  realizzazione della piattaforma digitale “Lametino Digital Land”, un ecosistema integrato web e mobile per la valorizzazione turistica, culturale e identitaria dei 21 Comuni del Patto Territoriale Lametino."
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "00301390795",
+          "denominazione_amministrazione": "COMUNE DI LAMEZIA TERME"
+         },
+         {
+          "codice_fiscale": "02126380795",
+          "denominazione_amministrazione": "LAMEZIA MULTISERVIZI - S.P.A."
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://saq-lameziamultiservizi.tuttogare.it/gare/dettaglio.php?codice=76",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Negoziata con previa indizione di gara / competitiva con negoziazione"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BD0E68E7E6",
+         "natura_principale": "Servizi",
+         "descrizione": "Procedura negoziata, ai sensi dell’art. 50 comma 1 lettera e) del D.Lgs 36/2023, per l’appalto del servizio di  realizzazione della piattaforma digitale “Lametino Digital Land”, un ecosistema integrato web e mobile per la valorizzazione turistica, culturale e identitaria dei 21 Comuni del Patto Territoriale Lametino.",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "valore_complessivo_stimato": 180000.0,
+         "luogo_nuts": "Catanzaro",
+         "luogo_istat": "LAMEZIA TERME",
+         "valore_offerta_vincente": 176400.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
+          {
+           "importo": 176400.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "01789830492",
+             "denominazione": "Viatoribus di Stefano Raso & C. S.a.s."
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "a8ec4591-3c70-4415-a66b-2d4a4ce74395",
+  "count": 35.0,
+  "paginationToken": "CIDmRhoJKb2apn2iAQAAGgJgARoGEICAgPgHIg5aDGshISNfFQQnEV+iYw==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "2f2100b3-8766-4eec-a16d-1b144b4df273",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-15T12:14:43.000+00:00",
+  "dataCreazione": "2026-12-15T11:14:43.318+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-16T07:00:00.167+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -27,7 +124,80 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.comune.casalgrande.re.it/",
+        "documenti_di_gara_link": "https://www.comune.casalgrande.re.it/"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "lotto",
+         "cig": "BA89EFA5BC",
+         "natura_principale": "Servizi",
+         "descrizione": "AFFIDAMENTO DEL SERVIZIO DI REALIZZAZIONE GRAFICA E STAMPA DEL PERIODICO COMUNALE “CASALGRANDE IN COMUNE” RELATIVO ALL’ANNO 2026 (CON POSSIBILITA’ DI RINNOVO PER L’ANNO 2027)",
+         "cpv": "Servizi di stampa e di consegna",
+         "documenti_di_gara_link": "https://www.comune.casalgrande.re.it/",
+         "luogo_nuts": "Reggio nell'Emilia",
+         "luogo_istat": "CASALGRANDE",
+         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni.",
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione"
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "ec8516ae-dd7c-47ba-82ad-deb6081783c8",
+  "count": 35.0,
+  "paginationToken": "CPaYRhoJKSeapn2iAQAAGgJgARoGEICAgPgHIg5aDGsg+q03jKlylLyGlw==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "0411385e-ba0e-4d27-8d88-2c9ee7310127",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-15T09:30:37.000+00:00",
+  "dataCreazione": "2026-12-15T08:30:37.167+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "A7_1_2",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-16T07:00:00.063+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "affidamento in esclusiva a Italian Exhibition Group S.p.A., ai sensi dell'art. 76, comma 2, lett. b), n. 3), del D.Lgs. n. 36/2023, del servizio relativo alla messa a disposizione di un'area espositiva esterna nell'ambito della manifestazione Ecomondo 2026, destinata all'esposizione dell'installazione artistica Ferrari 312 T Niki Lauda di Fabio Comelli"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "05445891004",
+          "denominazione_amministrazione": "AZIENDA MUNICIPALE AMBIENTE SPA ROMA"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://albofornitori.amaroma.it/PortaleAppalti/it/procedure/codice/26/000464",
         "accordo_quadro": "Nulla",
         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
         "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
@@ -38,23 +208,23 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BA89EFA5BC",
+         "cig": "BE4DEC5397",
          "natura_principale": "Servizi",
-         "descrizione": "AFFIDAMENTO DEL SERVIZIO DI REALIZZAZIONE GRAFICA E STAMPA DEL PERIODICO COMUNALE “CASALGRANDE IN COMUNE” RELATIVO ALL’ANNO 2026 (CON POSSIBILITA’ DI RINNOVO PER L’ANNO 2027)",
-         "cpv": "Servizi di stampa e di consegna",
-         "valore_complessivo_stimato": 5800.0,
-         "luogo_nuts": "Reggio nell'Emilia",
-         "luogo_istat": "CASALGRANDE",
-         "valore_offerta_vincente": 5800.0,
+         "descrizione": "affidamento in esclusiva a Italian Exhibition Group S.p.A., ai sensi dell'art. 76, comma 2, lett. b), n. 3), del D.Lgs. n. 36/2023, del servizio relativo alla messa a disposizione di un'area espositiva esterna nell'ambito della manifestazione Ecomondo 2026, destinata all'esposizione dell'installazione artistica Ferrari 312 T Niki Lauda di Fabio Comelli",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "valore_complessivo_stimato": 4876.0,
+         "luogo_nuts": "Roma",
+         "luogo_istat": "ROMA",
+         "valore_offerta_vincente": 4876.0,
          "accordo_quadro": "Nulla",
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
          "aggiudicatari": [
           {
-           "importo": 5800.0,
+           "importo": 4876.0,
            "soggetti": [
             {
-             "codice_fiscale": "01614100350",
-             "denominazione": "STAMPATRE S.R.L."
+             "codice_fiscale": "00139440408",
+             "denominazione": "ITALIAN EXHIBITION GROUP SPA"
             }
            ]
           }
@@ -73,177 +243,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "7585dd30-3659-4ed1-80b2-a042f8ea010f",
-  "count": 32.0,
-  "paginationToken": "CPmvRBoJKWBAgHiiAQAAGgJgARoGEICAgPgHIg5aDGsftoWhNkhhaF8a2g==",
+  "idAvviso": "9b0d9957-59e7-498c-9835-a5679b3623b1",
+  "count": 35.0,
+  "paginationToken": "CNH8RhoJKb+Zpn2iAQAAGgJgARoGEICAgPgHIg5aDGshMvw3jKlylLyUxQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "0411385e-ba0e-4d27-8d88-2c9ee7310127",
+  "idAppalto": "de854911-6403-4df5-b8fb-c0c0af47a9ab",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-14T10:27:33.000+00:00",
-  "dataCreazione": "2026-12-14T09:27:33.737+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-15T07:00:00.687+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "Acquisizione di uno spazio espositivo di mq 100,00, compresi i servizi accessori per la partecipazione dell'Assessorato del Turismo della Regione Sardegna alla rassegna fieristica internazionale FESPO 2025 di Zurigo"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "03011440926",
-          "denominazione_amministrazione": "AZIENDA SPECIALE CENTRO SERVIZI PROMOZIONALI PER LE IMPRESE"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://csimprese.tuttogare.it/gare/dettaglio.php?codice=73"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "B54259C471",
-         "natura_principale": "Servizi",
-         "descrizione": "Acquisizione di uno spazio espositivo di mq 100,00, compresi i servizi accessori per la partecipazione dell'Assessorato del Turismo della Regione Sardegna alla rassegna fieristica internazionale FESPO 2025 di Zurigo",
-         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "documenti_di_gara_link": "https://csimprese.tuttogare.it/gare/dettaglio.php?codice=73",
-         "luogo_nuts": "Extra-Regio NUTS 3",
-         "luogo_istat": "CAGLIARI",
-         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "5784bbc0-1548-4812-9c69-1523590df6e9",
-  "count": 32.0,
-  "paginationToken": "CJGfRhoJKS9AgHiiAQAAGgJgARoGEICAgPgHIg5aDGsfq3+hNkhhaF8Zxg==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "5d4b39cc-007e-4228-bf7a-8d1988753ae7",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-14T09:40:31.000+00:00",
-  "dataCreazione": "2026-12-14T08:40:31.687+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "AD2_28",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-15T07:00:00.636+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "Servizio di supporto a tutte le attività riguardanti i rapporti internazionali dell’Accademia e alla Commissione per i rapporti internazionali  2027"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "80146810587",
-          "denominazione_amministrazione": "ACCADEMIA NAZIONALE DEI LINCEI"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/14d1e55860a753f1",
-        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BE44FDE657",
-         "natura_principale": "Servizi",
-         "descrizione": "Servizio di supporto a tutte le attività riguardanti i rapporti internazionali dell’Accademia e alla Commissione per i rapporti internazionali  2027",
-         "cpv": "Servizi di marketing",
-         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/14d1e55860a753f1",
-         "luogo_nuts": "Roma",
-         "luogo_istat": "ROMA",
-         "valore_affidamento": 40300.0,
-         "aggiudicatari_ad": [
-          {
-           "importo": 40300.0,
-           "soggetti": [
-            {
-             "codice_fiscale": "MLTGPP65T56F376Z",
-             "denominazione": "Giuseppina Moliterno"
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "a4df7ab4-9f2a-4514-aefb-f48a94fd326a",
-  "count": 32.0,
-  "paginationToken": "CIquRBoJKfw/gHiiAQAAGgJgARoGEICAgPgHIg5aDGsfzfrbckVM6iPtyg==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "5396f0c5-09f0-4ce5-9ade-c8f52184f7f9",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-14T12:07:38.000+00:00",
-  "dataCreazione": "2026-12-14T11:07:38.641+00:00",
+  "dataPCP": "2026-12-15T13:30:51.000+00:00",
+  "dataCreazione": "2026-12-15T12:30:52.063+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

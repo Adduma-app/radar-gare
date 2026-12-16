@@ -1,50 +1,14 @@
 {
  "stato": {
-  "aggiornato": "2026-12-15T23:13",
-  "letti_oggi": 66,
+  "aggiornato": "2026-12-16T14:28",
+  "letti_oggi": 75,
   "nuovi_oggi": 9,
-  "aperte_pertinenti": 19,
-  "esiti_pertinenti": 187,
+  "aperte_pertinenti": 18,
+  "esiti_pertinenti": 194,
   "scartati_oggi": 25,
   "errori": []
  },
  "gare": [
-  {
-   "id": "anac:f69e15e6-2ba1-4d6a-88df-83b8a06080fd",
-   "fonte": "ANAC PVL",
-   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-   "titolo": "Servizio di gestione del Nuovo Cinema Moderno di Manciano",
-   "descrizione": "Servizio di gestione del Nuovo Cinema Moderno di Manciano",
-   "ente": "COMUNE DI MANCIANO",
-   "cf_ente": "00112580535",
-   "luogo_istat": "MANCIANO",
-   "luogo_nuts": "Firenze",
-   "importo": 23000.0,
-   "lotti": 1,
-   "cig": [
-    "BE19920494"
-   ],
-   "cpv": "Servizi cinematografici e videoservizi",
-   "procedura": null,
-   "pubblicazione": "2026-12-03T07:00",
-   "scadenza": "2026-12-15T12:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/f69e15e6-2ba1-4d6a-88df-83b8a06080fd",
-   "link_documenti": "https://comune.manciano.gr.it",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 6,
-   "kw_trovate": [
-    "video",
-    "grafic"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "trasferta breve",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-12-04"
-  },
   {
    "id": "anac:b5b70a71-d90e-4c11-9511-71edc31cb2fc",
    "fonte": "ANAC PVL",
