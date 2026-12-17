@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-16T14:28
-Letti oggi 75, nuovi 9, gare aperte pertinenti 18. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-17T09:56
+Letti oggi 81, nuovi 3, gare aperte pertinenti 18. Errori: 0
 
 ## SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA
 - ente: TRENTINO SVILUPPO S.P.A. | luogo ISTAT TRENTO

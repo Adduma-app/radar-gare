@@ -1,5 +1,450 @@
 [
  {
+  "codiceScheda": "A7_1_2",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-17T07:00:00.414+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "PN24002 PROCEDURA NEGOZIATA PER L'AFFIDAMENTO IN CONCESSIONE DEGLI \"GRUPPI OMOGENEI DI MEZZI PUBBLICITARI\" AI SENSI DELL'ART. 9 DEL REGOLAMENTO SULLA PUBBLICITA', SUDDIVISO IN DODICI LOTTI TERRITORIALI, IN ESECUZIONE DELLA DELIBERAZIONE DI GIUNTA COMUNALE N. 439 DEL 22.06.2022, DELLA D.D. N. 14803/2022, DELLA D.D. N. 534/2023, DELLE D.D. R.G. 08887 del 06/06/2024 E RETTIFICA D.D. R.G. 8940/2024 DEL 11/06/2024"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "80015010723",
+          "denominazione_amministrazione": "COMUNE DI BARI"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/PN24002",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D4B591",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N.1",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1626750.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 1727608.5,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
+          {
+           "importo": 1727608.5,
+           "soggetti": [
+            {
+             "codice_fiscale": "06771630727",
+             "denominazione": "C.S.A. S.R.L."
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D4C664",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N. 3",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1431000.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D4D737",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N. 4",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1593000.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D4E80A",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N. 6",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1444500.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D4F8DD",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N. 8",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1451250.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D509B0",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N. 9",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1532250.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D51A83",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N. 10",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1647000.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 1811700.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
+          {
+           "importo": 1811700.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "07599240723",
+             "denominazione": "ERGO ITALIA S.R.L."
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D52B56",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N.12",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1485000.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D53C29",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N.13",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1458000.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D54CFC",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N.15",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1768500.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D55DCF",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N.19",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1410750.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 0.0,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B258D56EA2",
+         "natura_principale": "Servizi",
+         "descrizione": "LOTTO N. 20",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 1390500.0,
+         "luogo_nuts": "Bari",
+         "luogo_istat": "BARI",
+         "valore_offerta_vincente": 1439167.5,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
+          {
+           "importo": 1439167.5,
+           "soggetti": [
+            {
+             "codice_fiscale": "06771630727",
+             "denominazione": "C.S.A. S.R.L."
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "45d2029d-6d1b-417f-be4a-593d4e7fdbbb",
+  "count": 37.0,
+  "paginationToken": "CMOXRxoJKR73zIKiAQAAGgJgARoGEICAgPgHIg5aDGsiZ5y0JpJ1krcZrg==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "894712af-6dc3-4ab9-b1a9-e86b3ee1d284",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-16T11:27:40.000+00:00",
+  "dataCreazione": "2026-12-16T10:27:40.415+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "A1_29",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-17T07:00:00.331+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:874147-2026:TEXT:IT:HTML",
+      "titolo": "Gara, a procedura aperta, ai sensi dell'art. 59 del d.lgs. 36/2023",
+      "descrizione": "GARA, A PROCEDURA APERTA, PER L’AFFIDAMENTO, PER UN PERIODO MASSIMO DI 48 MESI (12 MESI + 36 MESI) DECORRENTI DALLA STIPULA DEL CONTRATTO, DI DUE ACCORDI QUADRO, SENZA GARANZIA DI ORDINE MINIMO, AI SENSI DELL’ART. 59 DEL D.LGS. N. 36 DEL 2023 AVENTI AD OGGETTO IL SERVIZIO DI ORGANIZZAZIONE EVENTI (LOTTO 1) E COMUNICAZIONE ISTITUZIONALE ARTICOLATA (LOTTO 2)"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "11345641002",
+          "denominazione_amministrazione": "DIFESA SERVIZI SPA"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://www.difesaservizi.it/gare",
+        "accordo_quadro": "Accordo quadro, senza riapertura della gara",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Aperta"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B5F0DF66B8",
+         "natura_principale": "Servizi",
+         "descrizione": "SERVIZIO DI ORGANIZZAZIONE EVENTI (LOTTO 1)",
+         "cpv": "Servizi di organizzazione di eventi",
+         "valore_complessivo_stimato": 7200000.0,
+         "luogo_istat": "ROMA",
+         "valore_offerta_vincente": 6000000.0,
+         "accordo_quadro": "Accordo quadro, senza riapertura della gara",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
+          {
+           "importo": 6000000.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "11929530159",
+             "denominazione": "AB COMUNICAZIONI SRL"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        },
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B5F0DF778B",
+         "natura_principale": "Servizi",
+         "descrizione": "COMUNICAZIONE ISTITUZIONALE ARTICOLATA (LOTTO 2)",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "valore_complessivo_stimato": 1440000.0,
+         "luogo_istat": "ROMA",
+         "valore_offerta_vincente": 1200000.0,
+         "accordo_quadro": "Accordo quadro, senza riapertura della gara",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
+          {
+           "importo": 1200000.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "11929530159",
+             "denominazione": "AB COMUNICAZIONI SRL"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "2d9b045f-5543-42b5-ab08-e64e758899db",
+  "count": 37.0,
+  "paginationToken": "CISdRxoJKcv2zIKiAQAAGgJgARoGEICAgPgHIg5aDGsiAlRqS0Ney4BL7g==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "cdf968a8-1e66-4af8-bd9d-c97b4169638e",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-15T23:00:00.000+00:00",
+  "dataCreazione": "2026-12-16T03:15:32.332+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": "29",
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
   "codiceScheda": "A2_29",
   "tipologia": "RISULTATI",
   "dataPubblicazione": "2026-12-16T07:00:00.317+00:00",
@@ -78,8 +523,8 @@
    }
   ],
   "idAvviso": "a8ec4591-3c70-4415-a66b-2d4a4ce74395",
-  "count": 35.0,
-  "paginationToken": "CIDmRhoJKb2apn2iAQAAGgJgARoGEICAgPgHIg5aDGshISNfFQQnEV+iYw==",
+  "count": 37.0,
+  "paginationToken": "CMH0RhoJKb2apn2iAQAAGgJgARoGEICAgPgHIg5aDGshISNfFQQnEV+iYw==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
@@ -88,172 +533,6 @@
   "tipoNuovoAvviso": null,
   "dataPCP": "2026-12-15T12:14:43.000+00:00",
   "dataCreazione": "2026-12-15T11:14:43.318+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-16T07:00:00.167+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "AFFIDAMENTO DEL SERVIZIO DI REALIZZAZIONE GRAFICA E STAMPA DEL PERIODICO COMUNALE “CASALGRANDE IN COMUNE” RELATIVO ALL’ANNO 2026 (CON POSSIBILITA’ DI RINNOVO PER L’ANNO 2027)"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "00284720356",
-          "denominazione_amministrazione": "COMUNE DI CASALGRANDE"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://www.comune.casalgrande.re.it/"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "lotto",
-         "cig": "BA89EFA5BC",
-         "natura_principale": "Servizi",
-         "descrizione": "AFFIDAMENTO DEL SERVIZIO DI REALIZZAZIONE GRAFICA E STAMPA DEL PERIODICO COMUNALE “CASALGRANDE IN COMUNE” RELATIVO ALL’ANNO 2026 (CON POSSIBILITA’ DI RINNOVO PER L’ANNO 2027)",
-         "cpv": "Servizi di stampa e di consegna",
-         "documenti_di_gara_link": "https://www.comune.casalgrande.re.it/",
-         "luogo_nuts": "Reggio nell'Emilia",
-         "luogo_istat": "CASALGRANDE",
-         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni.",
-         "accordo_quadro": "Nulla",
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione"
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "ec8516ae-dd7c-47ba-82ad-deb6081783c8",
-  "count": 35.0,
-  "paginationToken": "CPaYRhoJKSeapn2iAQAAGgJgARoGEICAgPgHIg5aDGsg+q03jKlylLyGlw==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "0411385e-ba0e-4d27-8d88-2c9ee7310127",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-15T09:30:37.000+00:00",
-  "dataCreazione": "2026-12-15T08:30:37.167+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "A7_1_2",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-16T07:00:00.063+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "affidamento in esclusiva a Italian Exhibition Group S.p.A., ai sensi dell'art. 76, comma 2, lett. b), n. 3), del D.Lgs. n. 36/2023, del servizio relativo alla messa a disposizione di un'area espositiva esterna nell'ambito della manifestazione Ecomondo 2026, destinata all'esposizione dell'installazione artistica Ferrari 312 T Niki Lauda di Fabio Comelli"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "05445891004",
-          "denominazione_amministrazione": "AZIENDA MUNICIPALE AMBIENTE SPA ROMA"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://albofornitori.amaroma.it/PortaleAppalti/it/procedure/codice/26/000464",
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BE4DEC5397",
-         "natura_principale": "Servizi",
-         "descrizione": "affidamento in esclusiva a Italian Exhibition Group S.p.A., ai sensi dell'art. 76, comma 2, lett. b), n. 3), del D.Lgs. n. 36/2023, del servizio relativo alla messa a disposizione di un'area espositiva esterna nell'ambito della manifestazione Ecomondo 2026, destinata all'esposizione dell'installazione artistica Ferrari 312 T Niki Lauda di Fabio Comelli",
-         "cpv": "Servizi pubblicitari e di marketing",
-         "valore_complessivo_stimato": 4876.0,
-         "luogo_nuts": "Roma",
-         "luogo_istat": "ROMA",
-         "valore_offerta_vincente": 4876.0,
-         "accordo_quadro": "Nulla",
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari": [
-          {
-           "importo": 4876.0,
-           "soggetti": [
-            {
-             "codice_fiscale": "00139440408",
-             "denominazione": "ITALIAN EXHIBITION GROUP SPA"
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "9b0d9957-59e7-498c-9835-a5679b3623b1",
-  "count": 35.0,
-  "paginationToken": "CNH8RhoJKb+Zpn2iAQAAGgJgARoGEICAgPgHIg5aDGshMvw3jKlylLyUxQ==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "de854911-6403-4df5-b8fb-c0c0af47a9ab",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-15T13:30:51.000+00:00",
-  "dataCreazione": "2026-12-15T12:30:52.063+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

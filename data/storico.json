@@ -13130,5 +13130,120 @@
   "pertinente": true,
   "motivo_scarto": null,
   "primo_avvistamento": "2026-12-16"
+ },
+ "anac:2d9b045f-5543-42b5-ab08-e64e758899db": {
+  "id": "anac:2d9b045f-5543-42b5-ab08-e64e758899db",
+  "fonte": "ANAC PVL",
+  "tipologia": "RISULTATI",
+  "titolo": "Gara, a procedura aperta, ai sensi dell'art. 59 del d.lgs. 36/2023",
+  "descrizione": "GARA, A PROCEDURA APERTA, PER L’AFFIDAMENTO, PER UN PERIODO MASSIMO DI 48 MESI (12 MESI + 36 MESI) DECORRENTI DALLA STIPULA DEL CONTRATTO, DI DUE ACCORDI QUADRO, SENZA GARANZIA DI ORDINE MINIMO, AI SENSI DELL’ART. 59 DEL D.LGS. N. 36 DEL 2023 AVENTI AD OGGETTO IL SERVIZIO DI ORGANIZZAZIONE EVENTI (LOTTO 1) E COMUNICAZIONE ISTITUZIONALE ARTICOLATA (LOTTO 2)",
+  "ente": "DIFESA SERVIZI SPA",
+  "cf_ente": "11345641002",
+  "luogo_istat": "ROMA",
+  "luogo_nuts": null,
+  "importo": 8640000.0,
+  "lotti": 2,
+  "cig": [
+   "B5F0DF66B8",
+   "B5F0DF778B"
+  ],
+  "cpv": "Servizi di organizzazione di eventi",
+  "procedura": "Aperta",
+  "pubblicazione": "2026-12-17T07:00",
+  "scadenza": null,
+  "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/2d9b045f-5543-42b5-ab08-e64e758899db",
+  "link_documenti": "https://www.difesaservizi.it/gare",
+  "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:874147-2026:TEXT:IT:HTML",
+  "aggiudicatari": [
+   "AB COMUNICAZIONI SRL",
+   "AB COMUNICAZIONI SRL"
+  ],
+  "valore_aggiudicato": 7200000.0,
+  "kw_score": 4,
+  "kw_trovate": [
+   "comunicazione",
+   "eventi"
+  ],
+  "kw_escluse": [],
+  "esecuzione": "evento in loco",
+  "fuori_taglia": true,
+  "pertinente": true,
+  "motivo_scarto": null,
+  "primo_avvistamento": "2026-12-17"
+ },
+ "anac:63b98700-08f2-4715-8711-edeb0489f3f1": {
+  "id": "anac:63b98700-08f2-4715-8711-edeb0489f3f1",
+  "fonte": "ANAC PVL",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "titolo": "SERVIZIO DI ORGANIZZAZIONE DI MANIFESTAZIONE E DI EVENTI PER GLI ANNI 2024- 2026, EVENTUALMENTE RINNOVABILE PER ULTERIORI TRE ANNI",
+  "descrizione": "SERVIZIO DI ORGANIZZAZIONE DI MANIFESTAZIONE E DI EVENTI PER GLI ANNI 2024- 2026, EVENTUALMENTE RINNOVABILE PER ULTERIORI TRE ANNI",
+  "ente": "COMUNE DI RHEMES SAINT GEORGES",
+  "cf_ente": "00138030077",
+  "luogo_istat": "RHÊMES-SAINT-GEORGES",
+  "luogo_nuts": null,
+  "importo": null,
+  "lotti": 1,
+  "cig": [
+   "B21FD16EA1"
+  ],
+  "cpv": "Servizi di organizzazione di eventi",
+  "procedura": null,
+  "pubblicazione": "2026-12-17T07:00",
+  "scadenza": null,
+  "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/63b98700-08f2-4715-8711-edeb0489f3f1",
+  "link_documenti": "https://trasparenza.partout.it/enti/rhemes-saint-georges",
+  "link_ted": null,
+  "aggiudicatari": [],
+  "valore_aggiudicato": null,
+  "kw_score": 3,
+  "kw_trovate": [
+   "eventi",
+   "manifestazion"
+  ],
+  "kw_escluse": [],
+  "esecuzione": "evento in loco",
+  "fuori_taglia": false,
+  "pertinente": true,
+  "motivo_scarto": null,
+  "primo_avvistamento": "2026-12-17"
+ },
+ "anac:f173ea47-3de4-4992-8c1f-844bcbff06a9": {
+  "id": "anac:f173ea47-3de4-4992-8c1f-844bcbff06a9",
+  "fonte": "ANAC PVL",
+  "tipologia": "RISULTATI",
+  "titolo": "PROGETTO ARCHAEODIGIT ID ITHR0200056 CUP I89I24000090007. AFFIDAMENTO DEL SERVIZIO DI PROGETTAZIONE, REALIZZAZIONE E ALLESTIMENTO SPAZI MULTIMEDIALI ALL’INTERNO DELL’AREA ARCHEOLOGICA DI HELVIA RICINA",
+  "descrizione": "PROGETTO ARCHAEODIGIT ID ITHR0200056 CUP I89I24000090007. AFFIDAMENTO DEL SERVIZIO DI PROGETTAZIONE, REALIZZAZIONE E ALLESTIMENTO SPAZI MULTIMEDIALI ALL’INTERNO DELL’AREA ARCHEOLOGICA DI HELVIA RICINA",
+  "ente": "COMUNE DI MACERATA",
+  "cf_ente": "80001650433",
+  "luogo_istat": "MACERATA",
+  "luogo_nuts": "Macerata",
+  "importo": 115000.0,
+  "lotti": 1,
+  "cig": [
+   "B8FD62BEE4"
+  ],
+  "cpv": "Servizi di produzione di film e video",
+  "procedura": "Negoziata senza previa indizione di gara",
+  "pubblicazione": "2026-12-17T07:00",
+  "scadenza": null,
+  "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/f173ea47-3de4-4992-8c1f-844bcbff06a9",
+  "link_documenti": "https://www.comune.macerata.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
+  "link_ted": null,
+  "aggiudicatari": [
+   "AURORAMECCANICA S.C.A R.L."
+  ],
+  "valore_aggiudicato": 103500.0,
+  "kw_score": 7,
+  "kw_trovate": [
+   "video",
+   "allestiment",
+   "multimedial"
+  ],
+  "kw_escluse": [],
+  "esecuzione": "evento in loco",
+  "fuori_taglia": false,
+  "pertinente": true,
+  "motivo_scarto": null,
+  "primo_avvistamento": "2026-12-17"
  }
 }
