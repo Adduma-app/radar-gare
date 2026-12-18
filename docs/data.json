@@ -1,88 +1,14 @@
 {
  "stato": {
-  "aggiornato": "2026-12-17T09:56",
-  "letti_oggi": 81,
-  "nuovi_oggi": 3,
-  "aperte_pertinenti": 18,
-  "esiti_pertinenti": 196,
+  "aggiornato": "2026-12-18T09:40",
+  "letti_oggi": 80,
+  "nuovi_oggi": 9,
+  "aperte_pertinenti": 17,
+  "esiti_pertinenti": 201,
   "scartati_oggi": 28,
   "errori": []
  },
  "gare": [
-  {
-   "id": "anac:b5b70a71-d90e-4c11-9511-71edc31cb2fc",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA",
-   "descrizione": "SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA, FINALIZZATO ALLA PROMOZIONE DEL TRENTINO E ALLA PREPARAZIONE DI REPORT DI ANALISI DEL SETTORE TURISTICO (TRADE INSIGHTS)",
-   "ente": "TRENTINO SVILUPPO S.P.A.",
-   "cf_ente": "00123240228",
-   "luogo_istat": "TRENTO",
-   "luogo_nuts": "Trento",
-   "importo": 492000.0,
-   "lotti": 1,
-   "cig": [
-    "BDD9C60B16"
-   ],
-   "cpv": "Servizi di pubbliche relazioni",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-11-20T07:00",
-   "scadenza": "2026-12-17T11:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/b5b70a71-d90e-4c11-9511-71edc31cb2fc",
-   "link_documenti": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=e1db6c6f-b41c-43de-88ae-c1accc926ba0",
-   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:805146-2026:TEXT:IT:HTML",
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 4,
-   "kw_trovate": [
-    "comunicazione",
-    "promozion"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "da remoto",
-   "fuori_taglia": true,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-20"
-  },
-  {
-   "id": "anac:4fd7fd28-772f-4b05-81b5-8597d2f55e60",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "PROCEDURA APERTA ART 71 D. LGS 36 2023 PER AFFIDAMENTO DEI SERVIZI DI ALLESTIMENTO DEL PADIGLIONE  DI COMUNICAZIONE COMPRENSIVA DELLO SVILUPPO DELL' IDENTITA' VISIVA E DEI SERVIZI CONNESSI ALLA PARTECIPAZIONE DELLA COLLETTIVA VITIVINICOLA DELLA REGIONE LAZIO A VINITALY 2027",
-   "descrizione": "PROCEDURA APERTA ART. 71 DEL D.LGS. N. 36/2023 PER L’AFFIDAMENTO DEI SERVIZI DI ALLESTIMENTO DEL PADIGLIONE, DI COMUNICAZIONE COMPRENSIVA DELLO SVILUPPO DELL’IDENTITÀ VISIVA, E DEI SERVIZI CONNESSI ALLA  PARTECIPAZIONE DELLA COLLETTIVA VITIVINICOLA DELLA  REGIONE LAZIO A VINITALY 2027",
-   "ente": "ARSIAL",
-   "cf_ente": "04838391003",
-   "luogo_istat": "VERONA",
-   "luogo_nuts": "Verona",
-   "importo": 2175851.0,
-   "lotti": 1,
-   "cig": [
-    "BDEA73B26B"
-   ],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-11-25T07:00",
-   "scadenza": "2026-12-17T17:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/4fd7fd28-772f-4b05-81b5-8597d2f55e60",
-   "link_documenti": "https://www.acquistinretepa.it/bandi/aperta/gara-asp/eb3986b57ee6b6c4",
-   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:815000-2026:TEXT:IT:HTML",
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 10,
-   "kw_trovate": [
-    "identita visiva",
-    "comunicazione",
-    "eventi",
-    "allestiment"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": true,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-25"
-  },
   {
    "id": "anac:5cd813e3-9468-499c-967b-3eeedfd93c2a",
    "fonte": "ANAC PVL",
@@ -260,6 +186,42 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-12-14"
+  },
+  {
+   "id": "anac:7e792ebc-8fdf-4af1-8c58-99d521b8183d",
+   "fonte": "ANAC PVL",
+   "tipologia": "BANDI",
+   "titolo": "SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA",
+   "descrizione": "SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA, FINALIZZATO ALLA PROMOZIONE DEL TRENTINO E ALLA PREPARAZIONE DI REPORT DI ANALISI DEL SETTORE TURISTICO (TRADE INSIGHTS)",
+   "ente": "TRENTINO SVILUPPO S.P.A.",
+   "cf_ente": "00123240228",
+   "luogo_istat": "TRENTO",
+   "luogo_nuts": "Trento",
+   "importo": 492000.0,
+   "lotti": 1,
+   "cig": [
+    "BDD9C60B16"
+   ],
+   "cpv": "Servizi di pubbliche relazioni",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-18T07:00",
+   "scadenza": "2026-12-22T11:00",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/7e792ebc-8fdf-4af1-8c58-99d521b8183d",
+   "link_documenti": "https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=e1db6c6f-b41c-43de-88ae-c1accc926ba0",
+   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:877223-2026:TEXT:IT:HTML",
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 4,
+   "kw_trovate": [
+    "comunicazione",
+    "promozion"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-18"
   },
   {
    "id": "anac:7908a559-ceb0-41e6-8f6b-fce19607e414",

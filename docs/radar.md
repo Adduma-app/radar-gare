@@ -1,23 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-17T09:56
-Letti oggi 81, nuovi 3, gare aperte pertinenti 18. Errori: 0
-
-## SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA
-- ente: TRENTINO SVILUPPO S.P.A. | luogo ISTAT TRENTO
-- tipologia: BANDI | procedura: Aperta | CIG: BDD9C60B16
-- importo: 492.000 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 20/11/2026 07:00 | scadenza: 17/12/2026 11:00 | primo avvistamento: 2026-11-20
-- esecuzione: da remoto | parole chiave: comunicazione, promozion
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/b5b70a71-d90e-4c11-9511-71edc31cb2fc
-- documenti: https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=e1db6c6f-b41c-43de-88ae-c1accc926ba0
-
-## PROCEDURA APERTA ART 71 D. LGS 36 2023 PER AFFIDAMENTO DEI SERVIZI DI ALLESTIMENTO DEL PADIGLIONE  DI COMUNICAZIONE COMPRENSIVA DELLO SVILUPPO DELL' IDENTITA' VISIVA E DEI SERVIZI CONNESSI ALLA PARTECIPAZIONE DELLA COLLETTIVA VITIVINICOLA DELLA REGIONE LAZIO A VINITALY 2027
-- ente: ARSIAL | luogo ISTAT VERONA
-- tipologia: BANDI | procedura: Aperta | CIG: BDEA73B26B
-- importo: 2.175.851 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 25/11/2026 07:00 | scadenza: 17/12/2026 17:00 | primo avvistamento: 2026-11-25
-- esecuzione: evento in loco | parole chiave: identita visiva, comunicazione, eventi, allestiment
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/4fd7fd28-772f-4b05-81b5-8597d2f55e60
-- documenti: https://www.acquistinretepa.it/bandi/aperta/gara-asp/eb3986b57ee6b6c4
+# Radar gare Adduma, aggiornato 2026-12-18T09:40
+Letti oggi 80, nuovi 9, gare aperte pertinenti 17. Errori: 0
 
 ## ACCORDO QUADRO PER SERVIZIO DI ORGANIZZAZIONE EVENTI DI ORIENTAMENTO SCOLASTICO E PROFESSIONALE PER GLI ANNI 2027-2030.
 - ente: STAZIONE UNICA APPALTANTE DELLA PROVINCIA DI LECCO | luogo ISTAT LECCO
@@ -63,6 +45,15 @@ Letti oggi 81, nuovi 3, gare aperte pertinenti 18. Errori: 0
 - esecuzione: evento in loco | parole chiave: eventi, allestiment
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/e92cd02f-3524-45ad-be08-535378a81080
 - documenti: https://uniroma1.ubuy.cineca.it/PortaleAppalti/it/homepage.wp
+
+## SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA
+- ente: TRENTINO SVILUPPO S.P.A. | luogo ISTAT TRENTO
+- tipologia: BANDI | procedura: Aperta | CIG: BDD9C60B16
+- importo: 492.000 € (FUORI TAGLIA) | lotti: 1
+- pubblicato: 18/12/2026 07:00 | scadenza: 22/12/2026 11:00 | primo avvistamento: 2026-12-18
+- esecuzione: da remoto | parole chiave: comunicazione, promozion
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/7e792ebc-8fdf-4af1-8c58-99d521b8183d
+- documenti: https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=e1db6c6f-b41c-43de-88ae-c1accc926ba0
 
 ## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
 - ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
