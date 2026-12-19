@@ -1,14 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-18T09:40
-Letti oggi 80, nuovi 9, gare aperte pertinenti 17. Errori: 0
-
-## ACCORDO QUADRO PER SERVIZIO DI ORGANIZZAZIONE EVENTI DI ORIENTAMENTO SCOLASTICO E PROFESSIONALE PER GLI ANNI 2027-2030.
-- ente: STAZIONE UNICA APPALTANTE DELLA PROVINCIA DI LECCO | luogo ISTAT LECCO
-- tipologia: BANDI | procedura: Aperta | CIG: BDD8F5BC9B
-- importo: 450.000 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 20/11/2026 07:00 | scadenza: 18/12/2026 08:00 | primo avvistamento: 2026-11-20
-- esecuzione: evento in loco | parole chiave: eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/5cd813e3-9468-499c-967b-3eeedfd93c2a
-- documenti: https://www.ariaspa.it
+# Radar gare Adduma, aggiornato 2026-12-19T09:17
+Letti oggi 80, nuovi 0, gare aperte pertinenti 16. Errori: 0
 
 ## CONCORSO DI IDEE LOGO CCVP
 - ente: PROMOVARESE S.R.L. | luogo ISTAT VARESE

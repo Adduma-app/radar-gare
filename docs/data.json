@@ -1,49 +1,14 @@
 {
  "stato": {
-  "aggiornato": "2026-12-18T09:40",
+  "aggiornato": "2026-12-19T09:17",
   "letti_oggi": 80,
-  "nuovi_oggi": 9,
-  "aperte_pertinenti": 17,
+  "nuovi_oggi": 0,
+  "aperte_pertinenti": 16,
   "esiti_pertinenti": 201,
   "scartati_oggi": 28,
   "errori": []
  },
  "gare": [
-  {
-   "id": "anac:5cd813e3-9468-499c-967b-3eeedfd93c2a",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "ACCORDO QUADRO PER SERVIZIO DI ORGANIZZAZIONE EVENTI DI ORIENTAMENTO SCOLASTICO E PROFESSIONALE PER GLI ANNI 2027-2030.",
-   "descrizione": "ACCORDO QUADRO PER SERVIZIO DI ORGANIZZAZIONE EVENTI DI ORIENTAMENTO SCOLASTICO E PROFESSIONALE PER GLI ANNI 2027-2030.",
-   "ente": "STAZIONE UNICA APPALTANTE DELLA PROVINCIA DI LECCO",
-   "cf_ente": "CFAVCP-0000D34",
-   "luogo_istat": "LECCO",
-   "luogo_nuts": "Lecco",
-   "importo": 450000.0,
-   "lotti": 1,
-   "cig": [
-    "BDD8F5BC9B"
-   ],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-11-20T07:00",
-   "scadenza": "2026-12-18T08:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/5cd813e3-9468-499c-967b-3eeedfd93c2a",
-   "link_documenti": "https://www.ariaspa.it",
-   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:806238-2026:TEXT:IT:HTML",
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 2,
-   "kw_trovate": [
-    "eventi"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": true,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-20"
-  },
   {
    "id": "anac:958d228e-787b-4340-b8e4-31238e91ef2a",
    "fonte": "ANAC PVL",
