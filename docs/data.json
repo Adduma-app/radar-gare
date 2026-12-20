@@ -1,11 +1,11 @@
 {
  "stato": {
-  "aggiornato": "2026-12-19T09:17",
-  "letti_oggi": 80,
+  "aggiornato": "2026-12-20T09:27",
+  "letti_oggi": 75,
   "nuovi_oggi": 0,
-  "aperte_pertinenti": 16,
+  "aperte_pertinenti": 15,
   "esiti_pertinenti": 201,
-  "scartati_oggi": 28,
+  "scartati_oggi": 27,
   "errori": []
  },
  "gare": [
@@ -482,40 +482,6 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-12-03"
-  },
-  {
-   "id": "anac:32a0a9d1-829b-40e9-b3d1-63927c8a2546",
-   "fonte": "ANAC PVL",
-   "tipologia": "AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI",
-   "titolo": "CONSULTAZIONE DI MERCATO\r\nServizio di riprese in movimento - per la copertura televisiva degli eventi della Lega del ciclismo professionistico 2027/2028 - presso varie località Italia - dal 01/01/2027 al 31/12/2027 (con opzione di rinnovo al 31/12/2028).",
-   "descrizione": "La consultazione preliminare di mercato per l'affidamento del Servizio di riprese in movimento per la copertura televisiva degli eventi della Lega del ciclismo per la stagione televisiva del 2027 con un'opzione di rinnovo per un ulteriore anno, ha la finalità di ottenere una migliore comprensione del mercato di riferimento e permettere alla Stazione Appaltante di definire una valutazione estimativa nonché determinare la fattibilità a procedere con l’iniziativa. L'importo stimato dalla Stazione Appaltante per la procedura in oggetto è pari ad euro 1.076.200,00.\nLa procedura è svolta tramite Sistema informatico per procedure telematiche di acquisto ( Piattaforma) accessibile all'indirizzo https://piattaformaacquisti.rai.it/PortaleAppalti/it/procedure/codice/G50594. \nTramite il sito si accede alla procedura ed alla documentazione, all'interno dell'area di dettaglio relativa all'iniziativa. Informazioni e chiarimenti possono essere richiesti entro e non oltre il 26/11/2026, utilizzando l'area Comunicazioni riservate al Concorrente, presente nell'area di dettaglio della procedura. Le risposte alle richieste di chiarimenti sono fornite mediante pubblicazione delle richieste in forma anonima e delle relative risposte sulla Piattaforma nell'area Comunicazioni della Stazione Appaltante.",
-   "ente": "RAI RADIOTELEVISIONE ITALIANA S.P.A.",
-   "cf_ente": "06382641006",
-   "luogo_istat": null,
-   "luogo_nuts": null,
-   "importo": null,
-   "lotti": 1,
-   "cig": [],
-   "cpv": "Servizi di produzione televisiva",
-   "procedura": null,
-   "pubblicazione": "2026-11-19T07:00",
-   "scadenza": null,
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/32a0a9d1-829b-40e9-b3d1-63927c8a2546",
-   "link_documenti": null,
-   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:803508-2026:TEXT:IT:HTML",
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 4,
-   "kw_trovate": [
-    "riprese",
-    "eventi"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-19"
   },
   {
    "id": "anac:2e0f7883-3a14-4d71-aa6b-5e98c5b0d77f",

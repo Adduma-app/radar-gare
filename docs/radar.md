@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-19T09:17
-Letti oggi 80, nuovi 0, gare aperte pertinenti 16. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-20T09:27
+Letti oggi 75, nuovi 0, gare aperte pertinenti 15. Errori: 0
 
 ## CONCORSO DI IDEE LOGO CCVP
 - ente: PROMOVARESE S.R.L. | luogo ISTAT VARESE
@@ -120,16 +120,6 @@ LOTTO 2: AQ DEI SERVIZI DI CREATIVITA' E CONTENUTI MULTIMEDIALI DI INVITALIA
 - esecuzione: trasferta breve | parole chiave: video, filmat, documentari, riprese
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/73b355fe-fe34-4ebc-960e-8a3b26583523
 - documenti: https://www.bandi-altoadige.it/tendering/tenders/072034-2026/view/detail/1
-
-## CONSULTAZIONE DI MERCATO
-Servizio di riprese in movimento - per la copertura televisiva degli eventi della Lega del ciclismo professionistico 2027/2028 - presso varie località Italia - dal 01/01/2027 al 31/12/2027 (con opzione di rinnovo al 31/12/2028).
-- ente: RAI RADIOTELEVISIONE ITALIANA S.P.A. | luogo ISTAT n.d.
-- tipologia: AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI | procedura: n.d. | CIG: n.d.
-- importo: n.d. | lotti: 1
-- pubblicato: 19/11/2026 07:00 | scadenza: n.d. | primo avvistamento: 2026-11-19
-- esecuzione: evento in loco | parole chiave: riprese, eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/32a0a9d1-829b-40e9-b3d1-63927c8a2546
-- documenti: n.d.
 
 ## AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE, FINALIZZATA ALL'AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023, PER L'ACQUISIZIONE DI PROPOSTE PROGETTUALI RELATIVE AL COMPARTO ARTISTICO PER IL CONCERTO DI FINE ANNO 2026 A MATERA.
 - ente: COMUNE DI MATERA | luogo ISTAT n.d.
