@@ -1,11 +1,11 @@
 {
  "stato": {
-  "aggiornato": "2026-12-20T09:27",
-  "letti_oggi": 75,
-  "nuovi_oggi": 0,
-  "aperte_pertinenti": 15,
-  "esiti_pertinenti": 201,
-  "scartati_oggi": 27,
+  "aggiornato": "2026-12-21T10:41",
+  "letti_oggi": 73,
+  "nuovi_oggi": 6,
+  "aperte_pertinenti": 16,
+  "esiti_pertinenti": 204,
+  "scartati_oggi": 24,
   "errori": []
  },
  "gare": [
@@ -372,6 +372,42 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-11-27"
+  },
+  {
+   "id": "anac:c5a388e4-fbca-4ae5-b6e4-08f57fb9cda4",
+   "fonte": "ANAC PVL",
+   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+   "titolo": "Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento  del servizio di progettazione, organizzazione, realizzazione di percorsi laboratoriali artistici e creativi rivolti a talenti esordienti, e successiva restituzione scenica",
+   "descrizione": "Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento  del servizio di progettazione, organizzazione, realizzazione di percorsi laboratoriali artistici e creativi rivolti a talenti esordienti, e successiva restituzione scenica",
+   "ente": "COMUNE DI NAPOLI",
+   "cf_ente": "80014890638",
+   "luogo_istat": "NAPOLI",
+   "luogo_nuts": "Napoli",
+   "importo": 400000.0,
+   "lotti": 1,
+   "cig": [
+    "BE5FD9C8C3"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": null,
+   "pubblicazione": "2026-12-21T07:00",
+   "scadenza": "2027-01-18T08:00",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/c5a388e4-fbca-4ae5-b6e4-08f57fb9cda4",
+   "link_documenti": "https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06564",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 3,
+   "kw_trovate": [
+    "eventi",
+    "manifestazion"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-21"
   },
   {
    "id": "anac:7a46bcc4-d9cf-4696-8b9d-5e2c5842e7f4",

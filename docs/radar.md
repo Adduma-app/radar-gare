@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-20T09:27
-Letti oggi 75, nuovi 0, gare aperte pertinenti 15. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-21T10:41
+Letti oggi 73, nuovi 6, gare aperte pertinenti 16. Errori: 0
 
 ## CONCORSO DI IDEE LOGO CCVP
 - ente: PROMOVARESE S.R.L. | luogo ISTAT VARESE
@@ -93,6 +93,15 @@ LOTTO 2: AQ DEI SERVIZI DI CREATIVITA' E CONTENUTI MULTIMEDIALI DI INVITALIA
 - esecuzione: evento in loco | parole chiave: comunicazione, eventi, contenuti multimediali, multimedial
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/0285bc1a-d594-4fc6-8dec-651425c8b797
 - documenti: https://ingate.invitalia.it/esop/guest/go/opportunity/detail?opportunityId=20250
+
+## Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento  del servizio di progettazione, organizzazione, realizzazione di percorsi laboratoriali artistici e creativi rivolti a talenti esordienti, e successiva restituzione scenica
+- ente: COMUNE DI NAPOLI | luogo ISTAT NAPOLI
+- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE5FD9C8C3
+- importo: 400.000 € (FUORI TAGLIA) | lotti: 1
+- pubblicato: 21/12/2026 07:00 | scadenza: 18/01/2027 08:00 | primo avvistamento: 2026-12-21
+- esecuzione: evento in loco | parole chiave: eventi, manifestazion
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/c5a388e4-fbca-4ae5-b6e4-08f57fb9cda4
+- documenti: https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06564
 
 ## Premio FVGreen
 - ente: REGIONE AUTONOMA FRIULI VENEZIA GIULIA | luogo ISTAT TRIESTE

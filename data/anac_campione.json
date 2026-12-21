@@ -2,7 +2,7 @@
  {
   "codiceScheda": "M2",
   "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-18T07:00:00.689+00:00",
+  "dataPubblicazione": "2026-12-21T07:00:00.964+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -10,7 +10,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "SERVIZI DI COMUNICAZIONE E VIGILANZA VOLTI A RIDURRE LA PRODUZIONE DI RIFIUTO INDIFFERENZIATO"
+      "descrizione": "OA24_1347_Servizi di comunicazione PustertalNonStop"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "86000970011",
-          "denominazione_amministrazione": "CONSORZIO AMBIENTE DORA SANGONE"
+          "codice_fiscale": "00586190217",
+          "denominazione_amministrazione": "STA - STRUTTURE TRASPORTO ALTO ADIGE S.P.A."
          }
         ]
        }
@@ -27,7 +27,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://cados.maggiolicloud.it/atti/amministrazionetrasparente.aspx?Tipo=9999"
+        "documenti_di_gara_link": "https://www.ausschreibungen-suedtirol.it"
        }
       },
       {
@@ -35,14 +35,14 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "B896701682",
+         "cig": "B591FBD637",
          "natura_principale": "Servizi",
-         "descrizione": "SERVIZIO DI COMUNICAZIONE",
-         "cpv": "Servizi di consulenza in pubbliche relazioni",
-         "documenti_di_gara_link": "https://cados.maggiolicloud.it/atti/amministrazionetrasparente.aspx?Tipo=9999",
-         "luogo_nuts": "Torino",
-         "luogo_istat": "RIVOLI",
-         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
+         "descrizione": "OA24_1347_Servizi di comunicazione PustertalNonStop",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "documenti_di_gara_link": "https://www.ausschreibungen-suedtirol.it",
+         "luogo_nuts": "Bolzano/Bozen",
+         "luogo_istat": "BOLZANO/BOZEN",
+         "motivazione_modifica": "Necessità di modifiche dovute a circostante non prevedibili da un committente diligente."
         }
        ]
       }
@@ -51,18 +51,18 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "0c47f741-9fdd-45c7-89bb-5f4de58627c7",
+  "idAvviso": "63fe4232-7377-4a8e-9445-02cd0ef9d8f0",
   "count": 35.0,
-  "paginationToken": "CI24RhoJKTFU84eiAQAAGgJgARoGEICAgPgHIg5aDGsjz+zcfr7V5FzGhA==",
+  "paginationToken": "CM+SSBoJKURpZpeiAQAAGgJgARoGEICAgPgHIg5aDGslC9vHbIF87Hc+ag==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "15ba7728-a236-4f97-994d-2018b01aad0a",
+  "idAppalto": "8db71eb8-e519-495c-befc-ab817a8228cd",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-17T13:05:00.000+00:00",
-  "dataCreazione": "2026-12-17T12:05:00.690+00:00",
-  "tipo": "rettifica",
+  "dataPCP": "2026-12-18T11:32:59.000+00:00",
+  "dataCreazione": "2026-12-18T10:32:59.965+00:00",
+  "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
   "codiceEform": null,
@@ -71,17 +71,17 @@
   "categorie": null
  },
  {
-  "codiceScheda": "AD2_25",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-18T07:00:00.537+00:00",
-  "dataScadenza": null,
+  "codiceScheda": "P7_1_3",
+  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+  "dataPubblicazione": "2026-12-21T07:00:00.478+00:00",
+  "dataScadenza": "2027-01-11T12:00:00.000+00:00",
   "templates": [
    {
     "template": {
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "servizio di promozione territoriale  - allestimento area comunale"
+      "descrizione": "Affidamento in concessione della gestione, organizzazione, svolgimento e promozione dei mercati per vendita diretta di prodotti agricoli di Lungorio IV novembre – Piazza Martiri di Belfiore e di Piazza Porta Giulia"
      },
      "sections": [
       {
@@ -89,8 +89,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "80003190701",
-          "denominazione_amministrazione": "COMUNE DI CERCEMAGGIORE"
+          "codice_fiscale": "00189800204",
+          "denominazione_amministrazione": "COMUNE DI MANTOVA"
          }
         ]
        }
@@ -98,7 +98,85 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/01364941203da72a",
+        "documenti_di_gara_link": "https://www.ariaspa.it"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "lotto",
+         "cig": "BE5BDAD64A",
+         "natura_principale": "Servizi",
+         "descrizione": "Affidamento in concessione della gestione, organizzazione, svolgimento e promozione dei mercati per vendita diretta di prodotti agricoli di Lungorio IV novembre – Piazza Martiri di Belfiore e di Piazza Porta Giulia",
+         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+         "valore_complessivo_stimato": 513000.0,
+         "documenti_di_gara_link": "https://www.ariaspa.it",
+         "luogo_nuts": "Mantova",
+         "luogo_istat": "MANTOVA",
+         "termine_invito": "2027-01-11T12:00:00Z",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "dfbd042c-5a97-4b83-8231-199a871724c8",
+  "count": 35.0,
+  "paginationToken": "CMvRRhoJKV5nZpeiAQAAGgJgARoGEICAgPgHIg5aDGsk7v1SOBnIXSZqww==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "c5100ea1-2421-415a-8a7d-a8cc30748c8e",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-18T09:29:49.000+00:00",
+  "dataCreazione": "2026-12-18T08:29:49.479+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "A2_29",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-21T07:00:00.473+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "affidamento servizio relativo all’ideazione, la progettazione grafica e la realizzazione esecutiva dei materiali per la comunicazione delle attività della Fondazione I Teatri di Reggio Emilia dall’01 febbraio 2026 al 31 Gennaio 2029"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "91070780357",
+          "denominazione_amministrazione": "FONDAZIONE I TEATRI DI REGGIO EMILIA"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "accordo_quadro": "Nulla",
         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
         "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
        }
@@ -108,22 +186,23 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE583BA410",
+         "cig": "BA3E25E871",
          "natura_principale": "Servizi",
-         "descrizione": "servizio di promozione territoriale  - allestimento area comunale",
-         "cpv": "Servizi promozionali",
-         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/01364941203da72a",
-         "luogo_nuts": "Campobasso",
-         "luogo_istat": "CERCEMAGGIORE",
-         "valore_affidamento": 16400.0,
+         "descrizione": "SERVIZI PUBBLICITARI",
+         "cpv": "Servizi pubblicitari",
+         "valore_complessivo_stimato": 120000.0,
+         "luogo_nuts": "Reggio nell'Emilia",
+         "luogo_istat": "REGGIO NELL'EMILIA",
+         "valore_offerta_vincente": 111600.0,
+         "accordo_quadro": "Nulla",
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari_ad": [
+         "aggiudicatari": [
           {
-           "importo": 16400.0,
+           "importo": 111600.0,
            "soggetti": [
             {
-             "codice_fiscale": "01605610706",
-             "denominazione": "G.L. SERVIZI SRL"
+             "codice_fiscale": "CSTSLV74P45H223M",
+             "denominazione": "MUTTLEY DESIGN DI SILVIA CASTAGNOLI"
             }
            ]
           }
@@ -142,88 +221,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "794c63df-d9cf-4f78-8888-df84d48ef0f3",
+  "idAvviso": "18e30501-8d5e-4e2e-b6e2-013ebbf0f955",
   "count": 35.0,
-  "paginationToken": "CMXURxoJKZlT84eiAQAAGgJgARoGEICAgPgHIg5aDGsjlvz8Z+QIrsT4Fw==",
+  "paginationToken": "CK/QRhoJKVlnZpeiAQAAGgJgARoGEICAgPgHIg5aDGsk6u9SOBnIXSZo/w==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "3d2c2349-0b40-4f28-90a0-b00b5b022138",
+  "idAppalto": "4e443b55-2072-4892-b089-7fe6f7feda34",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-17T09:02:04.000+00:00",
-  "dataCreazione": "2026-12-17T08:02:04.537+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-18T07:00:00.411+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "Servizio di promozione per le campagne \" Torino Librerie\" e \" Torino Mercati\""
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "00514490010",
-          "denominazione_amministrazione": "COMUNE DI TORINO"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://bandi.comune.torino.it"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BB6B37DF3D",
-         "natura_principale": "Servizi",
-         "descrizione": "Servizio di promozione per le campagne \" Torino Librerie\" e \" Torino Mercati\"",
-         "cpv": "Servizi di marketing",
-         "documenti_di_gara_link": "https://bandi.comune.torino.it",
-         "luogo_nuts": "Torino",
-         "luogo_istat": "TORINO",
-         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "77899552-fa82-47ae-8a4b-4bc12db0de71",
-  "count": 35.0,
-  "paginationToken": "CIyzRhoJKRtT84eiAQAAGgJgARoGEICAgPgHIg5aDGsjwTDcfr7V5Fy+ZA==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "3c0a3ad7-f425-4cba-9aeb-e810690920c3",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-17T12:02:08.000+00:00",
-  "dataCreazione": "2026-12-17T11:02:08.411+00:00",
+  "dataPCP": "2026-12-18T09:12:31.000+00:00",
+  "dataCreazione": "2026-12-18T08:12:31.474+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

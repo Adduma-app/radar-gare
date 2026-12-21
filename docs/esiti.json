@@ -1,14 +1,123 @@
 {
  "stato": {
-  "aggiornato": "2026-12-20T09:27",
-  "letti_oggi": 75,
-  "nuovi_oggi": 0,
-  "aperte_pertinenti": 15,
-  "esiti_pertinenti": 201,
-  "scartati_oggi": 27,
+  "aggiornato": "2026-12-21T10:41",
+  "letti_oggi": 73,
+  "nuovi_oggi": 6,
+  "aperte_pertinenti": 16,
+  "esiti_pertinenti": 204,
+  "scartati_oggi": 24,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:18e30501-8d5e-4e2e-b6e2-013ebbf0f955",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "affidamento servizio relativo all’ideazione, la progettazione grafica e la realizzazione esecutiva dei materiali per la comunicazione delle attività della Fondazione I Teatri di Reggio Emilia dall’01 febbraio 2026 al 31 Gennaio 2029",
+   "descrizione": "affidamento servizio relativo all’ideazione, la progettazione grafica e la realizzazione esecutiva dei materiali per la comunicazione delle attività della Fondazione I Teatri di Reggio Emilia dall’01 febbraio 2026 al 31 Gennaio 2029",
+   "ente": "FONDAZIONE I TEATRI DI REGGIO EMILIA",
+   "cf_ente": "91070780357",
+   "luogo_istat": "REGGIO NELL'EMILIA",
+   "luogo_nuts": "Reggio nell'Emilia",
+   "importo": 120000.0,
+   "lotti": 1,
+   "cig": [
+    "BA3E25E871"
+   ],
+   "cpv": "Servizi pubblicitari",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-21T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/18e30501-8d5e-4e2e-b6e2-013ebbf0f955",
+   "link_documenti": null,
+   "link_ted": null,
+   "aggiudicatari": [
+    "MUTTLEY DESIGN DI SILVIA CASTAGNOLI"
+   ],
+   "valore_aggiudicato": 111600.0,
+   "kw_score": 7,
+   "kw_trovate": [
+    "grafic",
+    "comunicazione",
+    "pubblicit"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-21"
+  },
+  {
+   "id": "anac:4ce148b6-b7e7-4fc5-8a74-f14d69997f0c",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "organizzazione eventi natalizi 2026-27",
+   "descrizione": "organizzazione eventi natalizi 2026-27",
+   "ente": "COMUNE DI PONZA",
+   "cf_ente": "81004890596",
+   "luogo_istat": "PONZA",
+   "luogo_nuts": "ITALIA",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE63D55EAB"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-21T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/4ce148b6-b7e7-4fc5-8a74-f14d69997f0c",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/5e5a809563a67ccb",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-21"
+  },
+  {
+   "id": "anac:6208acd0-662a-4acb-a0d0-9c70b5afbad0",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Affidamento diretto del servizio Palermo da vivere circuito esperenziale tra illusioni gusto e arte",
+   "descrizione": "Affidamento diretto del servizio Palermo da vivere circuito esperenziale tra illusioni gusto e arte",
+   "ente": "COMUNE DI PALERMO",
+   "cf_ente": "80016350821",
+   "luogo_istat": "PALERMO",
+   "luogo_nuts": "Palermo",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE655A708B"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-21T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/6208acd0-662a-4acb-a0d0-9c70b5afbad0",
+   "link_documenti": "https://portaleappalti.comune.palermo.it/PortaleAppalti/it/procedure/codice/G06176",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-21"
+  },
   {
    "id": "anac:794c63df-d9cf-4f78-8888-df84d48ef0f3",
    "fonte": "ANAC PVL",
