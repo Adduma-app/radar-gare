@@ -1,8 +1,8 @@
 [
  {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-21T07:00:00.964+00:00",
+  "codiceScheda": "AD2_25",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-22T07:00:00.982+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -10,7 +10,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "OA24_1347_Servizi di comunicazione PustertalNonStop"
+      "descrizione": "SERVIZI DI STAMPA, IMBUSTAMENTO E POSTALIZZAZIONE A MEZZO RACC. A/R -  ATTI GIUDIZIARI di CIRCA N. 850 AVVISI DI ACCERTAMENTO IMU"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "00586190217",
-          "denominazione_amministrazione": "STA - STRUTTURE TRASPORTO ALTO ADIGE S.P.A."
+          "codice_fiscale": "81001090778",
+          "denominazione_amministrazione": "COMUNE DI BERNALDA"
          }
         ]
        }
@@ -27,7 +27,9 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.ausschreibungen-suedtirol.it"
+        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3ffa3c8d8615c7d2",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
        }
       },
       {
@@ -35,90 +37,30 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "B591FBD637",
+         "cig": "BE6C9C85AF",
          "natura_principale": "Servizi",
-         "descrizione": "OA24_1347_Servizi di comunicazione PustertalNonStop",
-         "cpv": "Servizi pubblicitari e di marketing",
-         "documenti_di_gara_link": "https://www.ausschreibungen-suedtirol.it",
-         "luogo_nuts": "Bolzano/Bozen",
-         "luogo_istat": "BOLZANO/BOZEN",
-         "motivazione_modifica": "Necessità di modifiche dovute a circostante non prevedibili da un committente diligente."
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "63fe4232-7377-4a8e-9445-02cd0ef9d8f0",
-  "count": 35.0,
-  "paginationToken": "CM+SSBoJKURpZpeiAQAAGgJgARoGEICAgPgHIg5aDGslC9vHbIF87Hc+ag==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "8db71eb8-e519-495c-befc-ab817a8228cd",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-18T11:32:59.000+00:00",
-  "dataCreazione": "2026-12-18T10:32:59.965+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "P7_1_3",
-  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-  "dataPubblicazione": "2026-12-21T07:00:00.478+00:00",
-  "dataScadenza": "2027-01-11T12:00:00.000+00:00",
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "Affidamento in concessione della gestione, organizzazione, svolgimento e promozione dei mercati per vendita diretta di prodotti agricoli di Lungorio IV novembre – Piazza Martiri di Belfiore e di Piazza Porta Giulia"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "00189800204",
-          "denominazione_amministrazione": "COMUNE DI MANTOVA"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://www.ariaspa.it"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "lotto",
-         "cig": "BE5BDAD64A",
-         "natura_principale": "Servizi",
-         "descrizione": "Affidamento in concessione della gestione, organizzazione, svolgimento e promozione dei mercati per vendita diretta di prodotti agricoli di Lungorio IV novembre – Piazza Martiri di Belfiore e di Piazza Porta Giulia",
-         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "valore_complessivo_stimato": 513000.0,
-         "documenti_di_gara_link": "https://www.ariaspa.it",
-         "luogo_nuts": "Mantova",
-         "luogo_istat": "MANTOVA",
-         "termine_invito": "2027-01-11T12:00:00Z",
+         "descrizione": "SERVIZI DI STAMPA, IMBUSTAMENTO E POSTALIZZAZIONE A MEZZO RACC. A/R -  ATTI GIUDIZIARI di CIRCA N. 850 AVVISI DI ACCERTAMENTO IMU",
+         "cpv": "Servizi di stampa e di consegna",
+         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3ffa3c8d8615c7d2",
+         "luogo_nuts": "Matera",
+         "luogo_istat": "BERNALDA",
+         "valore_affidamento": 11955.5,
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari_ad": [
+          {
+           "importo": 11955.5,
+           "soggetti": [
+            {
+             "codice_fiscale": "01502750977",
+             "denominazione": "MEDIA SRL"
+            }
+           ]
+          }
+         ],
          "categorie": [
           {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
+           "codice": "999",
+           "descrizione": "OO.CC. - Categoria non definita"
           }
          ]
         }
@@ -129,17 +71,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "dfbd042c-5a97-4b83-8231-199a871724c8",
-  "count": 35.0,
-  "paginationToken": "CMvRRhoJKV5nZpeiAQAAGgJgARoGEICAgPgHIg5aDGsk7v1SOBnIXSZqww==",
+  "idAvviso": "5a40ea80-29b7-4237-a9a5-851aec2afe49",
+  "count": 37.0,
+  "paginationToken": "CKzfSBoJKVbFjJyiAQAAGgJgARoGEICAgPgHIg5aDGspRgrB4trMtSFCJg==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "c5100ea1-2421-415a-8a7d-a8cc30748c8e",
+  "idAppalto": "e7c9ddab-065f-4894-bb1a-f37a59226b09",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-18T09:29:49.000+00:00",
-  "dataCreazione": "2026-12-18T08:29:49.479+00:00",
+  "dataPCP": "2026-12-21T16:30:18.000+00:00",
+  "dataCreazione": "2026-12-21T15:30:18.983+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -149,9 +91,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "A2_29",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-21T07:00:00.473+00:00",
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-22T07:00:00.795+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -159,7 +101,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "affidamento servizio relativo all’ideazione, la progettazione grafica e la realizzazione esecutiva dei materiali per la comunicazione delle attività della Fondazione I Teatri di Reggio Emilia dall’01 febbraio 2026 al 31 Gennaio 2029"
+      "descrizione": "Servizio di social media strategy e creazione di contenuti a supporto della comunicazione di eventi culturali e attività istituzionale del Consiglio regionale della Valle d'Aosta per l'anno 2026"
      },
      "sections": [
       {
@@ -167,8 +109,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "91070780357",
-          "denominazione_amministrazione": "FONDAZIONE I TEATRI DI REGGIO EMILIA"
+          "codice_fiscale": "91000930072",
+          "denominazione_amministrazione": "CONSIGLIO REGIONALE DELLA VALLE D'AOSTA"
          }
         ]
        }
@@ -176,9 +118,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
+        "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1054450"
        }
       },
       {
@@ -186,23 +126,96 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BA3E25E871",
+         "cig": "B9A5630837",
          "natura_principale": "Servizi",
-         "descrizione": "SERVIZI PUBBLICITARI",
-         "cpv": "Servizi pubblicitari",
-         "valore_complessivo_stimato": 120000.0,
-         "luogo_nuts": "Reggio nell'Emilia",
-         "luogo_istat": "REGGIO NELL'EMILIA",
-         "valore_offerta_vincente": 111600.0,
-         "accordo_quadro": "Nulla",
+         "descrizione": "Servizio di social media strategy e creazione di contenuti a supporto della comunicazione di eventi culturali e attività istituzionale del Consiglio regionale della Valle d'Aosta per l'anno 2026",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1054450",
+         "luogo_nuts": "Valle d'Aosta/Vallée d'Aoste",
+         "luogo_istat": "AOSTA",
+         "data_stipula_contratto": "2025-12-31T00:00:00Z",
+         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "c022345d-146d-408d-a79c-6557ce2baf0e",
+  "count": 37.0,
+  "paginationToken": "CI/WSBoJKZvEjJyiAQAAGgJgARoGEICAgPgHIg5aDGspPkFMg+lpDcMSxQ==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "8a8020a5-ba0b-4f6d-bd55-de8d5eb89e7c",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-21T15:57:05.000+00:00",
+  "dataCreazione": "2026-12-21T14:57:05.795+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "AD2_25",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-22T07:00:00.714+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "Affidamento del servizio integrato di organizzazione, realizzazione, gestione e promozione delle iniziative mediante trattativa diretta MePA ex art. 50, comma 1, lett. b)"
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "00278200795",
+          "denominazione_amministrazione": "COMUNE DI SERRA SAN BRUNO"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/56d0cb02b1d6d1ea",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BE69538571",
+         "natura_principale": "Servizi",
+         "descrizione": "Affidamento del servizio integrato di organizzazione, realizzazione, gestione e promozione delle iniziative mediante trattativa diretta MePA ex art. 50, comma 1, lett. b)",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/56d0cb02b1d6d1ea",
+         "luogo_nuts": "Vibo Valentia",
+         "luogo_istat": "SERRA SAN BRUNO",
+         "valore_affidamento": 40000.0,
          "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari": [
+         "aggiudicatari_ad": [
           {
-           "importo": 111600.0,
+           "importo": 40000.0,
            "soggetti": [
             {
-             "codice_fiscale": "CSTSLV74P45H223M",
-             "denominazione": "MUTTLEY DESIGN DI SILVIA CASTAGNOLI"
+             "codice_fiscale": "MRSGPP78B28D122X",
+             "denominazione": "è group di giuseppe marasco"
             }
            ]
           }
@@ -221,17 +234,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "18e30501-8d5e-4e2e-b6e2-013ebbf0f955",
-  "count": 35.0,
-  "paginationToken": "CK/QRhoJKVlnZpeiAQAAGgJgARoGEICAgPgHIg5aDGsk6u9SOBnIXSZo/w==",
+  "idAvviso": "645b4cb3-aa49-4be0-a691-69b5c7c2210b",
+  "count": 37.0,
+  "paginationToken": "CLO1RBoJKUrEjJyiAQAAGgJgARoGEICAgPgHIg5aDGspBx+GsdeHjtz1Xw==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "4e443b55-2072-4892-b089-7fe6f7feda34",
+  "idAppalto": "2350d6bf-252e-4b72-b73a-b1d0e79945e4",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-18T09:12:31.000+00:00",
-  "dataCreazione": "2026-12-18T08:12:31.474+00:00",
+  "dataPCP": "2026-12-21T12:01:51.000+00:00",
+  "dataCreazione": "2026-12-21T11:01:51.715+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

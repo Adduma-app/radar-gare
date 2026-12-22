@@ -1,86 +1,14 @@
 {
  "stato": {
-  "aggiornato": "2026-12-21T10:41",
-  "letti_oggi": 73,
-  "nuovi_oggi": 6,
-  "aperte_pertinenti": 16,
-  "esiti_pertinenti": 204,
-  "scartati_oggi": 24,
+  "aggiornato": "2026-12-22T10:19",
+  "letti_oggi": 79,
+  "nuovi_oggi": 15,
+  "aperte_pertinenti": 14,
+  "esiti_pertinenti": 214,
+  "scartati_oggi": 20,
   "errori": []
  },
  "gare": [
-  {
-   "id": "anac:958d228e-787b-4340-b8e4-31238e91ef2a",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "CONCORSO DI IDEE LOGO CCVP",
-   "descrizione": "CONCORSO DI IDEE LOGO CCVP",
-   "ente": "PROMOVARESE S.R.L.",
-   "cf_ente": "02913900128",
-   "luogo_istat": "VARESE",
-   "luogo_nuts": null,
-   "importo": 3000.0,
-   "lotti": 1,
-   "cig": [
-    "BE03887B89"
-   ],
-   "cpv": "Servizi di composizione",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-11-30T07:00",
-   "scadenza": "2026-12-21T12:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/958d228e-787b-4340-b8e4-31238e91ef2a",
-   "link_documenti": "https://promovarese.it/",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 2,
-   "kw_trovate": [
-    "logo"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "da remoto",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-30"
-  },
-  {
-   "id": "anac:bf67d7b2-6ac4-4eaf-a683-5457db567fed",
-   "fonte": "ANAC PVL",
-   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-   "titolo": "avviso pubblico per l'acquisizione di manifestazione di interesse propedeutiche all'espletamento di procedura negoziata senza previa pubblicazione di abando, ex art. 50, c1 1 lett e) del D.Lgs 36/2026, per l 'affidamento del servizio di supporto comunicativo agli organi di direzione politica per il supporto comunicativo agli organi di direzione politica per il periodo che intercorre dalla data do sottoscrzione del contratto fino al 30 maggio 2027",
-   "descrizione": "avviso pubblico per l'acquisizione di manifestazione di interesse propedeutiche all'espletamento di procedura negoziata senza previa pubblicazione di abando, ex art. 50, c1 1 lett e) del D.Lgs 36/2026, per l 'affidamento del servizio di supporto comunicativo agli organi di direzione politica per il supporto comunicativo agli organi di direzione politica per il periodo che intercorre dalla data do sottoscrzione del contratto fino al 30 maggio 2027",
-   "ente": "COMUNE DI SAN MICHELE SALENTINO",
-   "cf_ente": "81002890747",
-   "luogo_istat": "SAN MICHELE SALENTINO",
-   "luogo_nuts": "Brindisi",
-   "importo": 7200.0,
-   "lotti": 1,
-   "cig": [
-    "BE3FC87026"
-   ],
-   "cpv": "Servizi pubblicitari e di marketing",
-   "procedura": null,
-   "pubblicazione": "2026-12-14T07:00",
-   "scadenza": "2026-12-21T23:59",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/bf67d7b2-6ac4-4eaf-a683-5457db567fed",
-   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/adi/260795212b33d311",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 5,
-   "kw_trovate": [
-    "pubblicit",
-    "marketing",
-    "manifestazion"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-12-14"
-  },
   {
    "id": "anac:d2964f35-f342-42cb-b9e4-6751846df453",
    "fonte": "ANAC PVL",

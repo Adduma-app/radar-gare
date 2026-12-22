@@ -1,23 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-21T10:41
-Letti oggi 73, nuovi 6, gare aperte pertinenti 16. Errori: 0
-
-## CONCORSO DI IDEE LOGO CCVP
-- ente: PROMOVARESE S.R.L. | luogo ISTAT VARESE
-- tipologia: BANDI | procedura: Aperta | CIG: BE03887B89
-- importo: 3.000 € | lotti: 1
-- pubblicato: 30/11/2026 07:00 | scadenza: 21/12/2026 12:00 | primo avvistamento: 2026-11-30
-- esecuzione: da remoto | parole chiave: logo
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/958d228e-787b-4340-b8e4-31238e91ef2a
-- documenti: https://promovarese.it/
-
-## avviso pubblico per l'acquisizione di manifestazione di interesse propedeutiche all'espletamento di procedura negoziata senza previa pubblicazione di abando, ex art. 50, c1 1 lett e) del D.Lgs 36/2026, per l 'affidamento del servizio di supporto comunicativo agli organi di direzione politica per il supporto comunicativo agli organi di direzione politica per il periodo che intercorre dalla data do sottoscrzione del contratto fino al 30 maggio 2027
-- ente: COMUNE DI SAN MICHELE SALENTINO | luogo ISTAT SAN MICHELE SALENTINO
-- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE3FC87026
-- importo: 7.200 € | lotti: 1
-- pubblicato: 14/12/2026 07:00 | scadenza: 21/12/2026 23:59 | primo avvistamento: 2026-12-14
-- esecuzione: evento in loco | parole chiave: pubblicit, marketing, manifestazion
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/bf67d7b2-6ac4-4eaf-a683-5457db567fed
-- documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/260795212b33d311
+# Radar gare Adduma, aggiornato 2026-12-22T10:19
+Letti oggi 79, nuovi 15, gare aperte pertinenti 14. Errori: 0
 
 ## Affidamento dell’accordo quadro per la gestione multiservice della sala polivalente “Cristiano Banti”
 - ente: COMUNE DI MONTEMURLO | luogo ISTAT MONTEMURLO
