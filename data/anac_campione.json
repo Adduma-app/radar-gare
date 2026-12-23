@@ -1,8 +1,8 @@
 [
  {
-  "codiceScheda": "AD2_25",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-22T07:00:00.982+00:00",
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-23T07:00:00.918+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -10,7 +10,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "SERVIZI DI STAMPA, IMBUSTAMENTO E POSTALIZZAZIONE A MEZZO RACC. A/R -  ATTI GIUDIZIARI di CIRCA N. 850 AVVISI DI ACCERTAMENTO IMU"
+      "descrizione": "RICHIESTA OFFERTA ECONOMICA per AFFIDAMENTO DIRETTO DI SERVIZI ad oggetto: A199.s ”Servizio di Pubblicazione avvisi di avvio procedimento espropriativo su quotidiani”"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "81001090778",
-          "denominazione_amministrazione": "COMUNE DI BERNALDA"
+          "codice_fiscale": "91278030373",
+          "denominazione_amministrazione": "AGENZIA REGIONALE PER LA SICUREZZA TERRITORIALE E LA PROTEZIONE CIVILE"
          }
         ]
        }
@@ -27,9 +27,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3ffa3c8d8615c7d2",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
+        "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@12002834"
        }
       },
       {
@@ -37,32 +35,15 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE6C9C85AF",
+         "cig": "B8819CCDE3",
          "natura_principale": "Servizi",
-         "descrizione": "SERVIZI DI STAMPA, IMBUSTAMENTO E POSTALIZZAZIONE A MEZZO RACC. A/R -  ATTI GIUDIZIARI di CIRCA N. 850 AVVISI DI ACCERTAMENTO IMU",
-         "cpv": "Servizi di stampa e di consegna",
-         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3ffa3c8d8615c7d2",
-         "luogo_nuts": "Matera",
-         "luogo_istat": "BERNALDA",
-         "valore_affidamento": 11955.5,
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari_ad": [
-          {
-           "importo": 11955.5,
-           "soggetti": [
-            {
-             "codice_fiscale": "01502750977",
-             "denominazione": "MEDIA SRL"
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "999",
-           "descrizione": "OO.CC. - Categoria non definita"
-          }
-         ]
+         "descrizione": "RICHIESTA OFFERTA ECONOMICA per AFFIDAMENTO DIRETTO DI SERVIZI ad oggetto: A199.s ”Servizio di Pubblicazione avvisi di avvio procedimento espropriativo su quotidiani”",
+         "cpv": "Servizi pubblicitari",
+         "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@12002834",
+         "luogo_nuts": "Forlì-Cesena",
+         "luogo_istat": "FORLI'",
+         "data_stipula_contratto": "2025-11-26T00:00:00Z",
+         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
         }
        ]
       }
@@ -71,17 +52,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "5a40ea80-29b7-4237-a9a5-851aec2afe49",
-  "count": 37.0,
-  "paginationToken": "CKzfSBoJKVbFjJyiAQAAGgJgARoGEICAgPgHIg5aDGspRgrB4trMtSFCJg==",
+  "idAvviso": "466ec86d-adb4-434c-982c-0cc692180b05",
+  "count": 45.0,
+  "paginationToken": "CLLbSBoJKRYhs6GiAQAAGgJgARoGEICAgPgHIg5aDGsqHHRxS9c1YVCCzA==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "e7c9ddab-065f-4894-bb1a-f37a59226b09",
+  "idAppalto": "fb778204-cd91-4048-b551-45a219d4746f",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-21T16:30:18.000+00:00",
-  "dataCreazione": "2026-12-21T15:30:18.983+00:00",
+  "dataPCP": "2026-12-22T07:45:08.000+00:00",
+  "dataCreazione": "2026-12-22T06:45:08.918+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -93,7 +74,7 @@
  {
   "codiceScheda": "M2",
   "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-22T07:00:00.795+00:00",
+  "dataPubblicazione": "2026-12-23T07:00:00.873+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -143,17 +124,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "c022345d-146d-408d-a79c-6557ce2baf0e",
-  "count": 37.0,
-  "paginationToken": "CI/WSBoJKZvEjJyiAQAAGgJgARoGEICAgPgHIg5aDGspPkFMg+lpDcMSxQ==",
+  "idAvviso": "bc60a961-71e2-4ab2-a369-0d4f2a5e9420",
+  "count": 45.0,
+  "paginationToken": "CIH3SBoJKekgs6GiAQAAGgJgARoGEICAgPgHIg5aDGsqfjTc6OYiajMoFg==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
   "idAppalto": "8a8020a5-ba0b-4f6d-bd55-de8d5eb89e7c",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-21T15:57:05.000+00:00",
-  "dataCreazione": "2026-12-21T14:57:05.795+00:00",
+  "dataPCP": "2026-12-22T14:42:12.000+00:00",
+  "dataCreazione": "2026-12-22T13:42:12.873+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -163,9 +144,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "AD2_25",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-22T07:00:00.714+00:00",
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-23T07:00:00.716+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -173,7 +154,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Affidamento del servizio integrato di organizzazione, realizzazione, gestione e promozione delle iniziative mediante trattativa diretta MePA ex art. 50, comma 1, lett. b)"
+      "descrizione": "Affidamento diretto, tramite trattativa diretta del Sistema per gli Acquisti Telematici dell’Emilia-Romagna (SATER) ai sensi dell’art. 50, co. 1, lettera b) D.Lgs. 36/2023, del servizio di attività di comunicazione del progetto europeo TERRAIN “twinning and engagement in net-zero transport transition” (IPA ADRION 109), programma di finanziamento interreg ipa adrion, grant agreement nr. ipa-adrion 00109, come supporto all’intero consorzio nell’espletamento delle attività di comunicazione di progetto a livello internazionale."
      },
      "sections": [
       {
@@ -181,8 +162,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "00278200795",
-          "denominazione_amministrazione": "COMUNE DI SERRA SAN BRUNO"
+          "codice_fiscale": "01232710374",
+          "denominazione_amministrazione": "COMUNE DI BOLOGNA"
          }
         ]
        }
@@ -190,9 +171,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/56d0cb02b1d6d1ea",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
+        "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@10993580"
        }
       },
       {
@@ -200,32 +179,15 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE69538571",
+         "cig": "B70108CB52",
          "natura_principale": "Servizi",
-         "descrizione": "Affidamento del servizio integrato di organizzazione, realizzazione, gestione e promozione delle iniziative mediante trattativa diretta MePA ex art. 50, comma 1, lett. b)",
+         "descrizione": "Affidamento diretto, tramite trattativa diretta del Sistema per gli Acquisti Telematici dell’Emilia-Romagna (SATER) ai sensi dell’art. 50, co. 1, lettera b) D.Lgs. 36/2023, del servizio di attività di comunicazione del progetto europeo TERRAIN “twinning and engagement in net-zero transport transition” (IPA ADRION 109), programma di finanziamento interreg ipa adrion, grant agreement nr. ipa-adrion 00109, come supporto all’intero consorzio nell’espletamento delle attività di comunicazione di progetto a livello internazionale.",
          "cpv": "Servizi pubblicitari e di marketing",
-         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/56d0cb02b1d6d1ea",
-         "luogo_nuts": "Vibo Valentia",
-         "luogo_istat": "SERRA SAN BRUNO",
-         "valore_affidamento": 40000.0,
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari_ad": [
-          {
-           "importo": 40000.0,
-           "soggetti": [
-            {
-             "codice_fiscale": "MRSGPP78B28D122X",
-             "denominazione": "è group di giuseppe marasco"
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
+         "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@10993580",
+         "luogo_nuts": "Bologna",
+         "luogo_istat": "BOLOGNA",
+         "data_stipula_contratto": "2025-09-10T00:00:00Z",
+         "motivazione_modifica": "Necessità di modifiche dovute a circostante non prevedibili da un committente diligente."
         }
        ]
       }
@@ -234,17 +196,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "645b4cb3-aa49-4be0-a691-69b5c7c2210b",
-  "count": 37.0,
-  "paginationToken": "CLO1RBoJKUrEjJyiAQAAGgJgARoGEICAgPgHIg5aDGspBx+GsdeHjtz1Xw==",
+  "idAvviso": "5f3e4011-5b41-472a-9fc8-9264d5bd6319",
+  "count": 45.0,
+  "paginationToken": "CMiNSRoJKUwgs6GiAQAAGgJgARoGEICAgPgHIg5aDGsqU9CDe4KAuISWNA==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "2350d6bf-252e-4b72-b73a-b1d0e79945e4",
+  "idAppalto": "0ff92937-bbaf-4e64-8f46-530ec771d231",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-21T12:01:51.000+00:00",
-  "dataCreazione": "2026-12-21T11:01:51.715+00:00",
+  "dataPCP": "2026-12-22T11:41:20.000+00:00",
+  "dataCreazione": "2026-12-22T10:41:20.716+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

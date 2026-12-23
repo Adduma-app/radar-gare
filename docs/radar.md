@@ -1,32 +1,14 @@
-# Radar gare Adduma, aggiornato 2026-12-22T10:19
-Letti oggi 79, nuovi 15, gare aperte pertinenti 14. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-23T10:10
+Letti oggi 96, nuovi 15, gare aperte pertinenti 12. Errori: 0
 
-## Affidamento dell’accordo quadro per la gestione multiservice della sala polivalente “Cristiano Banti”
-- ente: COMUNE DI MONTEMURLO | luogo ISTAT MONTEMURLO
-- tipologia: BANDI | procedura: Aperta | CIG: BE255D0A4B
-- importo: 140.833 € | lotti: 1
-- pubblicato: 07/12/2026 07:00 | scadenza: 22/12/2026 09:00 | primo avvistamento: 2026-12-07
-- esecuzione: evento in loco | parole chiave: eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/d2964f35-f342-42cb-b9e4-6751846df453
-- documenti: https://start.toscana.it/tendering/tenders/051167-2026/view/detail/1
-
-## Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023,  per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita -  CPV 79952000-2
-- ente: UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA' | luogo ISTAT ROMA
-- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE40B11F9F
-- importo: 220.000 € | lotti: 1
-- pubblicato: 14/12/2026 07:00 | scadenza: 22/12/2026 10:30 | primo avvistamento: 2026-12-14
-- esecuzione: evento in loco | parole chiave: eventi, allestiment
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/e92cd02f-3524-45ad-be08-535378a81080
-- documenti: https://uniroma1.ubuy.cineca.it/PortaleAppalti/it/homepage.wp
-
-## SERVIZIO DI PUBBLICHE RELAZIONI, COMUNICAZIONE E GESTIONE DEI RAPPORTI CON I MEDIA IN GERMANIA ED AUSTRIA
-- ente: TRENTINO SVILUPPO S.P.A. | luogo ISTAT TRENTO
-- tipologia: BANDI | procedura: Aperta | CIG: BDD9C60B16
-- importo: 492.000 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 18/12/2026 07:00 | scadenza: 22/12/2026 11:00 | primo avvistamento: 2026-12-18
-- esecuzione: da remoto | parole chiave: comunicazione, promozion
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/7e792ebc-8fdf-4af1-8c58-99d521b8183d
-- documenti: https://sicopat2.provincia.tn.it/trasparenza-fe/#/procedura?uuid=e1db6c6f-b41c-43de-88ae-c1accc926ba0
+## Servizi di segreteria organizzativa, comunicazione e organizzazione convegni
+- ente: COMUNE DI BAGNOLI IRPINO | luogo ISTAT BAGNOLI IRPINO
+- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE6D72C290
+- importo: 36.885 € | lotti: 1
+- pubblicato: 23/12/2026 07:00 | scadenza: 23/12/2026 14:00 | primo avvistamento: 2026-12-23
+- esecuzione: evento in loco | parole chiave: comunicazione, eventi
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/d3ebb4b4-804b-4adb-9527-12684f8428af
+- documenti: https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129977
 
 ## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
 - ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO

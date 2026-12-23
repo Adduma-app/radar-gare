@@ -1,14 +1,162 @@
 {
  "stato": {
-  "aggiornato": "2026-12-22T10:19",
-  "letti_oggi": 79,
+  "aggiornato": "2026-12-23T10:10",
+  "letti_oggi": 96,
   "nuovi_oggi": 15,
-  "aperte_pertinenti": 14,
-  "esiti_pertinenti": 214,
-  "scartati_oggi": 20,
+  "aperte_pertinenti": 12,
+  "esiti_pertinenti": 218,
+  "scartati_oggi": 22,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:95d2807a-c6c0-4332-b002-0fc499f494a5",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Servizi di organizzazione degli eventi annuali First Playable e Italian Video Game Awards",
+   "descrizione": "Servizi di organizzazione degli eventi annuali First Playable e Italian Video Game Awards",
+   "ente": "FONDAZIONE SISTEMA TOSCANA",
+   "cf_ente": "05468660484",
+   "luogo_istat": "FIRENZE",
+   "luogo_nuts": "Firenze",
+   "importo": 180000.0,
+   "lotti": 1,
+   "cig": [
+    "BBC0AFABEC"
+   ],
+   "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-23T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/95d2807a-c6c0-4332-b002-0fc499f494a5",
+   "link_documenti": "https://www.fondazionesistematoscana.it/trasparenza/amministrazione-trasparente/",
+   "link_ted": null,
+   "aggiudicatari": [
+    "IIDEA - ITALIA INTERACTIVE & DIGITAL ENTERTAINMENT ASSOCIATION"
+   ],
+   "valore_aggiudicato": 180000.0,
+   "kw_score": 5,
+   "kw_trovate": [
+    "video",
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-23"
+  },
+  {
+   "id": "anac:ae55973e-86ea-4e1f-9279-8a43b9bd000d",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Affidamento diretto sottosoglia comunitaria in esclusiva, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023 senza previa pubblicazione di bando di gara, per l’affidamento del servizio per allestimento di un’area espositiva e dei servizi annessi, per la partecipazione con una collettiva della Regione Siciliana alla manifestazione “K BIS 2027 ” Exhibition, Las Vegas , Febbraio 2-4 , 2027 – CAR 35833- Art. 55 “Attività promozionale” Legge Regionale 127/90 Cap. 342525 “",
+   "descrizione": "Affidamento diretto sottosoglia comunitaria in esclusiva, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023 senza previa pubblicazione di bando di gara, per l’affidamento del servizio per allestimento di un’area espositiva e dei servizi annessi, per la partecipazione con una collettiva della Regione Siciliana alla manifestazione “K BIS 2027 ” Exhibition, Las Vegas , Febbraio 2-4 , 2027 – CAR 35833- Art. 55 “Attività promozionale” Legge Regionale 127/90 Cap. 342525 “",
+   "ente": "REGIONE SICILIANA",
+   "cf_ente": "80012000826",
+   "luogo_istat": "PALERMO",
+   "luogo_nuts": "Palermo",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE7469FB14"
+   ],
+   "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-23T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/ae55973e-86ea-4e1f-9279-8a43b9bd000d",
+   "link_documenti": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8729",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 5,
+   "kw_trovate": [
+    "promozion",
+    "manifestazion",
+    "allestiment"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-23"
+  },
+  {
+   "id": "anac:041faae5-d557-49f2-a9bf-fad61dbc26fe",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "PROGETTO AMORE@TERNI XMAS 2026  LA MAGIA DELLE PICCOLE COSE ROMANTICHE” PROCEDURA NEGOZIATA . CON IL CRITERIO DELL'OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA (OEPV) BASE MIGLIOR RAPPORTO QUALITÀ/PREZZO",
+   "descrizione": "PROGETTO AMORE@TERNI XMAS 2026  LA MAGIA DELLE PICCOLE COSE ROMANTICHE” PROCEDURA NEGOZIATA . CON IL CRITERIO DELL'OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA (OEPV) BASE MIGLIOR RAPPORTO QUALITÀ/PREZZO",
+   "ente": "COMUNE DI TERNI",
+   "cf_ente": "00175660554",
+   "luogo_istat": "TERNI",
+   "luogo_nuts": "Terni",
+   "importo": 188418.43,
+   "lotti": 1,
+   "cig": [
+    "BDA3A2CAD9"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-23T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/041faae5-d557-49f2-a9bf-fad61dbc26fe",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/aperta/rdo-evoluta/f06af3bb43e6bf93",
+   "link_ted": null,
+   "aggiudicatari": [
+    "EVENTI.COM SNC DI BARBAROSSA ANDREA"
+   ],
+   "valore_aggiudicato": 175174.08,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-23"
+  },
+  {
+   "id": "anac:f3985c3e-c77c-449a-b050-ced5185a91eb",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Allestimento spazi espositivi in musei comunali",
+   "descrizione": "Allestimento spazi espositivi in musei comunali",
+   "ente": "COMUNE DI CIVIDALE DEL FRIULI",
+   "cf_ente": "00512830308",
+   "luogo_istat": "CIVIDALE DEL FRIULI",
+   "luogo_nuts": "Udine",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE430EAB3E"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-23T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/f3985c3e-c77c-449a-b050-ced5185a91eb",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/db8a3fbec53e2996",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 4,
+   "kw_trovate": [
+    "eventi",
+    "allestiment"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-23"
+  },
   {
    "id": "anac:645b4cb3-aa49-4be0-a691-69b5c7c2210b",
    "fonte": "ANAC PVL",
