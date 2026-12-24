@@ -1,16 +1,16 @@
 [
  {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-23T07:00:00.918+00:00",
-  "dataScadenza": null,
+  "codiceScheda": "P7_1_3",
+  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+  "dataPubblicazione": "2026-12-24T07:00:00.866+00:00",
+  "dataScadenza": "2027-01-08T20:00:00.000+00:00",
   "templates": [
    {
     "template": {
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "RICHIESTA OFFERTA ECONOMICA per AFFIDAMENTO DIRETTO DI SERVIZI ad oggetto: A199.s ”Servizio di Pubblicazione avvisi di avvio procedimento espropriativo su quotidiani”"
+      "descrizione": "AUDIOVISUAL DESK SERVICES” FOR THE ITALIAN TRADE AGENCY (ITA) – LOS ANGELES OFFICE 2027 – 11 months."
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "91278030373",
-          "denominazione_amministrazione": "AGENZIA REGIONALE PER LA SICUREZZA TERRITORIALE E LA PROTEZIONE CIVILE"
+          "codice_fiscale": "12020391004",
+          "denominazione_amministrazione": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE"
          }
         ]
        }
@@ -27,23 +27,29 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@12002834"
+        "documenti_di_gara_link": "https://ice.traspare.com/announcements/19463"
        }
       },
       {
        "name": "SEZ. C - Oggetto",
        "items": [
         {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "B8819CCDE3",
+         "tipo_oggetto": "lotto",
+         "cig": "BE7506B0C2",
          "natura_principale": "Servizi",
-         "descrizione": "RICHIESTA OFFERTA ECONOMICA per AFFIDAMENTO DIRETTO DI SERVIZI ad oggetto: A199.s ”Servizio di Pubblicazione avvisi di avvio procedimento espropriativo su quotidiani”",
-         "cpv": "Servizi pubblicitari",
-         "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@12002834",
-         "luogo_nuts": "Forlì-Cesena",
-         "luogo_istat": "FORLI'",
-         "data_stipula_contratto": "2025-11-26T00:00:00Z",
-         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
+         "descrizione": "AUDIOVISUAL DESK SERVICES” FOR THE ITALIAN TRADE AGENCY (ITA) – LOS ANGELES OFFICE 2027 – 11 months.",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "valore_complessivo_stimato": 118849.39,
+         "documenti_di_gara_link": "https://ice.traspare.com/announcements/19463",
+         "luogo_nuts": "Roma",
+         "luogo_istat": "ROMA",
+         "termine_invito": "2027-01-08T21:00:00+01:00",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
         }
        ]
       }
@@ -52,17 +58,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "466ec86d-adb4-434c-982c-0cc692180b05",
-  "count": 45.0,
-  "paginationToken": "CLLbSBoJKRYhs6GiAQAAGgJgARoGEICAgPgHIg5aDGsqHHRxS9c1YVCCzA==",
+  "idAvviso": "7f8777db-5a71-4c95-afd2-5aaccfd88824",
+  "count": 55.0,
+  "paginationToken": "CO+xSRoJKeJ82aaiAQAAGgJgARoGEICAgPgHIg5aDGsq+m0ePYXYsQ9QIg==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "fb778204-cd91-4048-b551-45a219d4746f",
+  "idAppalto": "379fd835-a1f1-4c26-b478-918a4bb37e69",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-22T07:45:08.000+00:00",
-  "dataCreazione": "2026-12-22T06:45:08.918+00:00",
+  "dataPCP": "2026-12-22T23:32:13.000+00:00",
+  "dataCreazione": "2026-12-22T22:32:13.867+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -72,9 +78,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-23T07:00:00.873+00:00",
+  "codiceScheda": "AD2_25",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-24T07:00:00.829+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -82,7 +88,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Servizio di social media strategy e creazione di contenuti a supporto della comunicazione di eventi culturali e attività istituzionale del Consiglio regionale della Valle d'Aosta per l'anno 2026"
+      "descrizione": "affidamento in esclusiva, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023  per l’affidamento del servizio per la realizzazione di una collettiva della Regione Siciliana alla rassegna “VICENZA ORO I ED. 2027”"
      },
      "sections": [
       {
@@ -90,8 +96,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "91000930072",
-          "denominazione_amministrazione": "CONSIGLIO REGIONALE DELLA VALLE D'AOSTA"
+          "codice_fiscale": "80012000826",
+          "denominazione_amministrazione": "REGIONE SICILIANA"
          }
         ]
        }
@@ -99,7 +105,8 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1054450"
+        "documenti_di_gara_link": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8659",
+        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
        }
       },
       {
@@ -107,15 +114,31 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "B9A5630837",
+         "cig": "BE795BA2BE",
          "natura_principale": "Servizi",
-         "descrizione": "Servizio di social media strategy e creazione di contenuti a supporto della comunicazione di eventi culturali e attività istituzionale del Consiglio regionale della Valle d'Aosta per l'anno 2026",
-         "cpv": "Servizi pubblicitari e di marketing",
-         "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=1054450",
-         "luogo_nuts": "Valle d'Aosta/Vallée d'Aoste",
-         "luogo_istat": "AOSTA",
-         "data_stipula_contratto": "2025-12-31T00:00:00Z",
-         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
+         "descrizione": "affidamento in esclusiva, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023  per l’affidamento del servizio per la realizzazione di una collettiva della Regione Siciliana alla rassegna “VICENZA ORO I ED. 2027”",
+         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+         "documenti_di_gara_link": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8659",
+         "luogo_nuts": "Palermo",
+         "luogo_istat": "PALERMO",
+         "valore_affidamento": 162468.73,
+         "aggiudicatari_ad": [
+          {
+           "importo": 162468.73,
+           "soggetti": [
+            {
+             "codice_fiscale": "00139440408",
+             "denominazione": "ITALIAN EXHIBITION GROUP SPA"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
         }
        ]
       }
@@ -124,17 +147,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "bc60a961-71e2-4ab2-a369-0d4f2a5e9420",
-  "count": 45.0,
-  "paginationToken": "CIH3SBoJKekgs6GiAQAAGgJgARoGEICAgPgHIg5aDGsqfjTc6OYiajMoFg==",
+  "idAvviso": "b83d2826-6eb2-4cca-bf79-c9ff133e9992",
+  "count": 55.0,
+  "paginationToken": "CMDkSBoJKb182aaiAQAAGgJgARoGEICAgPgHIg5aDGsrvz3EmUV85KFpCg==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "8a8020a5-ba0b-4f6d-bd55-de8d5eb89e7c",
+  "idAppalto": "aa0028c8-fae1-476d-91ac-6379c5ecf668",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-22T14:42:12.000+00:00",
-  "dataCreazione": "2026-12-22T13:42:12.873+00:00",
+  "dataPCP": "2026-12-23T13:31:57.000+00:00",
+  "dataCreazione": "2026-12-23T12:31:57.830+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -144,9 +167,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-23T07:00:00.716+00:00",
+  "codiceScheda": "A2_32",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-24T07:00:00.697+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -154,7 +177,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Affidamento diretto, tramite trattativa diretta del Sistema per gli Acquisti Telematici dell’Emilia-Romagna (SATER) ai sensi dell’art. 50, co. 1, lettera b) D.Lgs. 36/2023, del servizio di attività di comunicazione del progetto europeo TERRAIN “twinning and engagement in net-zero transport transition” (IPA ADRION 109), programma di finanziamento interreg ipa adrion, grant agreement nr. ipa-adrion 00109, come supporto all’intero consorzio nell’espletamento delle attività di comunicazione di progetto a livello internazionale."
+      "descrizione": "Gestione commerciale e operativa, per 24 mesi, degli spazi pubblicitari interni ed esterni degli autobus adibiti al servizio di trasporto pubblico locale nella Provincia di Savona"
      },
      "sections": [
       {
@@ -162,8 +185,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "01232710374",
-          "denominazione_amministrazione": "COMUNE DI BOLOGNA"
+          "codice_fiscale": "01556040093",
+          "denominazione_amministrazione": "TPL LINEA S.R.L."
          }
         ]
        }
@@ -171,7 +194,9 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@10993580"
+        "documenti_di_gara_link": "https://appalti.tpllinea.it/PortaleAppalti/it/procedure/codice/G01957",
+        "accordo_quadro": "Nulla",
+        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
        }
       },
       {
@@ -179,15 +204,32 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "B70108CB52",
+         "cig": "BE0AB8508E",
          "natura_principale": "Servizi",
-         "descrizione": "Affidamento diretto, tramite trattativa diretta del Sistema per gli Acquisti Telematici dell’Emilia-Romagna (SATER) ai sensi dell’art. 50, co. 1, lettera b) D.Lgs. 36/2023, del servizio di attività di comunicazione del progetto europeo TERRAIN “twinning and engagement in net-zero transport transition” (IPA ADRION 109), programma di finanziamento interreg ipa adrion, grant agreement nr. ipa-adrion 00109, come supporto all’intero consorzio nell’espletamento delle attività di comunicazione di progetto a livello internazionale.",
-         "cpv": "Servizi pubblicitari e di marketing",
-         "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@10993580",
-         "luogo_nuts": "Bologna",
-         "luogo_istat": "BOLOGNA",
-         "data_stipula_contratto": "2025-09-10T00:00:00Z",
-         "motivazione_modifica": "Necessità di modifiche dovute a circostante non prevedibili da un committente diligente."
+         "descrizione": "Gestione commerciale e operativa, per 24 mesi, degli spazi pubblicitari interni ed esterni degli autobus adibiti al servizio di trasporto pubblico locale nella Provincia di Savona",
+         "cpv": "Servizi di gestione pubblicitaria",
+         "valore_complessivo_stimato": 135000.0,
+         "luogo_nuts": "Savona",
+         "luogo_istat": "SAVONA",
+         "valore_offerta_vincente": 143000.0,
+         "accordo_quadro": "Nulla",
+         "aggiudicatari": [
+          {
+           "importo": 143000.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "00378690101",
+             "denominazione": "Questapubblicità"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
         }
        ]
       }
@@ -196,17 +238,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "5f3e4011-5b41-472a-9fc8-9264d5bd6319",
-  "count": 45.0,
-  "paginationToken": "CMiNSRoJKUwgs6GiAQAAGgJgARoGEICAgPgHIg5aDGsqU9CDe4KAuISWNA==",
+  "idAvviso": "8ed42ee1-51e7-43f3-a6c7-dcfe3617a3b3",
+  "count": 55.0,
+  "paginationToken": "CMroSBoJKTl82aaiAQAAGgJgARoGEICAgPgHIg5aDGsrzuPJFWagnTeY2g==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "0ff92937-bbaf-4e64-8f46-530ec771d231",
+  "idAppalto": "85c9d225-0b0a-4b44-b41c-6c484c31578b",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-22T11:41:20.000+00:00",
-  "dataCreazione": "2026-12-22T10:41:20.716+00:00",
+  "dataPCP": "2026-12-23T14:38:43.000+00:00",
+  "dataCreazione": "2026-12-23T13:38:43.698+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

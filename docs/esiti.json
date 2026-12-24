@@ -1,14 +1,164 @@
 {
  "stato": {
-  "aggiornato": "2026-12-23T10:10",
-  "letti_oggi": 96,
-  "nuovi_oggi": 15,
-  "aperte_pertinenti": 12,
-  "esiti_pertinenti": 218,
-  "scartati_oggi": 22,
+  "aggiornato": "2026-12-24T10:27",
+  "letti_oggi": 113,
+  "nuovi_oggi": 10,
+  "aperte_pertinenti": 11,
+  "esiti_pertinenti": 222,
+  "scartati_oggi": 29,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:c838e3fb-bfa6-4f1c-8ce8-a7e25ec30f7d",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Sipario Sociale 2026 - Avviso pubblico per l’utilizzo di risorse con forme di Democrazia Partecipata.",
+   "descrizione": "Sipario Sociale 2026 - Avviso pubblico per l’utilizzo di risorse con forme di Democrazia Partecipata.",
+   "ente": "COMUNE DI PALERMO",
+   "cf_ente": "80016350821",
+   "luogo_istat": "PALERMO",
+   "luogo_nuts": "Palermo",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE78EE3DC2"
+   ],
+   "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-24T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/c838e3fb-bfa6-4f1c-8ce8-a7e25ec30f7d",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/bbf0a76f69965753",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 3,
+   "kw_trovate": [
+    "social"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-24"
+  },
+  {
+   "id": "anac:1aa392ec-ccef-4db5-8f7b-68fabd902ba8",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Procedura aperta europea, ai sensi degli artt. 70 e 71 del D.Lgs 36/2023, come modificato dal D.Lgs 209/2024, per l'affidamento, con lo strumento dell'accordo quadro con un unico operatore economico, ai sensi dell'art. 59 del D.Lgs 36/2023, dei servizi finalizzati a rafforzare le attività di promozione di reputazione e immagine dell'ateneo da parte dell'ufficio stampa, comunicazione istituzionale",
+   "descrizione": "Procedura aperta europea, ai sensi degli artt. 70 e 71 del D.Lgs 36/2023, come modificato dal D.Lgs 209/2024, per l'affidamento, con lo strumento dell'accordo quadro con un unico operatore economico, ai sensi dell'art. 59 del D.Lgs 36/2023, dei servizi finalizzati a rafforzare le attività di promozione di reputazione e immagine dell'ateneo da parte dell'ufficio stampa, comunicazione istituzionale e digitale nonché dei servizi di progettazione, pianificazione e realizzazione del Piano di comunicazione integrata per il consolidamento del marchio UMS e la promozione dell'offerta formativa UMS, per gli a.a. 2026/2027 e 2027/2028, per un periodo biennale, con possibilità di rinnovo per ulteriori due anni, e per un importo posto a base di gara pari a euro 187.978,70 IVA esclusa",
+   "ente": "UNIVERSITA DEGLI STUDI DI FERRARA",
+   "cf_ente": "80007370382",
+   "luogo_istat": "FERRARA",
+   "luogo_nuts": "Ferrara",
+   "importo": 563936.1,
+   "lotti": 1,
+   "cig": [
+    "BB34FDB0FC"
+   ],
+   "cpv": "Servizi pubblicitari e di marketing",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-24T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/1aa392ec-ccef-4db5-8f7b-68fabd902ba8",
+   "link_documenti": "https://unife.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G10063",
+   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:896761-2026:TEXT:IT:HTML",
+   "aggiudicatari": [
+    "Kitchen Società Cooperativa"
+   ],
+   "valore_aggiudicato": 172940.0,
+   "kw_score": 11,
+   "kw_trovate": [
+    "marchio",
+    "comunicazione",
+    "promozion",
+    "pubblicit",
+    "marketing",
+    "ufficio stampa"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-24"
+  },
+  {
+   "id": "anac:b1ab6a83-34a8-4d51-a2fd-326866f695b4",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO EX ART. 76, CO. 2, LETT. B), NN. 1 E 2 D.LGS 36/2023, PER L'AFFIDAMENTO DEL SERVIZIO DI ORGANIZZAZIONE DELLE MANIFESTAZIONI DI CAPODANNO NELLA CITTA' DI CATANZARO DEL 31 DICEMBRE 2026 NELL'AMBITO DELL'INIZIATIVA REGIONALE \"CAPODANNO CALABRESE STRAORDINARIO CON RADIO 2\". ",
+   "descrizione": "PROCEDURA NEGOZIATA SENZA PREVIA PUBBLICAZIONE DI UN BANDO EX ART. 76, CO. 2, LETT. B), NN. 1 E 2 D.LGS 36/2023, PER L'AFFIDAMENTO DEL SERVIZIO DI ORGANIZZAZIONE DELLE MANIFESTAZIONI DI CAPODANNO NELLA CITTA' DI CATANZARO DEL 31 DICEMBRE 2026 NELL'AMBITO DELL'INIZIATIVA REGIONALE \"CAPODANNO CALABRESE STRAORDINARIO CON RADIO 2\". ",
+   "ente": "AMMINISTRAZIONE COMUNALE DI CATANZARO",
+   "cf_ente": "00129520797",
+   "luogo_istat": "CATANZARO",
+   "luogo_nuts": "Catanzaro",
+   "importo": 445000.0,
+   "lotti": 1,
+   "cig": [
+    "BE6B0EB120"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-24T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/b1ab6a83-34a8-4d51-a2fd-326866f695b4",
+   "link_documenti": "https://gare-comunecatanzaro.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G03495",
+   "link_ted": null,
+   "aggiudicatari": [
+    "ESSE CONCERTI - S.R.L."
+   ],
+   "valore_aggiudicato": 444555.0,
+   "kw_score": 3,
+   "kw_trovate": [
+    "eventi",
+    "manifestazion"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": true,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-24"
+  },
+  {
+   "id": "anac:f37d7e79-6192-45fc-b193-d4d8292058b5",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Progetto Cartellone degli Eventi Metropolitani 2026 - 2027 - Eventi 2026",
+   "descrizione": "Progetto Cartellone degli Eventi Metropolitani 2026 - 2027 - Eventi 2026",
+   "ente": "COMUNE DI LETTERE",
+   "cf_ente": "82009070630",
+   "luogo_istat": "LETTERE",
+   "luogo_nuts": "ITALIA",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE7B2B7EBB"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-24T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/f37d7e79-6192-45fc-b193-d4d8292058b5",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/15473ed35f7f1183",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-24"
+  },
   {
    "id": "anac:95d2807a-c6c0-4332-b002-0fc499f494a5",
    "fonte": "ANAC PVL",

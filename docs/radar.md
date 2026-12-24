@@ -1,14 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-23T10:10
-Letti oggi 96, nuovi 15, gare aperte pertinenti 12. Errori: 0
-
-## Servizi di segreteria organizzativa, comunicazione e organizzazione convegni
-- ente: COMUNE DI BAGNOLI IRPINO | luogo ISTAT BAGNOLI IRPINO
-- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE6D72C290
-- importo: 36.885 € | lotti: 1
-- pubblicato: 23/12/2026 07:00 | scadenza: 23/12/2026 14:00 | primo avvistamento: 2026-12-23
-- esecuzione: evento in loco | parole chiave: comunicazione, eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/d3ebb4b4-804b-4adb-9527-12684f8428af
-- documenti: https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129977
+# Radar gare Adduma, aggiornato 2026-12-24T10:27
+Letti oggi 113, nuovi 10, gare aperte pertinenti 11. Errori: 0
 
 ## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
 - ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
@@ -36,6 +27,15 @@ Letti oggi 96, nuovi 15, gare aperte pertinenti 12. Errori: 0
 - esecuzione: evento in loco | parole chiave: eventi, allestiment
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/6715024b-c36a-48f8-ae22-a2d6c456c65d
 - documenti: https://procurement.sportesalute.eu/portalegare/index.php/bandi
+
+## AUDIOVISUAL DESK SERVICES” FOR THE ITALIAN TRADE AGENCY (ITA) – LOS ANGELES OFFICE 2027 – 11 months.
+- ente: ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE | luogo ISTAT ROMA
+- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE7506B0C2
+- importo: 118.849 € | lotti: 1
+- pubblicato: 24/12/2026 07:00 | scadenza: 08/01/2027 20:00 | primo avvistamento: 2026-12-24
+- esecuzione: da remoto | parole chiave: pubblicit, marketing
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/7f8777db-5a71-4c95-afd2-5aaccfd88824
+- documenti: https://ice.traspare.com/announcements/19463
 
 ## PROCEDURA APERTA PER LA PROGETTAZIONE E LA REALIZZAZIONE DI CAMPAGNA DI COMUNICAZIONE
 - ente: SERVIZI ECOLOGICI INTEGRATI TOSCANA - SOCIETA' A RESPONSABILITA' LIMITATA | luogo ISTAT SIENA
@@ -93,15 +93,6 @@ LOTTO 2: AQ DEI SERVIZI DI CREATIVITA' E CONTENUTI MULTIMEDIALI DI INVITALIA
 - esecuzione: trasferta breve | parole chiave: video, filmat, documentari, riprese
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/73b355fe-fe34-4ebc-960e-8a3b26583523
 - documenti: https://www.bandi-altoadige.it/tendering/tenders/072034-2026/view/detail/1
-
-## AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE, FINALIZZATA ALL'AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023, PER L'ACQUISIZIONE DI PROPOSTE PROGETTUALI RELATIVE AL COMPARTO ARTISTICO PER IL CONCERTO DI FINE ANNO 2026 A MATERA.
-- ente: COMUNE DI MATERA | luogo ISTAT n.d.
-- tipologia: AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI | procedura: n.d. | CIG: n.d.
-- importo: n.d. | lotti: 1
-- pubblicato: 23/11/2026 07:00 | scadenza: n.d. | primo avvistamento: 2026-11-23
-- esecuzione: evento in loco | parole chiave: eventi, manifestazion
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/2e0f7883-3a14-4d71-aa6b-5e98c5b0d77f
-- documenti: https://gare.comune.matera.it/PortaleAppalti/it/procedure/codice/G01748
 
 ## Avviso pubblico per la costituzione del nuovo elenco dei fornitori e dei prestatori di servizi di Alfa , su piattaforma telematica "Traspare", ai sensi dell’art. 50, comma 2, del d.lgs. 36/2023.
 - ente: AGENZIA REGIONALE PER IL LAVORO, LA FORMAZIONE E L'ACCREDITAMENTO | luogo ISTAT n.d.

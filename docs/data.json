@@ -1,50 +1,14 @@
 {
  "stato": {
-  "aggiornato": "2026-12-23T10:10",
-  "letti_oggi": 96,
-  "nuovi_oggi": 15,
-  "aperte_pertinenti": 12,
-  "esiti_pertinenti": 218,
-  "scartati_oggi": 22,
+  "aggiornato": "2026-12-24T10:27",
+  "letti_oggi": 113,
+  "nuovi_oggi": 10,
+  "aperte_pertinenti": 11,
+  "esiti_pertinenti": 222,
+  "scartati_oggi": 29,
   "errori": []
  },
  "gare": [
-  {
-   "id": "anac:d3ebb4b4-804b-4adb-9527-12684f8428af",
-   "fonte": "ANAC PVL",
-   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-   "titolo": "Servizi di segreteria organizzativa, comunicazione e organizzazione convegni",
-   "descrizione": "Servizi di segreteria organizzativa, comunicazione e organizzazione convegni",
-   "ente": "COMUNE DI BAGNOLI IRPINO",
-   "cf_ente": "00133870642",
-   "luogo_istat": "BAGNOLI IRPINO",
-   "luogo_nuts": "Avellino",
-   "importo": 36885.21,
-   "lotti": 1,
-   "cig": [
-    "BE6D72C290"
-   ],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": null,
-   "pubblicazione": "2026-12-23T07:00",
-   "scadenza": "2026-12-23T14:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/d3ebb4b4-804b-4adb-9527-12684f8428af",
-   "link_documenti": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=129977",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 4,
-   "kw_trovate": [
-    "comunicazione",
-    "eventi"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-12-23"
-  },
   {
    "id": "anac:7908a559-ceb0-41e6-8f6b-fce19607e414",
    "fonte": "ANAC PVL",
@@ -153,6 +117,42 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-11-25"
+  },
+  {
+   "id": "anac:7f8777db-5a71-4c95-afd2-5aaccfd88824",
+   "fonte": "ANAC PVL",
+   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+   "titolo": "AUDIOVISUAL DESK SERVICES” FOR THE ITALIAN TRADE AGENCY (ITA) – LOS ANGELES OFFICE 2027 – 11 months.",
+   "descrizione": "AUDIOVISUAL DESK SERVICES” FOR THE ITALIAN TRADE AGENCY (ITA) – LOS ANGELES OFFICE 2027 – 11 months.",
+   "ente": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
+   "cf_ente": "12020391004",
+   "luogo_istat": "ROMA",
+   "luogo_nuts": "Roma",
+   "importo": 118849.39,
+   "lotti": 1,
+   "cig": [
+    "BE7506B0C2"
+   ],
+   "cpv": "Servizi pubblicitari e di marketing",
+   "procedura": null,
+   "pubblicazione": "2026-12-24T07:00",
+   "scadenza": "2027-01-08T20:00",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/7f8777db-5a71-4c95-afd2-5aaccfd88824",
+   "link_documenti": "https://ice.traspare.com/announcements/19463",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 4,
+   "kw_trovate": [
+    "pubblicit",
+    "marketing"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "da remoto",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-24"
   },
   {
    "id": "anac:4e446dc3-d97d-4cc8-bf1a-e591da161ab9",
@@ -375,40 +375,6 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-12-03"
-  },
-  {
-   "id": "anac:2e0f7883-3a14-4d71-aa6b-5e98c5b0d77f",
-   "fonte": "ANAC PVL",
-   "tipologia": "AVVISI_DI_PRE-INFORMAZIONE_INFORMATIVI",
-   "titolo": "AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE, FINALIZZATA ALL'AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023, PER L'ACQUISIZIONE DI PROPOSTE PROGETTUALI RELATIVE AL COMPARTO ARTISTICO PER IL CONCERTO DI FINE ANNO 2026 A MATERA.",
-   "descrizione": "AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE, FINALIZZATA ALL'AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023, PER L'ACQUISIZIONE DI PROPOSTE PROGETTUALI RELATIVE AL COMPARTO ARTISTICO PER IL CONCERTO DI FINE ANNO 2026 A MATERA.",
-   "ente": "COMUNE DI MATERA",
-   "cf_ente": "80002870774",
-   "luogo_istat": null,
-   "luogo_nuts": null,
-   "importo": null,
-   "lotti": 1,
-   "cig": [],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": null,
-   "pubblicazione": "2026-11-23T07:00",
-   "scadenza": null,
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/2e0f7883-3a14-4d71-aa6b-5e98c5b0d77f",
-   "link_documenti": "https://gare.comune.matera.it/PortaleAppalti/it/procedure/codice/G01748",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 3,
-   "kw_trovate": [
-    "eventi",
-    "manifestazion"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-23"
   },
   {
    "id": "anac:8dd82edb-29f6-4d1e-910a-a0a3665ff732",
