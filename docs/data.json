@@ -1,11 +1,11 @@
 {
  "stato": {
-  "aggiornato": "2026-12-24T10:27",
-  "letti_oggi": 113,
-  "nuovi_oggi": 10,
-  "aperte_pertinenti": 11,
+  "aggiornato": "2026-12-25T10:39",
+  "letti_oggi": 101,
+  "nuovi_oggi": 0,
+  "aperte_pertinenti": 10,
   "esiti_pertinenti": 222,
-  "scartati_oggi": 29,
+  "scartati_oggi": 25,
   "errori": []
  },
  "gare": [
@@ -265,42 +265,6 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-12-21"
-  },
-  {
-   "id": "anac:7a46bcc4-d9cf-4696-8b9d-5e2c5842e7f4",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "Premio FVGreen",
-   "descrizione": "GARA EUROPEA A PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI ORGANIZZAZIONE DELL'EVENTO DENOMINATO “PREMIO FVGREEN”",
-   "ente": "REGIONE AUTONOMA FRIULI VENEZIA GIULIA",
-   "cf_ente": "80014930327",
-   "luogo_istat": "TRIESTE",
-   "luogo_nuts": "Trieste",
-   "importo": 543000.0,
-   "lotti": 1,
-   "cig": [
-    "BDE8A6CC5D"
-   ],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-11-24T07:00",
-   "scadenza": "2027-01-20T11:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/7a46bcc4-d9cf-4696-8b9d-5e2c5842e7f4",
-   "link_documenti": "https://eappalti-sat.regione.fvg.it/Application/CustomDoc/DettaglioProcedura.asp?ID=349586",
-   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:814015-2026:TEXT:IT:HTML",
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 4,
-   "kw_trovate": [
-    "evento",
-    "eventi"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": true,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-24"
   },
   {
    "id": "anac:42e7ebf7-4e05-4cfa-8e73-190ee83cc49f",

@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-24T10:27
-Letti oggi 113, nuovi 10, gare aperte pertinenti 11. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-25T10:39
+Letti oggi 101, nuovi 0, gare aperte pertinenti 10. Errori: 0
 
 ## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
 - ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
@@ -66,15 +66,6 @@ LOTTO 2: AQ DEI SERVIZI DI CREATIVITA' E CONTENUTI MULTIMEDIALI DI INVITALIA
 - esecuzione: evento in loco | parole chiave: eventi, manifestazion
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/c5a388e4-fbca-4ae5-b6e4-08f57fb9cda4
 - documenti: https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06564
-
-## Premio FVGreen
-- ente: REGIONE AUTONOMA FRIULI VENEZIA GIULIA | luogo ISTAT TRIESTE
-- tipologia: BANDI | procedura: Aperta | CIG: BDE8A6CC5D
-- importo: 543.000 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 24/11/2026 07:00 | scadenza: 20/01/2027 11:00 | primo avvistamento: 2026-11-24
-- esecuzione: evento in loco | parole chiave: evento, eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/7a46bcc4-d9cf-4696-8b9d-5e2c5842e7f4
-- documenti: https://eappalti-sat.regione.fvg.it/Application/CustomDoc/DettaglioProcedura.asp?ID=349586
 
 ## Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo
 - ente: UNIVERSITA' DEGLI STUDI DI BERGAMO | luogo ISTAT BERGAMO
