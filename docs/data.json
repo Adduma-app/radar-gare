@@ -1,11 +1,11 @@
 {
  "stato": {
-  "aggiornato": "2026-12-25T10:39",
-  "letti_oggi": 101,
+  "aggiornato": "2026-12-26T10:06",
+  "letti_oggi": 87,
   "nuovi_oggi": 0,
-  "aperte_pertinenti": 10,
+  "aperte_pertinenti": 9,
   "esiti_pertinenti": 222,
-  "scartati_oggi": 25,
+  "scartati_oggi": 20,
   "errori": []
  },
  "gare": [
@@ -79,44 +79,6 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-12-05"
-  },
-  {
-   "id": "anac:6715024b-c36a-48f8-ae22-a2d6c456c65d",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.",
-   "descrizione": "PROCEDURA TELEMATICA APERTA PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON DUE OPERATORI ECONOMICI, AI SENSI DELL’ARTICOLO 59, COMMA 4, LETTERA A), DEL D.LGS. 36/2023, AVENTE AD OGGETTO IL SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.",
-   "ente": "SPORT E SALUTE S.P.A.",
-   "cf_ente": "07207761003",
-   "luogo_istat": "ROMA",
-   "luogo_nuts": "Roma",
-   "importo": 10881600.0,
-   "lotti": 1,
-   "cig": [
-    "BDEEC93BD2"
-   ],
-   "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-11-25T07:00",
-   "scadenza": "2027-01-07T11:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/6715024b-c36a-48f8-ae22-a2d6c456c65d",
-   "link_documenti": "https://procurement.sportesalute.eu/portalegare/index.php/bandi",
-   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:814430-2026:TEXT:IT:HTML",
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 2,
-   "kw_trovate": [
-    "eventi",
-    "allestiment"
-   ],
-   "kw_escluse": [
-    "noleggio"
-   ],
-   "esecuzione": "evento in loco",
-   "fuori_taglia": true,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-25"
   },
   {
    "id": "anac:7f8777db-5a71-4c95-afd2-5aaccfd88824",

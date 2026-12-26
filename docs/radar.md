@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-25T10:39
-Letti oggi 101, nuovi 0, gare aperte pertinenti 10. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-26T10:06
+Letti oggi 87, nuovi 0, gare aperte pertinenti 9. Errori: 0
 
 ## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
 - ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
@@ -18,15 +18,6 @@ Letti oggi 101, nuovi 0, gare aperte pertinenti 10. Errori: 0
 - esecuzione: evento in loco | parole chiave: eventi
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/08b29e4d-e59b-4d6b-98c7-59d32bcd2eb6
 - documenti: https://appalti.acisport.it/PortaleAppalti/it/procedure/codice/G01317
-
-## SERVIZIO DI NOLEGGIO DI ALLESTIMENTI TEMPORANEI PER EVENTI, ANCHE DI CARATTERE NON SPORTIVO, DA ESEGUIRSI SU TUTTO IL TERRITORIO NAZIONALE.
-- ente: SPORT E SALUTE S.P.A. | luogo ISTAT ROMA
-- tipologia: BANDI | procedura: Aperta | CIG: BDEEC93BD2
-- importo: 10.881.600 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 25/11/2026 07:00 | scadenza: 07/01/2027 11:00 | primo avvistamento: 2026-11-25
-- esecuzione: evento in loco | parole chiave: eventi, allestiment
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/6715024b-c36a-48f8-ae22-a2d6c456c65d
-- documenti: https://procurement.sportesalute.eu/portalegare/index.php/bandi
 
 ## AUDIOVISUAL DESK SERVICES” FOR THE ITALIAN TRADE AGENCY (ITA) – LOS ANGELES OFFICE 2027 – 11 months.
 - ente: ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE | luogo ISTAT ROMA
