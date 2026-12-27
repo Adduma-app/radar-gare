@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-26T10:06
-Letti oggi 87, nuovi 0, gare aperte pertinenti 9. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-27T10:22
+Letti oggi 78, nuovi 0, gare aperte pertinenti 9. Errori: 0
 
 ## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
 - ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
