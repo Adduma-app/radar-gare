@@ -1,16 +1,16 @@
 [
  {
-  "codiceScheda": "P7_1_3",
-  "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-  "dataPubblicazione": "2026-12-24T07:00:00.866+00:00",
-  "dataScadenza": "2027-01-08T20:00:00.000+00:00",
+  "codiceScheda": "P1_16",
+  "tipologia": "BANDI",
+  "dataPubblicazione": "2026-12-28T07:00:00.938+00:00",
+  "dataScadenza": "2027-02-17T11:00:00.000+00:00",
   "templates": [
    {
     "template": {
      "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "AUDIOVISUAL DESK SERVICES” FOR THE ITALIAN TRADE AGENCY (ITA) – LOS ANGELES OFFICE 2027 – 11 months."
+      "link_eform_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:900481-2026:TEXT:IT:HTML",
+      "titolo": "PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI GESTIONE DELLO SPORTELLO POLIFUNZIONALE UNITA SERVIZI INFORMATIVI",
+      "descrizione": "PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI GESTIONE DELLO SPORTELLO POLIFUNZIONALE UNITA SERVIZI INFORMATIVI"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "12020391004",
-          "denominazione_amministrazione": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE"
+          "codice_fiscale": "00606620409",
+          "denominazione_amministrazione": "COMUNE DI FORLI'"
          }
         ]
        }
@@ -27,7 +27,11 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://ice.traspare.com/announcements/19463"
+        "documenti_di_gara_link": "https://portaleappalti.comune.forli.fc.it/PortaleAppalti/it/procedure/codice/G01946",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Aperta",
+        "asta_elettronica": "false"
        }
       },
       {
@@ -35,15 +39,21 @@
        "items": [
         {
          "tipo_oggetto": "lotto",
-         "cig": "BE7506B0C2",
+         "cig": "BE7824002B",
          "natura_principale": "Servizi",
-         "descrizione": "AUDIOVISUAL DESK SERVICES” FOR THE ITALIAN TRADE AGENCY (ITA) – LOS ANGELES OFFICE 2027 – 11 months.",
-         "cpv": "Servizi pubblicitari e di marketing",
-         "valore_complessivo_stimato": 118849.39,
-         "documenti_di_gara_link": "https://ice.traspare.com/announcements/19463",
-         "luogo_nuts": "Roma",
-         "luogo_istat": "ROMA",
-         "termine_invito": "2027-01-08T21:00:00+01:00",
+         "descrizione": "PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI GESTIONE DELLO SPORTELLO POLIFUNZIONALE UNITA SERVIZI INFORMATIVI",
+         "cpv": "Servizi di pubbliche relazioni",
+         "valore_complessivo_stimato": 2689985.4,
+         "documenti_di_gara_link": "https://portaleappalti.comune.forli.fc.it/PortaleAppalti/it/procedure/codice/G01946",
+         "luogo_nuts": "Forlì-Cesena",
+         "luogo_istat": "FORLI'",
+         "durata_contratto": "36",
+         "asta_elettronica": "false",
+         "criteri_aggiudicazione": "Qualità",
+         "termine_ricezione": "2027-02-17+01:00",
+         "durata": "36",
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
          "categorie": [
           {
            "codice": "FS",
@@ -58,21 +68,21 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "7f8777db-5a71-4c95-afd2-5aaccfd88824",
-  "count": 37.0,
-  "paginationToken": "COe5SRoJKeJ82aaiAQAAGgJgARoGEICAgPgHIg5aDGsq+m0ePYXYsQ9QIg==",
+  "idAvviso": "6805efab-b574-4568-b6c3-81195ead240c",
+  "count": 39.0,
+  "paginationToken": "CMPrSRoJKSrtcruiAQAAGgJgARoGEICAgPgHIg5aDGsskfH0iGNZj2ec/w==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "379fd835-a1f1-4c26-b478-918a4bb37e69",
+  "idAppalto": "0632624d-d45e-49ab-9e89-4ed4fb3517cd",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-22T23:32:13.000+00:00",
-  "dataCreazione": "2026-12-22T22:32:13.867+00:00",
+  "dataPCP": "2026-12-23T23:00:00.000+00:00",
+  "dataCreazione": "2026-12-24T03:30:57.938+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
-  "codiceEform": null,
+  "codiceEform": "16",
   "stato": "NON_VERIFICATO",
   "ambiente": null,
   "categorie": null
@@ -80,7 +90,7 @@
  {
   "codiceScheda": "AD2_25",
   "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-24T07:00:00.829+00:00",
+  "dataPubblicazione": "2026-12-28T07:00:00.293+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -88,7 +98,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "affidamento in esclusiva, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023  per l’affidamento del servizio per la realizzazione di una collettiva della Regione Siciliana alla rassegna “VICENZA ORO I ED. 2027”"
+      "descrizione": "Procedura di affidamento, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023 senza previa pubblicazione di bando di gara, dei servizi per la realizzazione di una collettiva regionale a “Marca” Bologna  13/14 gennaio 2027 con n. 46 imprese siciliane"
      },
      "sections": [
       {
@@ -105,7 +115,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8659",
+        "documenti_di_gara_link": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8764",
         "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
        }
       },
@@ -114,21 +124,21 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE795BA2BE",
+         "cig": "BE7C153D14",
          "natura_principale": "Servizi",
-         "descrizione": "affidamento in esclusiva, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023  per l’affidamento del servizio per la realizzazione di una collettiva della Regione Siciliana alla rassegna “VICENZA ORO I ED. 2027”",
+         "descrizione": "Procedura di affidamento, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023 senza previa pubblicazione di bando di gara, dei servizi per la realizzazione di una collettiva regionale a “Marca” Bologna  13/14 gennaio 2027 con n. 46 imprese siciliane",
          "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "documenti_di_gara_link": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8659",
+         "documenti_di_gara_link": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8764",
          "luogo_nuts": "Palermo",
          "luogo_istat": "PALERMO",
-         "valore_affidamento": 162468.73,
+         "valore_affidamento": 286730.0,
          "aggiudicatari_ad": [
           {
-           "importo": 162468.73,
+           "importo": 286730.0,
            "soggetti": [
             {
-             "codice_fiscale": "00139440408",
-             "denominazione": "ITALIAN EXHIBITION GROUP SPA"
+             "codice_fiscale": "00312600372",
+             "denominazione": "BOLOGNAFIERE SPA"
             }
            ]
           }
@@ -147,17 +157,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "b83d2826-6eb2-4cca-bf79-c9ff133e9992",
-  "count": 37.0,
-  "paginationToken": "CMDkSBoJKb182aaiAQAAGgJgARoGEICAgPgHIg5aDGsrvz3EmUV85KFpCg==",
+  "idAvviso": "d0a7645f-a71b-46b1-ae98-15a0d52e31db",
+  "count": 39.0,
+  "paginationToken": "COvaSRoJKaXqcruiAQAAGgJgARoGEICAgPgHIg5aDGss31XTJ8CBu0tP9Q==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "aa0028c8-fae1-476d-91ac-6379c5ecf668",
+  "idAppalto": "4acfc515-560c-49e8-b32d-d2837d3bbf1e",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-23T13:31:57.000+00:00",
-  "dataCreazione": "2026-12-23T12:31:57.830+00:00",
+  "dataPCP": "2026-12-24T10:01:09.000+00:00",
+  "dataCreazione": "2026-12-24T09:01:09.294+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -167,9 +177,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "A2_32",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-24T07:00:00.697+00:00",
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-28T07:00:00.248+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -177,7 +187,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Gestione commerciale e operativa, per 24 mesi, degli spazi pubblicitari interni ed esterni degli autobus adibiti al servizio di trasporto pubblico locale nella Provincia di Savona"
+      "descrizione": "L’AFFIDAMENTO DIRETTO DEL SERVIZIO DI AFFISSIONE E DEAFFISIONE NONCHÉ LA MANUTENZIONE DEGLI IMPIANTI AFFISSIONISTICI RELATIVI AL SERVIZIO DI PUBBLICHE AFFISSIONI COMUNALE PER GLI ANNI 2025 E 2026 CON OPZIONE DI RINNOVO PER PARI PERIODO\r\nL'OPERATORE DOVRA' INDICARE NELL'OFFERTA LA PERCENTUALE DI AGGIO PROPOSTA , CHE DOVRA' ESSERE INFERIORE AL 78% (AGGIO MASSIMO POSTO A BASE D'ASTA E SOGGETTO A RIBASSO) COME PREVISTO ALL'ART.5 DELL' AVVISO"
      },
      "sections": [
       {
@@ -185,8 +195,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "01556040093",
-          "denominazione_amministrazione": "TPL LINEA S.R.L."
+          "codice_fiscale": "00105450076",
+          "denominazione_amministrazione": "COMUNE DI CHATILLON"
          }
         ]
        }
@@ -194,9 +204,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://appalti.tpllinea.it/PortaleAppalti/it/procedure/codice/G01957",
-        "accordo_quadro": "Nulla",
-        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
+        "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=732390"
        }
       },
       {
@@ -204,32 +212,15 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE0AB8508E",
+         "cig": "B4FB0C5109",
          "natura_principale": "Servizi",
-         "descrizione": "Gestione commerciale e operativa, per 24 mesi, degli spazi pubblicitari interni ed esterni degli autobus adibiti al servizio di trasporto pubblico locale nella Provincia di Savona",
-         "cpv": "Servizi di gestione pubblicitaria",
-         "valore_complessivo_stimato": 135000.0,
-         "luogo_nuts": "Savona",
-         "luogo_istat": "SAVONA",
-         "valore_offerta_vincente": 143000.0,
-         "accordo_quadro": "Nulla",
-         "aggiudicatari": [
-          {
-           "importo": 143000.0,
-           "soggetti": [
-            {
-             "codice_fiscale": "00378690101",
-             "denominazione": "Questapubblicità"
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
+         "descrizione": "L’AFFIDAMENTO DIRETTO DEL SERVIZIO DI AFFISSIONE E DEAFFISIONE NONCHÉ LA MANUTENZIONE DEGLI IMPIANTI AFFISSIONISTICI RELATIVI AL SERVIZIO DI PUBBLICHE AFFISSIONI COMUNALE PER GLI ANNI 2025 E 2026 CON OPZIONE DI RINNOVO PER PARI PERIODO\r\nL'OPERATORE DOVRA' INDICARE NELL'OFFERTA LA PERCENTUALE DI AGGIO PROPOSTA , CHE DOVRA' ESSERE INFERIORE AL 78% (AGGIO MASSIMO POSTO A BASE D'ASTA E SOGGETTO A RIBASSO) COME PREVISTO ALL'ART.5 DELL' AVVISO",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=732390",
+         "luogo_nuts": "Valle d'Aosta/Vallée d'Aoste",
+         "luogo_istat": "CHÂTILLON",
+         "data_stipula_contratto": "2025-01-01T00:00:00Z",
+         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
         }
        ]
       }
@@ -238,17 +229,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "8ed42ee1-51e7-43f3-a6c7-dcfe3617a3b3",
-  "count": 37.0,
-  "paginationToken": "CMroSBoJKTl82aaiAQAAGgJgARoGEICAgPgHIg5aDGsrzuPJFWagnTeY2g==",
+  "idAvviso": "2f95cb5b-64a9-47d0-9850-b590e8e6be4d",
+  "count": 39.0,
+  "paginationToken": "CIaySRoJKXjqcruiAQAAGgJgARoGEICAgPgHIg5aDGss7cX02ZxdLYzEKw==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "85c9d225-0b0a-4b44-b41c-6c484c31578b",
+  "idAppalto": "b475a368-0cab-4746-bcdc-0cf04da97959",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-23T14:38:43.000+00:00",
-  "dataCreazione": "2026-12-23T13:38:43.698+00:00",
+  "dataPCP": "2026-12-24T11:02:45.000+00:00",
+  "dataCreazione": "2026-12-24T10:02:45.249+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

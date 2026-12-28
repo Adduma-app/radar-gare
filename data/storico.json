@@ -15239,5 +15239,188 @@
   "pertinente": true,
   "motivo_scarto": null,
   "primo_avvistamento": "2026-12-24"
+ },
+ "anac:baf3abab-025b-49e2-a99d-4be15be11511": {
+  "id": "anac:baf3abab-025b-49e2-a99d-4be15be11511",
+  "fonte": "ANAC PVL",
+  "tipologia": "RISULTATI",
+  "titolo": "Affidamento ai sensi dell'art. 76, comma 2, lett. b), n. 1 del D.Lgs. 36/2023 per la realizzazione dello spettacolo per i festeggiamenti di Capodanno",
+  "descrizione": "Affidamento ai sensi dell'art. 76, comma 2, lett. b), n. 1 del D.Lgs. 36/2023 per la realizzazione dello spettacolo per i festeggiamenti di Capodanno",
+  "ente": "COMUNE DI PARMA",
+  "cf_ente": "00162210348",
+  "luogo_istat": "PARMA",
+  "luogo_nuts": "Parma",
+  "importo": 156000.0,
+  "lotti": 1,
+  "cig": [
+   "BE57430151"
+  ],
+  "cpv": "Servizi di organizzazione di eventi culturali",
+  "procedura": "Negoziata senza previa indizione di gara",
+  "pubblicazione": "2026-12-28T07:00",
+  "scadenza": null,
+  "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/baf3abab-025b-49e2-a99d-4be15be11511",
+  "link_documenti": "https://intercenter.regione.emilia-romagna.it/trovabando/BANDO_GARA_PORTALE@19508003",
+  "link_ted": null,
+  "aggiudicatari": [
+   "CAOS ORGANIZZAZIONE SPETTACOLI S.R.L."
+  ],
+  "valore_aggiudicato": 156000.0,
+  "kw_score": 2,
+  "kw_trovate": [
+   "eventi"
+  ],
+  "kw_escluse": [],
+  "esecuzione": "evento in loco",
+  "fuori_taglia": false,
+  "pertinente": true,
+  "motivo_scarto": null,
+  "primo_avvistamento": "2026-12-28"
+ },
+ "anac:924e1de4-492e-436b-b34d-e926854f52d7": {
+  "id": "anac:924e1de4-492e-436b-b34d-e926854f52d7",
+  "fonte": "ANAC PVL",
+  "tipologia": "RISULTATI",
+  "titolo": "Affidamento diretto del servizio di promozione turistica Conferenza 51 Japan week Palermo - Bilancio report dati, analisi flussi destagionalizzazione e passaggio testimone internazionale verso Lodz 2027",
+  "descrizione": "Affidamento diretto del servizio di promozione turistica Conferenza 51 Japan week Palermo - Bilancio report dati, analisi flussi destagionalizzazione e passaggio testimone internazionale verso Lodz 2027",
+  "ente": "COMUNE DI PALERMO",
+  "cf_ente": "80016350821",
+  "luogo_istat": "PALERMO",
+  "luogo_nuts": "Palermo",
+  "importo": null,
+  "lotti": 1,
+  "cig": [
+   "BE7B9F9C01"
+  ],
+  "cpv": "Servizi di organizzazione di eventi",
+  "procedura": "Altra procedura a fase unica",
+  "pubblicazione": "2026-12-28T07:00",
+  "scadenza": null,
+  "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/924e1de4-492e-436b-b34d-e926854f52d7",
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/3466a005b1a75442",
+  "link_ted": null,
+  "aggiudicatari": [],
+  "valore_aggiudicato": null,
+  "kw_score": 4,
+  "kw_trovate": [
+   "promozion",
+   "eventi"
+  ],
+  "kw_escluse": [],
+  "esecuzione": "evento in loco",
+  "fuori_taglia": false,
+  "pertinente": true,
+  "motivo_scarto": null,
+  "primo_avvistamento": "2026-12-28"
+ },
+ "anac:98d364f3-7dee-4016-a2cf-d9f377100409": {
+  "id": "anac:98d364f3-7dee-4016-a2cf-d9f377100409",
+  "fonte": "ANAC PVL",
+  "tipologia": "BANDI",
+  "titolo": "SERVIZI DI OPERATION ED EVENT MANAGEMENT NEL CONTESTO DELLA PARTECIPAZIONE ITALIANA A GREEN×EXPO 2027 YOKOHAMA",
+  "descrizione": "GARA A PROCEDURA APERTA PER SERVIZI DI OPERATION ED EVENT MANAGEMENT NEL CONTESTO DELLA PARTECIPAZIONE ITALIANA A GREEN×EXPO 2027 YOKOHAMA",
+  "ente": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE",
+  "cf_ente": "12020391004",
+  "luogo_istat": "ROMA",
+  "luogo_nuts": "Roma",
+  "importo": 2213819.28,
+  "lotti": 1,
+  "cig": [
+   "BE751729C8"
+  ],
+  "cpv": "Servizi di organizzazione di eventi",
+  "procedura": "Aperta",
+  "pubblicazione": "2026-12-28T07:00",
+  "scadenza": "2027-02-01T03:00",
+  "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/98d364f3-7dee-4016-a2cf-d9f377100409",
+  "link_documenti": "https://ice.traspare.com/announcements?status=2",
+  "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:902807-2026:TEXT:IT:HTML",
+  "aggiudicatari": [],
+  "valore_aggiudicato": null,
+  "kw_score": 2,
+  "kw_trovate": [
+   "eventi"
+  ],
+  "kw_escluse": [],
+  "esecuzione": "evento in loco",
+  "fuori_taglia": true,
+  "pertinente": true,
+  "motivo_scarto": null,
+  "primo_avvistamento": "2026-12-28"
+ },
+ "anac:e1a518ae-7a52-4a92-a124-e2e4a0e58988": {
+  "id": "anac:e1a518ae-7a52-4a92-a124-e2e4a0e58988",
+  "fonte": "ANAC PVL",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "titolo": "Riprese video e interviste per documentario sulla creazione di Egitto Immersivo",
+  "descrizione": "Riprese video e interviste per documentario sulla creazione di Egitto Immersivo",
+  "ente": "FONDAZIONE MUSEO DELLE ANTICHITA' EGIZIE DI TORINO",
+  "cf_ente": "97656000011",
+  "luogo_istat": "TORINO",
+  "luogo_nuts": "Torino",
+  "importo": null,
+  "lotti": 1,
+  "cig": [
+   "BD5BAD6E0D"
+  ],
+  "cpv": "Servizi di produzione di film e video",
+  "procedura": null,
+  "pubblicazione": "2026-12-28T07:00",
+  "scadenza": null,
+  "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/e1a518ae-7a52-4a92-a124-e2e4a0e58988",
+  "link_documenti": "https://eprocurement.maggiolicloud.it/PortaleAppalti/it/procedure/codice/G12613",
+  "link_ted": null,
+  "aggiudicatari": [],
+  "valore_aggiudicato": null,
+  "kw_score": 8,
+  "kw_trovate": [
+   "video",
+   "documentari",
+   "riprese"
+  ],
+  "kw_escluse": [],
+  "esecuzione": "trasferta breve",
+  "fuori_taglia": false,
+  "pertinente": true,
+  "motivo_scarto": null,
+  "primo_avvistamento": "2026-12-28"
+ },
+ "anac:23cc9992-a61e-4817-9b8b-d4d7d0203cf3": {
+  "id": "anac:23cc9992-a61e-4817-9b8b-d4d7d0203cf3",
+  "fonte": "ANAC PVL",
+  "tipologia": "RISULTATI",
+  "titolo": "servizio di acquisto e noleggio attrezzature per teatro",
+  "descrizione": "servizio di acquisto e noleggio attrezzature per teatro",
+  "ente": "COMUNE DI SACROFANO",
+  "cf_ente": "80199310584",
+  "luogo_istat": "SACROFANO",
+  "luogo_nuts": "Roma",
+  "importo": null,
+  "lotti": 1,
+  "cig": [
+   "BE7CBB8105"
+  ],
+  "cpv": "Servizi cinematografici e videoservizi",
+  "procedura": "Altra procedura a fase unica",
+  "pubblicazione": "2026-12-28T07:00",
+  "scadenza": null,
+  "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/23cc9992-a61e-4817-9b8b-d4d7d0203cf3",
+  "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/0cb7bbc04909fb67",
+  "link_ted": null,
+  "aggiudicatari": [],
+  "valore_aggiudicato": null,
+  "kw_score": 4,
+  "kw_trovate": [
+   "video",
+   "grafic"
+  ],
+  "kw_escluse": [
+   "noleggio"
+  ],
+  "esecuzione": "trasferta breve",
+  "fuori_taglia": false,
+  "pertinente": true,
+  "motivo_scarto": null,
+  "primo_avvistamento": "2026-12-28"
  }
 }
