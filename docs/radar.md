@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-28T11:38
-Letti oggi 82, nuovi 5, gare aperte pertinenti 9. Errori: 0
+# Radar gare Adduma, aggiornato 2026-12-29T11:05
+Letti oggi 83, nuovi 11, gare aperte pertinenti 10. Errori: 0
 
 ## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
 - ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
@@ -63,6 +63,15 @@ Letti oggi 82, nuovi 5, gare aperte pertinenti 9. Errori: 0
 - esecuzione: evento in loco | parole chiave: eventi
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/98d364f3-7dee-4016-a2cf-d9f377100409
 - documenti: https://ice.traspare.com/announcements?status=2
+
+## Gara europea a procedura telematica aperta per l'appalto del servizio integrato di promozione istituzionale turistica e marketing della destinazione &#171;Fano Terra di Mare&#187; del Comune di Fano, per 36 mesi, con opzione di rinnovo per ulteriori 36 mesi.
+- ente: COMUNE DI FANO | luogo ISTAT FANO
+- tipologia: BANDI | procedura: Aperta | CIG: BE7BD999D1
+- importo: 572.459 € (FUORI TAGLIA) | lotti: 1
+- pubblicato: 29/12/2026 07:00 | scadenza: 05/02/2027 10:00 | primo avvistamento: 2026-12-29
+- esecuzione: da remoto | parole chiave: promozion, marketing
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/8400c525-86b4-449c-bc56-a5bbf35d8edf
+- documenti: https://fano.tuttogare.it/gare/dettaglio.php?codice=2457
 
 ## AP406 Accordo quadro riprese video
 - ente: GALLERIA DI BASE DEL BRENNERO BBT SE | luogo ISTAT BOLZANO/BOZEN

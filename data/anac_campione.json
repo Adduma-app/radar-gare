@@ -1,16 +1,16 @@
 [
  {
-  "codiceScheda": "P1_16",
-  "tipologia": "BANDI",
-  "dataPubblicazione": "2026-12-28T07:00:00.938+00:00",
-  "dataScadenza": "2027-02-17T11:00:00.000+00:00",
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-29T07:00:00.985+00:00",
+  "dataScadenza": null,
   "templates": [
    {
     "template": {
      "metadata": {
-      "link_eform_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:900481-2026:TEXT:IT:HTML",
-      "titolo": "PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI GESTIONE DELLO SPORTELLO POLIFUNZIONALE UNITA SERVIZI INFORMATIVI",
-      "descrizione": "PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI GESTIONE DELLO SPORTELLO POLIFUNZIONALE UNITA SERVIZI INFORMATIVI"
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "Attività di progettazione grafica di calendari"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "00606620409",
-          "denominazione_amministrazione": "COMUNE DI FORLI'"
+          "codice_fiscale": "00300650256",
+          "denominazione_amministrazione": "AZIENDA ULSS N. 1 DOLOMITI"
          }
         ]
        }
@@ -27,39 +27,21 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://portaleappalti.comune.forli.fc.it/PortaleAppalti/it/procedure/codice/G01946",
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Aperta",
-        "asta_elettronica": "false"
+        "documenti_di_gara_link": "https://www.aulss1.veneto.it/"
        }
       },
       {
        "name": "SEZ. C - Oggetto",
        "items": [
         {
-         "tipo_oggetto": "lotto",
-         "cig": "BE7824002B",
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "B43DD629B7",
          "natura_principale": "Servizi",
-         "descrizione": "PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI GESTIONE DELLO SPORTELLO POLIFUNZIONALE UNITA SERVIZI INFORMATIVI",
-         "cpv": "Servizi di pubbliche relazioni",
-         "valore_complessivo_stimato": 2689985.4,
-         "documenti_di_gara_link": "https://portaleappalti.comune.forli.fc.it/PortaleAppalti/it/procedure/codice/G01946",
-         "luogo_nuts": "Forlì-Cesena",
-         "luogo_istat": "FORLI'",
-         "durata_contratto": "36",
-         "asta_elettronica": "false",
-         "criteri_aggiudicazione": "Qualità",
-         "termine_ricezione": "2027-02-17+01:00",
-         "durata": "36",
-         "accordo_quadro": "Nulla",
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
+         "descrizione": "Attività di progettazione di calendari della sicurezza",
+         "cpv": "Servizi di progettazione grafica",
+         "documenti_di_gara_link": "https://www.aulss1.veneto.it/",
+         "luogo_istat": "BELLUNO",
+         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
         }
        ]
       }
@@ -68,29 +50,29 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "6805efab-b574-4568-b6c3-81195ead240c",
-  "count": 39.0,
-  "paginationToken": "CMPrSRoJKSrtcruiAQAAGgJgARoGEICAgPgHIg5aDGsskfH0iGNZj2ec/w==",
+  "idAvviso": "dae46061-61c5-49b4-a7f4-9e500dfa1a1d",
+  "count": 42.0,
+  "paginationToken": "COmOShoJKVlJmcCiAQAAGgJgARoGEICAgPgHIg5aDGsyjiHSIfdRxWTRmA==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "0632624d-d45e-49ab-9e89-4ed4fb3517cd",
+  "idAppalto": "a23fc182-85f3-4db2-b419-48a386ea17cf",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-23T23:00:00.000+00:00",
-  "dataCreazione": "2026-12-24T03:30:57.938+00:00",
+  "dataPCP": "2026-12-28T17:28:17.000+00:00",
+  "dataCreazione": "2026-12-28T16:28:17.985+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
-  "codiceEform": "16",
+  "codiceEform": null,
   "stato": "NON_VERIFICATO",
   "ambiente": null,
   "categorie": null
  },
  {
-  "codiceScheda": "AD2_25",
+  "codiceScheda": "A2_29",
   "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-28T07:00:00.293+00:00",
+  "dataPubblicazione": "2026-12-29T07:00:00.930+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -98,7 +80,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Procedura di affidamento, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023 senza previa pubblicazione di bando di gara, dei servizi per la realizzazione di una collettiva regionale a “Marca” Bologna  13/14 gennaio 2027 con n. 46 imprese siciliane"
+      "descrizione": "servizio di allestimento della mostra La città nel tempio"
      },
      "sections": [
       {
@@ -106,8 +88,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "80012000826",
-          "denominazione_amministrazione": "REGIONE SICILIANA"
+          "codice_fiscale": "93028470651",
+          "denominazione_amministrazione": "PARCHI ARCHEOLOGICI DI PAESTUM E VELIA"
          }
         ]
        }
@@ -115,7 +97,9 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8764",
+        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-evoluta/d1119c1784dd24db",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
         "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
        }
       },
@@ -124,21 +108,23 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE7C153D14",
+         "cig": "BD24BD096D",
          "natura_principale": "Servizi",
-         "descrizione": "Procedura di affidamento, ai sensi dell'art. 76 comma 2 lett.b) del D.Lgs. n. 36/2023 senza previa pubblicazione di bando di gara, dei servizi per la realizzazione di una collettiva regionale a “Marca” Bologna  13/14 gennaio 2027 con n. 46 imprese siciliane",
+         "descrizione": "6609185 - lotto 1",
          "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "documenti_di_gara_link": "https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=8764",
-         "luogo_nuts": "Palermo",
-         "luogo_istat": "PALERMO",
-         "valore_affidamento": 286730.0,
-         "aggiudicatari_ad": [
+         "valore_complessivo_stimato": 428994.48,
+         "luogo_nuts": "Salerno",
+         "luogo_istat": "CAPACCIO PAESTUM",
+         "valore_offerta_vincente": 416124.65,
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
           {
-           "importo": 286730.0,
+           "importo": 416124.65,
            "soggetti": [
             {
-             "codice_fiscale": "00312600372",
-             "denominazione": "BOLOGNAFIERE SPA"
+             "codice_fiscale": "03873640100",
+             "denominazione": "ETT S.P.A."
             }
            ]
           }
@@ -157,17 +143,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "d0a7645f-a71b-46b1-ae98-15a0d52e31db",
-  "count": 39.0,
-  "paginationToken": "COvaSRoJKaXqcruiAQAAGgJgARoGEICAgPgHIg5aDGss31XTJ8CBu0tP9Q==",
+  "idAvviso": "ff7fc3ed-6e16-41da-90c7-e23d21157933",
+  "count": 42.0,
+  "paginationToken": "COaKShoJKSJJmcCiAQAAGgJgARoGEICAgPgHIg5aDGsygs3SIfdRxWTPAA==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "4acfc515-560c-49e8-b32d-d2837d3bbf1e",
+  "idAppalto": "1d7c8b69-3d5a-4da6-b920-bfb128aca348",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-24T10:01:09.000+00:00",
-  "dataCreazione": "2026-12-24T09:01:09.294+00:00",
+  "dataPCP": "2026-12-28T16:39:57.000+00:00",
+  "dataCreazione": "2026-12-28T15:39:57.931+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -177,9 +163,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-28T07:00:00.248+00:00",
+  "codiceScheda": "AD2_25",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-29T07:00:00.912+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -187,7 +173,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "L’AFFIDAMENTO DIRETTO DEL SERVIZIO DI AFFISSIONE E DEAFFISIONE NONCHÉ LA MANUTENZIONE DEGLI IMPIANTI AFFISSIONISTICI RELATIVI AL SERVIZIO DI PUBBLICHE AFFISSIONI COMUNALE PER GLI ANNI 2025 E 2026 CON OPZIONE DI RINNOVO PER PARI PERIODO\r\nL'OPERATORE DOVRA' INDICARE NELL'OFFERTA LA PERCENTUALE DI AGGIO PROPOSTA , CHE DOVRA' ESSERE INFERIORE AL 78% (AGGIO MASSIMO POSTO A BASE D'ASTA E SOGGETTO A RIBASSO) COME PREVISTO ALL'ART.5 DELL' AVVISO"
+      "descrizione": "servizio specialistico di supporto alla comunicazione istituzionale"
      },
      "sections": [
       {
@@ -195,8 +181,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "00105450076",
-          "denominazione_amministrazione": "COMUNE DI CHATILLON"
+          "codice_fiscale": "96571050580",
+          "denominazione_amministrazione": "STRUTTURA COMMISSARIALE RICOSTRUZIONE EMILIA-ROMAGNA-TOSCANA-MARCHE"
          }
         ]
        }
@@ -204,7 +190,9 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=732390"
+        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/f63941adede99db0",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
        }
       },
       {
@@ -212,15 +200,32 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "B4FB0C5109",
+         "cig": "BE7FE5122C",
          "natura_principale": "Servizi",
-         "descrizione": "L’AFFIDAMENTO DIRETTO DEL SERVIZIO DI AFFISSIONE E DEAFFISIONE NONCHÉ LA MANUTENZIONE DEGLI IMPIANTI AFFISSIONISTICI RELATIVI AL SERVIZIO DI PUBBLICHE AFFISSIONI COMUNALE PER GLI ANNI 2025 E 2026 CON OPZIONE DI RINNOVO PER PARI PERIODO\r\nL'OPERATORE DOVRA' INDICARE NELL'OFFERTA LA PERCENTUALE DI AGGIO PROPOSTA , CHE DOVRA' ESSERE INFERIORE AL 78% (AGGIO MASSIMO POSTO A BASE D'ASTA E SOGGETTO A RIBASSO) COME PREVISTO ALL'ART.5 DELL' AVVISO",
-         "cpv": "Servizi pubblicitari e di marketing",
-         "documenti_di_gara_link": "https://place-vda.aflink.it//Application/CustomDoc/DettaglioProcedura.asp?ID=732390",
-         "luogo_nuts": "Valle d'Aosta/Vallée d'Aoste",
-         "luogo_istat": "CHÂTILLON",
-         "data_stipula_contratto": "2025-01-01T00:00:00Z",
-         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
+         "descrizione": "servizio specialistico di supporto alla comunicazione istituzionale",
+         "cpv": "Servizi di marketing",
+         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/f63941adede99db0",
+         "luogo_nuts": "ITALIA",
+         "luogo_istat": "ROMA",
+         "valore_affidamento": 26100.0,
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari_ad": [
+          {
+           "importo": 26100.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "03623960360",
+             "denominazione": "MEDIAMENTE COM SRL SEMPLIFICATA"
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
         }
        ]
       }
@@ -229,17 +234,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "2f95cb5b-64a9-47d0-9850-b590e8e6be4d",
-  "count": 39.0,
-  "paginationToken": "CIaySRoJKXjqcruiAQAAGgJgARoGEICAgPgHIg5aDGss7cX02ZxdLYzEKw==",
+  "idAvviso": "9b1ba62e-60fe-49a0-bcb0-a7d1180c937b",
+  "count": 42.0,
+  "paginationToken": "CPLvSBoJKRBJmcCiAQAAGgJgARoGEICAgPgHIg5aDGsyO9JmeguwKCKm3g==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "b475a368-0cab-4746-bcdc-0cf04da97959",
+  "idAppalto": "7a65e891-b346-4c8a-88b5-bae30ff74c7d",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-24T11:02:45.000+00:00",
-  "dataCreazione": "2026-12-24T10:02:45.249+00:00",
+  "dataPCP": "2026-12-28T11:37:06.000+00:00",
+  "dataCreazione": "2026-12-28T10:37:06.913+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
