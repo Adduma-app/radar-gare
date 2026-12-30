@@ -2,7 +2,7 @@
  {
   "codiceScheda": "M2",
   "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-29T07:00:00.985+00:00",
+  "dataPubblicazione": "2026-12-30T07:00:00.857+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -10,7 +10,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Attività di progettazione grafica di calendari"
+      "descrizione": "Ufficio stampa, pubbliche relazioni e media planning in Spagna Annualità 2024-2025”"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "00300650256",
-          "denominazione_amministrazione": "AZIENDA ULSS N. 1 DOLOMITI"
+          "codice_fiscale": "05065320482",
+          "denominazione_amministrazione": "TOSCANA PROMOZIONE TURISTICA"
          }
         ]
        }
@@ -27,7 +27,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.aulss1.veneto.it/"
+        "documenti_di_gara_link": "https://start.toscana.it/"
        }
       },
       {
@@ -35,12 +35,13 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "B43DD629B7",
+         "cig": "B1522FFD37",
          "natura_principale": "Servizi",
-         "descrizione": "Attività di progettazione di calendari della sicurezza",
-         "cpv": "Servizi di progettazione grafica",
-         "documenti_di_gara_link": "https://www.aulss1.veneto.it/",
-         "luogo_istat": "BELLUNO",
+         "descrizione": "Ufficio stampa, pubbliche relazioni e media planning in Spagna Annualità 2024-2025”",
+         "cpv": "Servizi di marketing",
+         "documenti_di_gara_link": "https://start.toscana.it/",
+         "luogo_istat": "FIRENZE",
+         "data_stipula_contratto": "2025-02-21T01:00:00+01:00",
          "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
         }
        ]
@@ -50,17 +51,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "dae46061-61c5-49b4-a7f4-9e500dfa1a1d",
-  "count": 42.0,
-  "paginationToken": "COmOShoJKVlJmcCiAQAAGgJgARoGEICAgPgHIg5aDGsyjiHSIfdRxWTRmA==",
+  "idAvviso": "a08f7dff-be88-43b9-a5c7-0e01ec57be33",
+  "count": 47.0,
+  "paginationToken": "CJmXSRoJKdmkv8WiAQAAGgJgARoGEICAgPgHIg5aDGszt2Dl1W54twlkgw==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "a23fc182-85f3-4db2-b419-48a386ea17cf",
+  "idAppalto": "036855a3-90e6-47b8-b23a-fedd7ec3f179",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-28T17:28:17.000+00:00",
-  "dataCreazione": "2026-12-28T16:28:17.985+00:00",
+  "dataPCP": "2026-12-29T14:36:32.000+00:00",
+  "dataCreazione": "2026-12-29T13:36:32.857+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -70,9 +71,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "A2_29",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-29T07:00:00.930+00:00",
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-30T07:00:00.678+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -80,7 +81,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "servizio di allestimento della mostra La città nel tempio"
+      "descrizione": "Affidamento diretto, con richiesta di offerta, ai sensi dell’art. 50, comma 1, lett. b) Dlgs. 36 2023, del servizio fornitura “Ufficio stampa, pubbliche relazioni e relazioni con il travel trade in Svizzera – 2024 2025” – Progetti Internazionali"
      },
      "sections": [
       {
@@ -88,8 +89,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "93028470651",
-          "denominazione_amministrazione": "PARCHI ARCHEOLOGICI DI PAESTUM E VELIA"
+          "codice_fiscale": "05065320482",
+          "denominazione_amministrazione": "TOSCANA PROMOZIONE TURISTICA"
          }
         ]
        }
@@ -97,10 +98,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-evoluta/d1119c1784dd24db",
-        "accordo_quadro": "Nulla",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Negoziata senza previa indizione di gara"
+        "documenti_di_gara_link": "https://start.toscana.it/"
        }
       },
       {
@@ -108,33 +106,14 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BD24BD096D",
+         "cig": "B1F45A7ACE",
          "natura_principale": "Servizi",
-         "descrizione": "6609185 - lotto 1",
-         "cpv": "Servizi di organizzazione di mostre, fiere e congressi",
-         "valore_complessivo_stimato": 428994.48,
-         "luogo_nuts": "Salerno",
-         "luogo_istat": "CAPACCIO PAESTUM",
-         "valore_offerta_vincente": 416124.65,
-         "accordo_quadro": "Nulla",
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari": [
-          {
-           "importo": 416124.65,
-           "soggetti": [
-            {
-             "codice_fiscale": "03873640100",
-             "denominazione": "ETT S.P.A."
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
+         "descrizione": "Affidamento diretto, con richiesta di offerta, ai sensi dell’art. 50, comma 1, lett. b) Dlgs. 36 2023, del servizio fornitura “Ufficio stampa, pubbliche relazioni e relazioni con il travel trade in Svizzera – 2024 2025” – Progetti Internazionali",
+         "cpv": "Servizi pubblicitari e di marketing",
+         "documenti_di_gara_link": "https://start.toscana.it/",
+         "luogo_istat": "FIRENZE",
+         "data_stipula_contratto": "2026-02-18T01:00:00+01:00",
+         "motivazione_modifica": "Le modifiche non sono sostanziali."
         }
        ]
       }
@@ -143,17 +122,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "ff7fc3ed-6e16-41da-90c7-e23d21157933",
-  "count": 42.0,
-  "paginationToken": "COaKShoJKSJJmcCiAQAAGgJgARoGEICAgPgHIg5aDGsygs3SIfdRxWTPAA==",
+  "idAvviso": "00acf389-6eb4-4499-aeeb-b2c39b0c1e23",
+  "count": 47.0,
+  "paginationToken": "CMyVSRoJKSakv8WiAQAAGgJgARoGEICAgPgHIg5aDGszsh7l1W54twli3w==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "1d7c8b69-3d5a-4da6-b920-bfb128aca348",
+  "idAppalto": "fc5fec77-6959-499d-8764-df6ea3e129bb",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-28T16:39:57.000+00:00",
-  "dataCreazione": "2026-12-28T15:39:57.931+00:00",
+  "dataPCP": "2026-12-29T14:14:06.000+00:00",
+  "dataCreazione": "2026-12-29T13:14:06.678+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
@@ -163,9 +142,9 @@
   "categorie": null
  },
  {
-  "codiceScheda": "AD2_25",
-  "tipologia": "RISULTATI",
-  "dataPubblicazione": "2026-12-29T07:00:00.912+00:00",
+  "codiceScheda": "M2",
+  "tipologia": "MODIFICHE_CONTRATTUALI",
+  "dataPubblicazione": "2026-12-30T07:00:00.471+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -173,7 +152,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "servizio specialistico di supporto alla comunicazione istituzionale"
+      "descrizione": "SERVIZI DI HOST TO HOST, SERVIZI POSTALI E DI POSTALIZZAZIONE DELL'ENTE PER IL PERIODO DAL 01/01/2026 AL 31/12/2026"
      },
      "sections": [
       {
@@ -181,8 +160,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "96571050580",
-          "denominazione_amministrazione": "STRUTTURA COMMISSARIALE RICOSTRUZIONE EMILIA-ROMAGNA-TOSCANA-MARCHE"
+          "codice_fiscale": "00374200715",
+          "denominazione_amministrazione": "PROVINCIA DI FOGGIA"
          }
         ]
        }
@@ -190,9 +169,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/f63941adede99db0",
-        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-        "tipo_procedura_aggiudicazione": "Altra procedura a fase unica"
+        "documenti_di_gara_link": "https://www.provincia.foggia.it/"
        }
       },
       {
@@ -200,32 +177,15 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "BE7FE5122C",
+         "cig": "BA1DB469CB",
          "natura_principale": "Servizi",
-         "descrizione": "servizio specialistico di supporto alla comunicazione istituzionale",
-         "cpv": "Servizi di marketing",
-         "documenti_di_gara_link": "https://www.acquistinretepa.it/bandi/negoziata/rdo-td/f63941adede99db0",
-         "luogo_nuts": "ITALIA",
-         "luogo_istat": "ROMA",
-         "valore_affidamento": 26100.0,
-         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
-         "aggiudicatari_ad": [
-          {
-           "importo": 26100.0,
-           "soggetti": [
-            {
-             "codice_fiscale": "03623960360",
-             "denominazione": "MEDIAMENTE COM SRL SEMPLIFICATA"
-            }
-           ]
-          }
-         ],
-         "categorie": [
-          {
-           "codice": "FS",
-           "descrizione": "FORNITURA DI SERVIZI"
-          }
-         ]
+         "descrizione": "SERVIZI DI HOST TO HOST, SERVIZI POSTALI E DI POSTALIZZAZIONE DELL'ENTE PER IL PERIODO DAL 01/01/2026 AL 31/12/2026",
+         "cpv": "Servizi di stampa e di consegna",
+         "documenti_di_gara_link": "https://www.provincia.foggia.it/",
+         "luogo_nuts": "Foggia",
+         "luogo_istat": "FOGGIA",
+         "data_stipula_contratto": "2026-12-16T13:18:00Z",
+         "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
         }
        ]
       }
@@ -234,17 +194,17 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "9b1ba62e-60fe-49a0-bcb0-a7d1180c937b",
-  "count": 42.0,
-  "paginationToken": "CPLvSBoJKRBJmcCiAQAAGgJgARoGEICAgPgHIg5aDGsyO9JmeguwKCKm3g==",
+  "idAvviso": "a2d7ab57-1dec-4235-8c71-3e4d72fa2aae",
+  "count": 47.0,
+  "paginationToken": "CI2RSRoJKVejv8WiAQAAGgJgARoGEICAgPgHIg5aDGszpgbl1W54twlfSQ==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "7a65e891-b346-4c8a-88b5-bae30ff74c7d",
+  "idAppalto": "35a1420d-b89b-4c24-967f-c9255d206afc",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-28T11:37:06.000+00:00",
-  "dataCreazione": "2026-12-28T10:37:06.913+00:00",
+  "dataPCP": "2026-12-29T13:22:30.000+00:00",
+  "dataCreazione": "2026-12-29T12:22:30.472+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

@@ -1,14 +1,123 @@
 {
  "stato": {
-  "aggiornato": "2026-12-29T11:05",
-  "letti_oggi": 83,
-  "nuovi_oggi": 11,
+  "aggiornato": "2026-12-30T10:49",
+  "letti_oggi": 93,
+  "nuovi_oggi": 7,
   "aperte_pertinenti": 10,
-  "esiti_pertinenti": 231,
-  "scartati_oggi": 21,
+  "esiti_pertinenti": 234,
+  "scartati_oggi": 24,
   "errori": []
  },
  "esiti": [
+  {
+   "id": "anac:f4bbde10-5e32-4d01-b828-36aea69cfeae",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "Partecipazione del Dipartimento alla manifestazione Fruit Logistica 2027 di Berlino. Allestimento Area espositiva.",
+   "descrizione": "Partecipazione del Dipartimento alla manifestazione Fruit Logistica 2027 di Berlino. Allestimento Area espositiva.",
+   "ente": "REGIONE SICILIANA",
+   "cf_ente": "80012000826",
+   "luogo_istat": "PALERMO",
+   "luogo_nuts": "Sicilia",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE868D1522"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/f4bbde10-5e32-4d01-b828-36aea69cfeae",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-cdp/35ff87e5f8d84e37",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 5,
+   "kw_trovate": [
+    "eventi",
+    "manifestazion",
+    "allestiment"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-30"
+  },
+  {
+   "id": "anac:57be7e0f-afdd-40ae-a961-2ca1cfc85bb0",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "AFFIDAMENTO DEL SERVIZIO DI PROGETTAZIONE, PROGRAMMAZIONE E GESTIONE DELLA STAGIONE TEATRALE DEL VERDI DI FORLIMPOPOLI, PER LE STAGIONI 2026/2027 E 2027/2028, CON FACOLTA’ DI RINNOVO CON LE STESSE MODALITA’ PER LA STAGIONE 2028/2029",
+   "descrizione": "AFFIDAMENTO DEL SERVIZIO DI PROGETTAZIONE, PROGRAMMAZIONE E GESTIONE DELLA STAGIONE TEATRALE DEL VERDI DI FORLIMPOPOLI, PER LE STAGIONI 2026/2027 E 2027/2028, CON FACOLTA’ DI RINNOVO CON LE STESSE MODALITA’ PER LA STAGIONE 2028/2029",
+   "ente": "COMUNE DI FORLIMPOPOLI",
+   "cf_ente": "80005790409",
+   "luogo_istat": "FORLIMPOPOLI",
+   "luogo_nuts": "Forlì-Cesena",
+   "importo": 29508.2,
+   "lotti": 1,
+   "cig": [
+    "BDA71B2C9C"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Negoziata senza previa indizione di gara",
+   "pubblicazione": "2026-12-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/57be7e0f-afdd-40ae-a961-2ca1cfc85bb0",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/rdo-evoluta/6c043b4163478669",
+   "link_ted": null,
+   "aggiudicatari": [
+    "TEATRO DELLE FORCHETTE APS"
+   ],
+   "valore_aggiudicato": 19672.13,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-30"
+  },
+  {
+   "id": "anac:dae9acee-39cc-4bd6-b72e-14e0ec8922bf",
+   "fonte": "ANAC PVL",
+   "tipologia": "RISULTATI",
+   "titolo": "laboratori inclusione - Brusciano insieme",
+   "descrizione": "laboratori inclusione - Brusciano insieme",
+   "ente": "COMUNE DI BRUSCIANO",
+   "cf_ente": "84005130632",
+   "luogo_istat": "BRUSCIANO",
+   "luogo_nuts": "Napoli",
+   "importo": null,
+   "lotti": 1,
+   "cig": [
+    "BE8722796B"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": "Altra procedura a fase unica",
+   "pubblicazione": "2026-12-30T07:00",
+   "scadenza": null,
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/dae9acee-39cc-4bd6-b72e-14e0ec8922bf",
+   "link_documenti": "http://www.comune.brusciano.na.it",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 2,
+   "kw_trovate": [
+    "eventi"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-30"
+  },
   {
    "id": "anac:ff7fc3ed-6e16-41da-90c7-e23d21157933",
    "fonte": "ANAC PVL",
