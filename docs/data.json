@@ -1,50 +1,14 @@
 {
  "stato": {
-  "aggiornato": "2026-12-30T10:49",
-  "letti_oggi": 93,
-  "nuovi_oggi": 7,
+  "aggiornato": "2026-12-31T11:02",
+  "letti_oggi": 104,
+  "nuovi_oggi": 10,
   "aperte_pertinenti": 10,
-  "esiti_pertinenti": 234,
-  "scartati_oggi": 24,
+  "esiti_pertinenti": 238,
+  "scartati_oggi": 25,
   "errori": []
  },
  "gare": [
-  {
-   "id": "anac:7908a559-ceb0-41e6-8f6b-fce19607e414",
-   "fonte": "ANAC PVL",
-   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
-   "titolo": "Servizio di promozione del tonnetto striato: Dal mare alla tavola.",
-   "descrizione": "Servizio di promozione del tonnetto striato: Dal mare alla tavola.",
-   "ente": "FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA",
-   "cf_ente": "05059630870",
-   "luogo_istat": "RIPOSTO",
-   "luogo_nuts": "Catania",
-   "importo": 60000.0,
-   "lotti": 1,
-   "cig": [
-    "BDFCC3F048"
-   ],
-   "cpv": "Servizi di gestione pubblicitaria",
-   "procedura": null,
-   "pubblicazione": "2026-11-30T07:00",
-   "scadenza": "2026-12-30T23:59",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/7908a559-ceb0-41e6-8f6b-fce19607e414",
-   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/adi/1f200f21d173bfd3",
-   "link_ted": null,
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 4,
-   "kw_trovate": [
-    "promozion",
-    "pubblicit"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "da remoto",
-   "fuori_taglia": false,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-30"
-  },
   {
    "id": "anac:08b29e4d-e59b-4d6b-98c7-59d32bcd2eb6",
    "fonte": "ANAC PVL",
@@ -115,6 +79,42 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-12-24"
+  },
+  {
+   "id": "anac:6ef26908-e60d-4101-83dc-455c4e72c9e2",
+   "fonte": "ANAC PVL",
+   "tipologia": "INDAGINI_DI_MERCATO_SOTTO_SOGLIA",
+   "titolo": "Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023, per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita - CPV 79952000-2",
+   "descrizione": "Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023, per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita - CPV 79952000-2",
+   "ente": "UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA'",
+   "cf_ente": "80209930587",
+   "luogo_istat": "ROMA",
+   "luogo_nuts": "Roma",
+   "importo": 220000.0,
+   "lotti": 1,
+   "cig": [
+    "BE8D4EECE8"
+   ],
+   "cpv": "Servizi di organizzazione di eventi",
+   "procedura": null,
+   "pubblicazione": "2026-12-31T07:00",
+   "scadenza": "2027-01-09T10:30",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/6ef26908-e60d-4101-83dc-455c4e72c9e2",
+   "link_documenti": "https://www.acquistinretepa.it/bandi/negoziata/adi/055359d2dabc8c04",
+   "link_ted": null,
+   "aggiudicatari": [],
+   "valore_aggiudicato": null,
+   "kw_score": 4,
+   "kw_trovate": [
+    "eventi",
+    "allestiment"
+   ],
+   "kw_escluse": [],
+   "esecuzione": "evento in loco",
+   "fuori_taglia": false,
+   "pertinente": true,
+   "motivo_scarto": null,
+   "primo_avvistamento": "2026-12-31"
   },
   {
    "id": "anac:4e446dc3-d97d-4cc8-bf1a-e591da161ab9",
@@ -335,37 +335,40 @@
    "primo_avvistamento": "2026-12-03"
   },
   {
-   "id": "anac:8dd82edb-29f6-4d1e-910a-a0a3665ff732",
+   "id": "anac:1f72bd5e-4665-4228-aa11-f74b74f66202",
    "fonte": "ANAC PVL",
-   "tipologia": "ELENCHI_OPERATORI_ECONOMICI",
-   "titolo": "Avviso pubblico per la costituzione del nuovo elenco dei fornitori e dei prestatori di servizi di Alfa , su piattaforma telematica \"Traspare\", ai sensi dell’art. 50, comma 2, del d.lgs. 36/2023.",
-   "descrizione": "Avviso pubblico per la costituzione del nuovo elenco dei fornitori e dei prestatori di servizi di Alfa , su piattaforma telematica \"Traspare\", ai sensi dell’art. 50, comma 2, del d.lgs. 36/2023.",
-   "ente": "AGENZIA REGIONALE PER IL LAVORO, LA FORMAZIONE E L'ACCREDITAMENTO",
-   "cf_ente": "02437860998",
-   "luogo_istat": null,
-   "luogo_nuts": null,
-   "importo": null,
+   "tipologia": "BANDI",
+   "titolo": "Gara a procedura aperta ai sensi dell’art. 71 del D.Lgs. 36/2023 per l’affidamento del servizio di pianificazione, gestione ed esecuzione di campagne pubblicitarie degli eventi organizzati e promossi dalla Fondazione AI4I.",
+   "descrizione": "servizio di pianificazione, gestione ed esecuzione di campagne pubblicitarie degli eventi organizzati e promossi dalla Fondazione AI4I",
+   "ente": "ISTITUTO ITALIANO DI TECNOLOGIA",
+   "cf_ente": "97329350587",
+   "luogo_istat": "TORINO",
+   "luogo_nuts": "Torino",
+   "importo": 721500.0,
    "lotti": 1,
-   "cig": [],
-   "cpv": "Servizi di organizzazione di eventi",
-   "procedura": null,
-   "pubblicazione": "2026-11-30T07:00",
-   "scadenza": null,
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/8dd82edb-29f6-4d1e-910a-a0a3665ff732",
-   "link_documenti": "https://www.alfaliguria.it/bandi-e-avvisi/bandi,-avvisi-e-concorsi/avvisi-pubblici.html",
-   "link_ted": null,
+   "cig": [
+    "BE83DC5F21"
+   ],
+   "cpv": "Servizi di campagne pubblicitarie",
+   "procedura": "Aperta",
+   "pubblicazione": "2026-12-31T07:00",
+   "scadenza": "2027-02-05T12:00",
+   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/1f72bd5e-4665-4228-aa11-f74b74f66202",
+   "link_documenti": "https://iit.acquistitelematici.it/",
+   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:908565-2026:TEXT:IT:HTML",
    "aggiudicatari": [],
    "valore_aggiudicato": null,
-   "kw_score": 2,
+   "kw_score": 4,
    "kw_trovate": [
+    "pubblicit",
     "eventi"
    ],
    "kw_escluse": [],
    "esecuzione": "evento in loco",
-   "fuori_taglia": false,
+   "fuori_taglia": true,
    "pertinente": true,
    "motivo_scarto": null,
-   "primo_avvistamento": "2026-11-30"
+   "primo_avvistamento": "2026-12-31"
   }
  ]
 }

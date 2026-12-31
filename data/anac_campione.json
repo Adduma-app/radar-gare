@@ -1,16 +1,16 @@
 [
  {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-30T07:00:00.857+00:00",
-  "dataScadenza": null,
+  "codiceScheda": "P1_16",
+  "tipologia": "BANDI",
+  "dataPubblicazione": "2026-12-31T07:00:00.901+00:00",
+  "dataScadenza": "2027-02-05T12:00:00.000+00:00",
   "templates": [
    {
     "template": {
      "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "Ufficio stampa, pubbliche relazioni e media planning in Spagna Annualità 2024-2025”"
+      "link_eform_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:908565-2026:TEXT:IT:HTML",
+      "titolo": "Gara a procedura aperta ai sensi dell’art. 71 del D.Lgs. 36/2023 per l’affidamento del servizio di pianificazione, gestione ed esecuzione di campagne pubblicitarie degli eventi organizzati e promossi dalla Fondazione AI4I.",
+      "descrizione": "servizio di pianificazione, gestione ed esecuzione di campagne pubblicitarie degli eventi organizzati e promossi dalla Fondazione AI4I"
      },
      "sections": [
       {
@@ -18,8 +18,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "05065320482",
-          "denominazione_amministrazione": "TOSCANA PROMOZIONE TURISTICA"
+          "codice_fiscale": "97329350587",
+          "denominazione_amministrazione": "ISTITUTO ITALIANO DI TECNOLOGIA"
          }
         ]
        }
@@ -27,22 +27,39 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://start.toscana.it/"
+        "documenti_di_gara_link": "https://iit.acquistitelematici.it/",
+        "accordo_quadro": "Nulla",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Aperta",
+        "asta_elettronica": "false"
        }
       },
       {
        "name": "SEZ. C - Oggetto",
        "items": [
         {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "B1522FFD37",
+         "tipo_oggetto": "lotto",
+         "cig": "BE83DC5F21",
          "natura_principale": "Servizi",
-         "descrizione": "Ufficio stampa, pubbliche relazioni e media planning in Spagna Annualità 2024-2025”",
-         "cpv": "Servizi di marketing",
-         "documenti_di_gara_link": "https://start.toscana.it/",
-         "luogo_istat": "FIRENZE",
-         "data_stipula_contratto": "2025-02-21T01:00:00+01:00",
-         "motivazione_modifica": "Modifiche basate su clausole di revisione dei prezzi o opzioni."
+         "descrizione": "servizio di pianificazione, gestione ed esecuzione di campagne pubblicitarie degli eventi organizzati e promossi dalla Fondazione AI4I",
+         "cpv": "Servizi di campagne pubblicitarie",
+         "valore_complessivo_stimato": 721500.0,
+         "documenti_di_gara_link": "https://iit.acquistitelematici.it/",
+         "luogo_nuts": "Torino",
+         "luogo_istat": "TORINO",
+         "durata_contratto": "24",
+         "asta_elettronica": "false",
+         "criteri_aggiudicazione": "Qualità",
+         "termine_ricezione": "2027-02-05+01:00",
+         "durata": "24",
+         "accordo_quadro": "Nulla",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
         }
        ]
       }
@@ -51,21 +68,21 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "a08f7dff-be88-43b9-a5c7-0e01ec57be33",
-  "count": 47.0,
-  "paginationToken": "CJmXSRoJKdmkv8WiAQAAGgJgARoGEICAgPgHIg5aDGszt2Dl1W54twlkgw==",
+  "idAvviso": "1f72bd5e-4665-4228-aa11-f74b74f66202",
+  "count": 52.0,
+  "paginationToken": "CNDmShoJKQUB5sqiAQAAGgJgARoGEICAgPgHIg5aDGs0euiYTOpUpbJPxA==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "036855a3-90e6-47b8-b23a-fedd7ec3f179",
+  "idAppalto": "b4d4d92a-6132-4519-9677-01410558c28e",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-29T14:36:32.000+00:00",
-  "dataCreazione": "2026-12-29T13:36:32.857+00:00",
+  "dataPCP": "2026-12-29T23:00:00.000+00:00",
+  "dataCreazione": "2026-12-30T03:30:48.901+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,
-  "codiceEform": null,
+  "codiceEform": "16",
   "stato": "NON_VERIFICATO",
   "ambiente": null,
   "categorie": null
@@ -73,7 +90,7 @@
  {
   "codiceScheda": "M2",
   "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-30T07:00:00.678+00:00",
+  "dataPubblicazione": "2026-12-31T07:00:00.785+00:00",
   "dataScadenza": null,
   "templates": [
    {
@@ -81,7 +98,7 @@
      "metadata": {
       "link_eform_ted": null,
       "titolo": null,
-      "descrizione": "Affidamento diretto, con richiesta di offerta, ai sensi dell’art. 50, comma 1, lett. b) Dlgs. 36 2023, del servizio fornitura “Ufficio stampa, pubbliche relazioni e relazioni con il travel trade in Svizzera – 2024 2025” – Progetti Internazionali"
+      "descrizione": "RICHIESTA DI OFFERTA FINALIZZATA ALL’AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT.B) DEL D.LGS. 36/2023, DEL SERVIZIO DI COMUNICAZIONE COMPLESSA PER ATTIVITÀ DI PROGETTAZIONE GRAFICA, PRODUZIONE MATERIALI E GESTIONE DEGLI ASPETTI COMUNICATIVI DEGLI EVENTI LEGATI ALLA REDAZIONE DEL NUOVO PIANO STRATEGICO METROPOLITANO DI BOLOGNA"
      },
      "sections": [
       {
@@ -89,8 +106,8 @@
        "fields": {
         "soggetti_sa": [
          {
-          "codice_fiscale": "05065320482",
-          "denominazione_amministrazione": "TOSCANA PROMOZIONE TURISTICA"
+          "codice_fiscale": "03428581205",
+          "denominazione_amministrazione": "CITTA' METROPOLITANA DI BOLOGNA"
          }
         ]
        }
@@ -98,7 +115,7 @@
       {
        "name": "SEZ. B - Dati Generali",
        "fields": {
-        "documenti_di_gara_link": "https://start.toscana.it/"
+        "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@11751575"
        }
       },
       {
@@ -106,85 +123,14 @@
        "items": [
         {
          "tipo_oggetto": "aggiudicazione",
-         "cig": "B1F45A7ACE",
+         "cig": "B81964BC8B",
          "natura_principale": "Servizi",
-         "descrizione": "Affidamento diretto, con richiesta di offerta, ai sensi dell’art. 50, comma 1, lett. b) Dlgs. 36 2023, del servizio fornitura “Ufficio stampa, pubbliche relazioni e relazioni con il travel trade in Svizzera – 2024 2025” – Progetti Internazionali",
-         "cpv": "Servizi pubblicitari e di marketing",
-         "documenti_di_gara_link": "https://start.toscana.it/",
-         "luogo_istat": "FIRENZE",
-         "data_stipula_contratto": "2026-02-18T01:00:00+01:00",
-         "motivazione_modifica": "Le modifiche non sono sostanziali."
-        }
-       ]
-      }
-     ]
-    },
-    "lingua": "it"
-   }
-  ],
-  "idAvviso": "00acf389-6eb4-4499-aeeb-b2c39b0c1e23",
-  "count": 47.0,
-  "paginationToken": "CMyVSRoJKSakv8WiAQAAGgJgARoGEICAgPgHIg5aDGszsh7l1W54twli3w==",
-  "scoreDetails": null,
-  "oscurato": false,
-  "noteOscuramento": null,
-  "idAppalto": "fc5fec77-6959-499d-8764-df6ea3e129bb",
-  "dataPubblicazioneNuovoAvviso": null,
-  "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-29T14:14:06.000+00:00",
-  "dataCreazione": "2026-12-29T13:14:06.678+00:00",
-  "tipo": "avviso",
-  "attivo": true,
-  "nuovoAvviso": null,
-  "codiceEform": null,
-  "stato": "NON_VERIFICATO",
-  "ambiente": null,
-  "categorie": null
- },
- {
-  "codiceScheda": "M2",
-  "tipologia": "MODIFICHE_CONTRATTUALI",
-  "dataPubblicazione": "2026-12-30T07:00:00.471+00:00",
-  "dataScadenza": null,
-  "templates": [
-   {
-    "template": {
-     "metadata": {
-      "link_eform_ted": null,
-      "titolo": null,
-      "descrizione": "SERVIZI DI HOST TO HOST, SERVIZI POSTALI E DI POSTALIZZAZIONE DELL'ENTE PER IL PERIODO DAL 01/01/2026 AL 31/12/2026"
-     },
-     "sections": [
-      {
-       "name": "SEZ. A - Committente",
-       "fields": {
-        "soggetti_sa": [
-         {
-          "codice_fiscale": "00374200715",
-          "denominazione_amministrazione": "PROVINCIA DI FOGGIA"
-         }
-        ]
-       }
-      },
-      {
-       "name": "SEZ. B - Dati Generali",
-       "fields": {
-        "documenti_di_gara_link": "https://www.provincia.foggia.it/"
-       }
-      },
-      {
-       "name": "SEZ. C - Oggetto",
-       "items": [
-        {
-         "tipo_oggetto": "aggiudicazione",
-         "cig": "BA1DB469CB",
-         "natura_principale": "Servizi",
-         "descrizione": "SERVIZI DI HOST TO HOST, SERVIZI POSTALI E DI POSTALIZZAZIONE DELL'ENTE PER IL PERIODO DAL 01/01/2026 AL 31/12/2026",
-         "cpv": "Servizi di stampa e di consegna",
-         "documenti_di_gara_link": "https://www.provincia.foggia.it/",
-         "luogo_nuts": "Foggia",
-         "luogo_istat": "FOGGIA",
-         "data_stipula_contratto": "2026-12-16T13:18:00Z",
+         "descrizione": "RICHIESTA DI OFFERTA FINALIZZATA ALL’AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT.B) DEL D.LGS. 36/2023, DEL SERVIZIO DI COMUNICAZIONE COMPLESSA PER ATTIVITÀ DI PROGETTAZIONE GRAFICA, PRODUZIONE MATERIALI E GESTIONE DEGLI ASPETTI COMUNICATIVI DEGLI EVENTI LEGATI ALLA REDAZIONE DEL NUOVO PIANO STRATEGICO METROPOLITANO DI BOLOGNA",
+         "cpv": "Servizi di progettazione grafica",
+         "documenti_di_gara_link": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@11751575",
+         "luogo_nuts": "Bologna",
+         "luogo_istat": "BOLOGNA",
+         "data_stipula_contratto": "2025-10-17T00:00:00Z",
          "motivazione_modifica": "Necessità di ulteriori lavori, forniture e servizi eseguiti dall'appaltatore originale."
         }
        ]
@@ -194,17 +140,110 @@
     "lingua": "it"
    }
   ],
-  "idAvviso": "a2d7ab57-1dec-4235-8c71-3e4d72fa2aae",
-  "count": 47.0,
-  "paginationToken": "CI2RSRoJKVejv8WiAQAAGgJgARoGEICAgPgHIg5aDGszpgbl1W54twlfSQ==",
+  "idAvviso": "3296b7e8-fb2f-4359-a6b2-13220e1e1a61",
+  "count": 52.0,
+  "paginationToken": "COabShoJKZEA5sqiAQAAGgJgARoGEICAgPgHIg5aDGs04LPnNHPfKj3U+A==",
   "scoreDetails": null,
   "oscurato": false,
   "noteOscuramento": null,
-  "idAppalto": "35a1420d-b89b-4c24-967f-c9255d206afc",
+  "idAppalto": "cc15f30a-7704-4a51-8831-b80cf19aa15a",
   "dataPubblicazioneNuovoAvviso": null,
   "tipoNuovoAvviso": null,
-  "dataPCP": "2026-12-29T13:22:30.000+00:00",
-  "dataCreazione": "2026-12-29T12:22:30.472+00:00",
+  "dataPCP": "2026-12-30T11:45:07.000+00:00",
+  "dataCreazione": "2026-12-30T10:45:07.785+00:00",
+  "tipo": "avviso",
+  "attivo": true,
+  "nuovoAvviso": null,
+  "codiceEform": null,
+  "stato": "NON_VERIFICATO",
+  "ambiente": null,
+  "categorie": null
+ },
+ {
+  "codiceScheda": "A2_29",
+  "tipologia": "RISULTATI",
+  "dataPubblicazione": "2026-12-31T07:00:00.607+00:00",
+  "dataScadenza": null,
+  "templates": [
+   {
+    "template": {
+     "metadata": {
+      "link_eform_ted": null,
+      "titolo": null,
+      "descrizione": "Accordo Quadro sito web del Padiglione Italia a Green Expo 2027 Yokohama "
+     },
+     "sections": [
+      {
+       "name": "SEZ. A - Committente",
+       "fields": {
+        "soggetti_sa": [
+         {
+          "codice_fiscale": "12020391004",
+          "denominazione_amministrazione": "ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE"
+         }
+        ]
+       }
+      },
+      {
+       "name": "SEZ. B - Dati Generali",
+       "fields": {
+        "documenti_di_gara_link": "https://ice.traspare.com/announcements/15146",
+        "accordo_quadro": "Accordo quadro, senza riapertura della gara",
+        "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+        "tipo_procedura_aggiudicazione": "Negoziata con previa indizione di gara / competitiva con negoziazione"
+       }
+      },
+      {
+       "name": "SEZ. C - Oggetto",
+       "items": [
+        {
+         "tipo_oggetto": "aggiudicazione",
+         "cig": "BC58F7734A",
+         "natura_principale": "Servizi",
+         "descrizione": "Accordo quadro creazione sito internet Padiglione Italia a Green Expo 2027 Yokohama ",
+         "cpv": "Servizi di progettazione di siti per il World wide web (WWW)",
+         "valore_complessivo_stimato": 132000.0,
+         "luogo_nuts": "Roma",
+         "luogo_istat": "ROMA",
+         "valore_offerta_vincente": 132000.0,
+         "accordo_quadro": "Accordo quadro, senza riapertura della gara",
+         "sistema_dinamico_acquisizione": "Nessun sistema dinamico di acquisizione",
+         "aggiudicatari": [
+          {
+           "importo": 132000.0,
+           "soggetti": [
+            {
+             "codice_fiscale": "8010402035783",
+             "denominazione": "Paradigm Y.K."
+            }
+           ]
+          }
+         ],
+         "categorie": [
+          {
+           "codice": "FS",
+           "descrizione": "FORNITURA DI SERVIZI"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "lingua": "it"
+   }
+  ],
+  "idAvviso": "5fe265bb-a83a-4256-9df9-5d85ca073c73",
+  "count": 52.0,
+  "paginationToken": "CO/lShoJKd//5cqiAQAAGgJgARoGEICAgPgHIg5aDGs0atOYTOpUpbJOoA==",
+  "scoreDetails": null,
+  "oscurato": false,
+  "noteOscuramento": null,
+  "idAppalto": "e3d3d129-c28b-4ced-b1fa-1c374fc8d597",
+  "dataPubblicazioneNuovoAvviso": null,
+  "tipoNuovoAvviso": null,
+  "dataPCP": "2026-12-30T03:22:11.000+00:00",
+  "dataCreazione": "2026-12-30T02:22:11.611+00:00",
   "tipo": "avviso",
   "attivo": true,
   "nuovoAvviso": null,

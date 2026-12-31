@@ -1,14 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-30T10:49
-Letti oggi 93, nuovi 7, gare aperte pertinenti 10. Errori: 0
-
-## Servizio di promozione del tonnetto striato: Dal mare alla tavola.
-- ente: FLAG RIVIERA JONICA ETNEA SOCIETA' CONSORTILE COOPERATIVA | luogo ISTAT RIPOSTO
-- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BDFCC3F048
-- importo: 60.000 € | lotti: 1
-- pubblicato: 30/11/2026 07:00 | scadenza: 30/12/2026 23:59 | primo avvistamento: 2026-11-30
-- esecuzione: da remoto | parole chiave: promozion, pubblicit
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/7908a559-ceb0-41e6-8f6b-fce19607e414
-- documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/1f200f21d173bfd3
+# Radar gare Adduma, aggiornato 2026-12-31T11:02
+Letti oggi 104, nuovi 10, gare aperte pertinenti 10. Errori: 0
 
 ## Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027
 - ente: ACI SPORT SOCIETA' PER AZIONI | luogo ISTAT ROMA
@@ -27,6 +18,15 @@ Letti oggi 93, nuovi 7, gare aperte pertinenti 10. Errori: 0
 - esecuzione: da remoto | parole chiave: pubblicit, marketing
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/7f8777db-5a71-4c95-afd2-5aaccfd88824
 - documenti: https://ice.traspare.com/announcements/19463
+
+## Procedura negoziata senza pubblicazione di bando ai sensi del combinato disposto dagli artt. 50, comma 1, lett. e) e 59, comma 3, del D.Lgs. n. 36/2023, per la conclusione di un Accordo Quadro con un unico operatore economico per il servizio di progettazione, allestimento e disallestimento di spazi espositivi per n. 2 maxi eventi istituzionali e fino a 3 eventi in Facoltà di orientamento universitario in entrata e in uscita - CPV 79952000-2
+- ente: UNIVERSITA' DEGLI STUDI DI ROMA 'LA SAPIENZA' | luogo ISTAT ROMA
+- tipologia: INDAGINI_DI_MERCATO_SOTTO_SOGLIA | procedura: n.d. | CIG: BE8D4EECE8
+- importo: 220.000 € | lotti: 1
+- pubblicato: 31/12/2026 07:00 | scadenza: 09/01/2027 10:30 | primo avvistamento: 2026-12-31
+- esecuzione: evento in loco | parole chiave: eventi, allestiment
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/6ef26908-e60d-4101-83dc-455c4e72c9e2
+- documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/055359d2dabc8c04
 
 ## PROCEDURA APERTA PER LA PROGETTAZIONE E LA REALIZZAZIONE DI CAMPAGNA DI COMUNICAZIONE
 - ente: SERVIZI ECOLOGICI INTEGRATI TOSCANA - SOCIETA' A RESPONSABILITA' LIMITATA | luogo ISTAT SIENA
@@ -82,11 +82,11 @@ Letti oggi 93, nuovi 7, gare aperte pertinenti 10. Errori: 0
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/73b355fe-fe34-4ebc-960e-8a3b26583523
 - documenti: https://www.bandi-altoadige.it/tendering/tenders/072034-2026/view/detail/1
 
-## Avviso pubblico per la costituzione del nuovo elenco dei fornitori e dei prestatori di servizi di Alfa , su piattaforma telematica "Traspare", ai sensi dell’art. 50, comma 2, del d.lgs. 36/2023.
-- ente: AGENZIA REGIONALE PER IL LAVORO, LA FORMAZIONE E L'ACCREDITAMENTO | luogo ISTAT n.d.
-- tipologia: ELENCHI_OPERATORI_ECONOMICI | procedura: n.d. | CIG: n.d.
-- importo: n.d. | lotti: 1
-- pubblicato: 30/11/2026 07:00 | scadenza: n.d. | primo avvistamento: 2026-11-30
-- esecuzione: evento in loco | parole chiave: eventi
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/8dd82edb-29f6-4d1e-910a-a0a3665ff732
-- documenti: https://www.alfaliguria.it/bandi-e-avvisi/bandi,-avvisi-e-concorsi/avvisi-pubblici.html
+## Gara a procedura aperta ai sensi dell’art. 71 del D.Lgs. 36/2023 per l’affidamento del servizio di pianificazione, gestione ed esecuzione di campagne pubblicitarie degli eventi organizzati e promossi dalla Fondazione AI4I.
+- ente: ISTITUTO ITALIANO DI TECNOLOGIA | luogo ISTAT TORINO
+- tipologia: BANDI | procedura: Aperta | CIG: BE83DC5F21
+- importo: 721.500 € (FUORI TAGLIA) | lotti: 1
+- pubblicato: 31/12/2026 07:00 | scadenza: 05/02/2027 12:00 | primo avvistamento: 2026-12-31
+- esecuzione: evento in loco | parole chiave: pubblicit, eventi
+- avviso: https://pubblicitalegale.anticorruzione.it/bandi/1f72bd5e-4665-4228-aa11-f74b74f66202
+- documenti: https://iit.acquistitelematici.it/
