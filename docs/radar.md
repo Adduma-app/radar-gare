@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2026-12-31T11:02
-Letti oggi 104, nuovi 10, gare aperte pertinenti 10. Errori: 0
+# Radar gare Adduma, aggiornato 2027-01-01T11:11
+Letti oggi 95, nuovi 0, gare aperte pertinenti 9. Errori: 0
 
 ## Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027
 - ente: ACI SPORT SOCIETA' PER AZIONI | luogo ISTAT ROMA
@@ -27,15 +27,6 @@ Letti oggi 104, nuovi 10, gare aperte pertinenti 10. Errori: 0
 - esecuzione: evento in loco | parole chiave: eventi, allestiment
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/6ef26908-e60d-4101-83dc-455c4e72c9e2
 - documenti: https://www.acquistinretepa.it/bandi/negoziata/adi/055359d2dabc8c04
-
-## PROCEDURA APERTA PER LA PROGETTAZIONE E LA REALIZZAZIONE DI CAMPAGNA DI COMUNICAZIONE
-- ente: SERVIZI ECOLOGICI INTEGRATI TOSCANA - SOCIETA' A RESPONSABILITA' LIMITATA | luogo ISTAT SIENA
-- tipologia: BANDI | procedura: Aperta | CIG: BE034479B1
-- importo: 532.683 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 01/12/2026 07:00 | scadenza: 14/01/2027 11:00 | primo avvistamento: 2026-12-01
-- esecuzione: da remoto | parole chiave: comunicazione, campagna, pubblicit
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/4e446dc3-d97d-4cc8-bf1a-e591da161ab9
-- documenti: https://start.toscana.it
 
 ## Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento  del servizio di progettazione, organizzazione, realizzazione di percorsi laboratoriali artistici e creativi rivolti a talenti esordienti, e successiva restituzione scenica
 - ente: COMUNE DI NAPOLI | luogo ISTAT NAPOLI

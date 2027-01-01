@@ -1,11 +1,11 @@
 {
  "stato": {
-  "aggiornato": "2026-12-31T11:02",
-  "letti_oggi": 104,
-  "nuovi_oggi": 10,
-  "aperte_pertinenti": 10,
+  "aggiornato": "2027-01-01T11:11",
+  "letti_oggi": 95,
+  "nuovi_oggi": 0,
+  "aperte_pertinenti": 9,
   "esiti_pertinenti": 238,
-  "scartati_oggi": 25,
+  "scartati_oggi": 22,
   "errori": []
  },
  "gare": [
@@ -115,43 +115,6 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-12-31"
-  },
-  {
-   "id": "anac:4e446dc3-d97d-4cc8-bf1a-e591da161ab9",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "PROCEDURA APERTA PER LA PROGETTAZIONE E LA REALIZZAZIONE DI CAMPAGNA DI COMUNICAZIONE",
-   "descrizione": "PROGETTAZIONE E REALIZZAZIONE DI CAMPAGNA DI COMUNICAZIONE",
-   "ente": "SERVIZI ECOLOGICI INTEGRATI TOSCANA - SOCIETA' A RESPONSABILITA' LIMITATA",
-   "cf_ente": "01349420529",
-   "luogo_istat": "SIENA",
-   "luogo_nuts": null,
-   "importo": 532682.77,
-   "lotti": 1,
-   "cig": [
-    "BE034479B1"
-   ],
-   "cpv": "Servizi di campagne pubblicitarie",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-12-01T07:00",
-   "scadenza": "2027-01-14T11:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/4e446dc3-d97d-4cc8-bf1a-e591da161ab9",
-   "link_documenti": "https://start.toscana.it",
-   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:828817-2026:TEXT:IT:HTML",
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 7,
-   "kw_trovate": [
-    "comunicazione",
-    "campagna",
-    "pubblicit"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "da remoto",
-   "fuori_taglia": true,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-12-01"
   },
   {
    "id": "anac:c5a388e4-fbca-4ae5-b6e4-08f57fb9cda4",
