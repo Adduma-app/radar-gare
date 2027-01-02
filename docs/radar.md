@@ -1,5 +1,5 @@
-# Radar gare Adduma, aggiornato 2027-01-01T11:11
-Letti oggi 95, nuovi 0, gare aperte pertinenti 9. Errori: 0
+# Radar gare Adduma, aggiornato 2027-01-02T10:28
+Letti oggi 78, nuovi 0, gare aperte pertinenti 7. Errori: 0
 
 ## Procedura di gara aperta per l'appalto dei servizi di organizzazione del Rally d'Italia 2027
 - ente: ACI SPORT SOCIETA' PER AZIONI | luogo ISTAT ROMA
@@ -37,15 +37,6 @@ Letti oggi 95, nuovi 0, gare aperte pertinenti 9. Errori: 0
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/c5a388e4-fbca-4ae5-b6e4-08f57fb9cda4
 - documenti: https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06564
 
-## Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo
-- ente: UNIVERSITA' DEGLI STUDI DI BERGAMO | luogo ISTAT BERGAMO
-- tipologia: BANDI | procedura: Aperta | CIG: BD858EF978
-- importo: 948.341 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 02/12/2026 07:00 | scadenza: 22/01/2027 11:00 | primo avvistamento: 2026-12-03
-- esecuzione: da remoto | parole chiave: comunicazione, pubblicit
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/42e7ebf7-4e05-4cfa-8e73-190ee83cc49f
-- documenti: https://unibg.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03738
-
 ## SERVIZI DI OPERATION ED EVENT MANAGEMENT NEL CONTESTO DELLA PARTECIPAZIONE ITALIANA A GREEN×EXPO 2027 YOKOHAMA
 - ente: ICE - AGENZIA PER LA PROMOZIONE ALL'ESTERO E L'INTERNAZIONALIZZAZIONE DELLE IMPRESE ITALIANE | luogo ISTAT ROMA
 - tipologia: BANDI | procedura: Aperta | CIG: BE751729C8
@@ -63,15 +54,6 @@ Letti oggi 95, nuovi 0, gare aperte pertinenti 9. Errori: 0
 - esecuzione: da remoto | parole chiave: promozion, marketing
 - avviso: https://pubblicitalegale.anticorruzione.it/bandi/8400c525-86b4-449c-bc56-a5bbf35d8edf
 - documenti: https://fano.tuttogare.it/gare/dettaglio.php?codice=2457
-
-## AP406 Accordo quadro riprese video
-- ente: GALLERIA DI BASE DEL BRENNERO BBT SE | luogo ISTAT BOLZANO/BOZEN
-- tipologia: BANDI | procedura: Aperta | CIG: BE09FD8DF0
-- importo: 400.014 € (FUORI TAGLIA) | lotti: 1
-- pubblicato: 02/12/2026 07:00 | scadenza: 05/02/2027 11:00 | primo avvistamento: 2026-12-03
-- esecuzione: trasferta breve | parole chiave: video, filmat, documentari, riprese
-- avviso: https://pubblicitalegale.anticorruzione.it/bandi/73b355fe-fe34-4ebc-960e-8a3b26583523
-- documenti: https://www.bandi-altoadige.it/tendering/tenders/072034-2026/view/detail/1
 
 ## Gara a procedura aperta ai sensi dell’art. 71 del D.Lgs. 36/2023 per l’affidamento del servizio di pianificazione, gestione ed esecuzione di campagne pubblicitarie degli eventi organizzati e promossi dalla Fondazione AI4I.
 - ente: ISTITUTO ITALIANO DI TECNOLOGIA | luogo ISTAT TORINO

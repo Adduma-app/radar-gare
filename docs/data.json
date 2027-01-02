@@ -1,11 +1,11 @@
 {
  "stato": {
-  "aggiornato": "2027-01-01T11:11",
-  "letti_oggi": 95,
+  "aggiornato": "2027-01-02T10:28",
+  "letti_oggi": 78,
   "nuovi_oggi": 0,
-  "aperte_pertinenti": 9,
+  "aperte_pertinenti": 7,
   "esiti_pertinenti": 238,
-  "scartati_oggi": 22,
+  "scartati_oggi": 20,
   "errori": []
  },
  "gare": [
@@ -153,42 +153,6 @@
    "primo_avvistamento": "2026-12-21"
   },
   {
-   "id": "anac:42e7ebf7-4e05-4cfa-8e73-190ee83cc49f",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo",
-   "descrizione": "Procedura aperta, ex art. 71 del Decreto legislativo 31 marzo 2023, n. 36, finalizzata all'affidamento del servizio relativo all'acquisto per un periodo di 24 mesi (più eventuali 9 mesi di proroga), di attività di comunicazione, informazione e divulgazione delle attività istituzionali analogica e digitale dell'Università degli studi di Bergamo",
-   "ente": "UNIVERSITA' DEGLI STUDI DI BERGAMO",
-   "cf_ente": "80004350163",
-   "luogo_istat": "BERGAMO",
-   "luogo_nuts": "Bergamo",
-   "importo": 948340.69,
-   "lotti": 1,
-   "cig": [
-    "BD858EF978"
-   ],
-   "cpv": "Servizi di campagne pubblicitarie",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-12-02T07:00",
-   "scadenza": "2027-01-22T11:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/42e7ebf7-4e05-4cfa-8e73-190ee83cc49f",
-   "link_documenti": "https://unibg.ubuy.cineca.it/PortaleAppalti/it/procedure/codice/G03738",
-   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:833027-2026:TEXT:IT:HTML",
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 4,
-   "kw_trovate": [
-    "comunicazione",
-    "pubblicit"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "da remoto",
-   "fuori_taglia": true,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-12-03"
-  },
-  {
    "id": "anac:98d364f3-7dee-4016-a2cf-d9f377100409",
    "fonte": "ANAC PVL",
    "tipologia": "BANDI",
@@ -258,44 +222,6 @@
    "pertinente": true,
    "motivo_scarto": null,
    "primo_avvistamento": "2026-12-29"
-  },
-  {
-   "id": "anac:73b355fe-fe34-4ebc-960e-8a3b26583523",
-   "fonte": "ANAC PVL",
-   "tipologia": "BANDI",
-   "titolo": "AP406 Accordo quadro riprese video",
-   "descrizione": "L’oggetto del presente accordo quadro sono le attività di ripresa video delle lavorazioni svolte nei vari cantieri di BBT SE, nonché la produzione di un filmato documentario (Imagefilm) e di video clip, sulla base delle riprese effettuate.",
-   "ente": "GALLERIA DI BASE DEL BRENNERO BBT SE",
-   "cf_ente": "02431150214",
-   "luogo_istat": "BOLZANO/BOZEN",
-   "luogo_nuts": "Bolzano/Bozen",
-   "importo": 400014.0,
-   "lotti": 1,
-   "cig": [
-    "BE09FD8DF0"
-   ],
-   "cpv": "Produzione di film per informazione",
-   "procedura": "Aperta",
-   "pubblicazione": "2026-12-02T07:00",
-   "scadenza": "2027-02-05T11:00",
-   "link_avviso": "https://pubblicitalegale.anticorruzione.it/bandi/73b355fe-fe34-4ebc-960e-8a3b26583523",
-   "link_documenti": "https://www.bandi-altoadige.it/tendering/tenders/072034-2026/view/detail/1",
-   "link_ted": "https://ted.europa.eu/udl?uri=TED:NOTICE:831880-2026:TEXT:IT:HTML",
-   "aggiudicatari": [],
-   "valore_aggiudicato": null,
-   "kw_score": 11,
-   "kw_trovate": [
-    "video",
-    "filmat",
-    "documentari",
-    "riprese"
-   ],
-   "kw_escluse": [],
-   "esecuzione": "trasferta breve",
-   "fuori_taglia": true,
-   "pertinente": true,
-   "motivo_scarto": null,
-   "primo_avvistamento": "2026-12-03"
   },
   {
    "id": "anac:1f72bd5e-4665-4228-aa11-f74b74f66202",
